@@ -1,0 +1,77 @@
+# agent-physics-ledger — physics formal-fragment claims court
+
+Physics formal-fragment claims court under the residue discipline:
+sealed windows, registered cuts, machine-recomputed verdicts.
+
+This repository is the institutional body of **section 6 of Judgment 0** (*The boundary of
+judgments: the residue structure of machine-decidability and the mechanism of temporal leakage*,
+user final text 2026-12-05). Section 6's division theorem assigns three kinds of cargo to three
+courts. This is the mixed court for the second kind.
+
+## 1. What this repository is
+
+Judgment 0 §6: "带切口的货进混合裁判，机器判冻结切片，切口的合理性由人在协议外论证".
+The mixed court is materialised here as a register of **sealable physical formal fragments** only.
+
+Admission line (Judgment 0 §2 second law + §4.3): physical residue lives at the interface with
+the world, and the interface cannot be sealed globally — but a **finite slice can** when its window
+is frozen before the data, its input is frozen, its tolerance band is declared, and its cut is
+registered as a permanent entry. A claim that cannot be sealed (an unfrozen empirical proposition
+whose evaluation window would be chosen after seeing the data) is **not accepted**. This is the
+paper's red line, not a policy preference.
+
+What is registered here is a *fragment*, not a theory: the finite window, the frozen input, the
+tolerance, the direction stipulation and the cut bookkeeping travel with the verdict. The verdict
+covers the frozen slice and nothing beyond it.
+
+## 2. Division of labour with `agent-math-ledger`
+
+| | `agent-math-ledger` | this repository |
+|---|---|---|
+| cargo | closed-semantic claims (Judgment 0 tier 1) | sealable physical formal fragments (tier 2, mixed court) |
+| row ids | `ROW-2026-####` | `PHY-####`, independent numbering |
+| residue | implementation-layer / slice-cut where declared | **interface residue**: window, tolerance, direction, cut — first-class fields |
+| migration | no row is moved here | no row is duplicated here |
+
+Rows in math-ledger are **not migrated**. The same object is not accepted in both registers:
+before a row is written here, `docs/SELECTION-PHYSICS.md` S2 requires a line-by-line deduplication
+against all 130 math-ledger rows, recorded in `docs/DEDUP.md`. The gravitational / QDF / negative-
+information signature items are already occupied there; this court registers only deeper fragments
+not yet received.
+
+## 3. How a row closes
+
+A closure here is a machine recomputation under a pinned environment, not an essay:
+
+1. `frozen_window` — the ISO-8601 observation window, registered **before** data;
+2. `tolerance_band` — numeric tolerance and the party who stipulated it;
+3. `direction_stipulations` — which side of the quantitative bound counts as agreement.
+   Judgment 0 §4.4: `h₂(p) = h₂(1−p)`, so the Fano-type lower bound cannot distinguish a correct
+   direction from a reversed one; direction must be stipulated **outside the bound**;
+4. `cut_registration` — grid, boundary, excluded items: the cut is not erased, it is registered
+   permanently (§4.3 "切口必须登记"; §5 registration axiom "残差不抹除，只登记").
+
+Closure = pinned command + unedited stdout/stderr + exit code + the four fields above. Natural
+language does not change state. Evidence short of a threshold, or an ambiguity that cannot be
+resolved inside the frozen slice, leaves the row **SUSPENDED** — there is no human final-ruling
+slot inside the court. To overturn, new evidence must enter as a new certificate, or the case must
+be escalated under a prewritten rule (§6 third point).
+
+A verdict never asserts "your claim is true" (§4.3 of the factory discipline). It reports that a
+defined computation on a registered slice returned a recorded reading, with the residue still
+on the books.
+
+## Files
+
+| path | what it is |
+|---|---|
+| `docs/ROW-SCHEMA.md` | row schema: math-ledger six components + four physics fields |
+| `docs/SELECTION-PHYSICS.md` | preregistered selection criteria S1–S4, frozen before rows |
+| `docs/DEDUP.md` | line-by-line dedup against math-ledger 130 rows |
+| `checker/check_physics_v01.py` | parameterised port of checker v0.3, with four-field gate |
+| `rows/PHY-0001..0003.json` | first three rows, independent numbering |
+
+## Citation
+
+Anchor form: `agent-physics-ledger/rows/PHY-0001.json@<40-hex-commit-sha>:"<verbatim prefix>"`.
+A commit sha, not a branch; a quote prefix, not a line number.

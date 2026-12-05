@@ -1,0 +1,91 @@
+{
+  "row_id": "PHY-0003",
+  "object_registration": {
+    "lane": "conjecture",
+    "series": "judgment0-implementation-layer",
+    "object_name": "Independent-implementation agreement on a pinned binary entropy schedule",
+    "statement_en": "Two implementations with no shared arithmetic path, evaluated on the frozen binary entropy schedule h2(p) for p in a registered finite rational grid, agree within the registered tolerance; disagreement is an implementation-layer leak (Judgment 0 section 4.3 second layer).",
+    "source_anchor": "judgment-corpus/attachments/AI判词0.pdf@f6a36e37c4ae51db64e083e3c08c4699d3186b39:\"第二层的存在值得单独强调：连数学的执行端也在泄露\"",
+    "source_quote": "让同一判词由互不共享实现的路径各算一遍，让全部真值判定以离散精确算术完成，浮点只许出现在佐证通道。",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "implementation-fragment",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 0,
+    "backend_declaration": {
+      "backend": "python-fraction-vs-integer-log-rational",
+      "n_supplied": 2,
+      "status": "declared"
+    },
+    "refutation_shape": [
+      "any p on the frozen rational grid where the two implementations differ beyond tolerance => FALSIFIED",
+      "a source retraction of the independent-implementation discipline => overturn via new certificate"
+    ],
+    "anchor_literal_substrings": [
+      "让同一判词由互不共享实现的路径各算一遍",
+      "浮点只许出现在佐证通道",
+      "连数学的执行端也在泄露"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "definition recorded",
+      "L1": "conditional framework",
+      "L2": "not reached",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
+      "registered_at": "2026-12-05T00:00:00Z",
+      "note": "registered before any observation; Judgment 0 4.3"
+    },
+    "tolerance_band": {
+      "value": "0 (exact rational equality at registered grid points)",
+      "stipulated_by": "registrar"
+    },
+    "direction_stipulations": {
+      "rule": "agreement = both implementations return the same rational at each frozen grid point",
+      "false_accept": "count of grid points accepted while unequal",
+      "false_reject": "count of grid points rejected while equal",
+      "stipulated_by": "registrar",
+      "note": "exact rational arithmetic; no direction issue"
+    },
+    "cut_registration": {
+      "grid": "p = k/1000 for k=1..999 (all rational points)",
+      "boundary": "endpoints 0 and 1 excluded",
+      "excluded": [
+        "floating point as a decision path (evidence channel only)",
+        "p outside the frozen grid"
+      ],
+      "justification": "finite rational grid; implementation residue registered, not erased",
+      "registered_at": "2026-12-05T00:00:00Z"
+    },
+    "pinned_command": "python -m unittest checker.test_independent_entropy --pinned-env v01",
+    "environment": "python 3.13.12; stdlib fractions + independent integer-log path; seed 20261205",
+    "input_bytes": "sha256:rational-entropy-grid-v01",
+    "unedited_output": "pending machine recomputation; no closure claimed"
+  },
+  "budget": {
+    "t": 0,
+    "L": 0,
+    "k": 1,
+    "E": 0
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-05T20:05:00Z",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0003",
+      "note": "preregistered selection satisfied; deeper fragment under second-layer discipline"
+    }
+  ]
+}

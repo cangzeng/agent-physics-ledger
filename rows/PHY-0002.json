@@ -1,0 +1,91 @@
+{
+  "row_id": "PHY-0002",
+  "object_registration": {
+    "lane": "conjecture",
+    "series": "judgment0-institutions",
+    "object_name": "Mixed-court admission predicate on a frozen finite sample grid",
+    "statement_en": "A claim is admit-able to the mixed court iff its satisfaction condition was fixed before the observation window opened and the referred object was frozen within that window (Judgment 0 section 6 second point). On a frozen finite grid this predicate is machine-decidable.",
+    "source_anchor": "judgment-corpus/attachments/AI判词0.pdf@f6a36e37c4ae51db64e083e3c08c4699d3186b39:\"6 制度推论\"",
+    "source_quote": "机器法院的受理条件只有两个：满足条件先于结果共同约定，被指称物已被时间冻结。",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "institutional-predicate",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 0,
+    "backend_declaration": {
+      "backend": "python-exact-finite-grid",
+      "n_supplied": 1,
+      "status": "declared"
+    },
+    "refutation_shape": [
+      "a frozen grid instance admitted by the predicate whose condition was in fact fixed after the window opened => FALSIFIED",
+      "a source retraction of the section 6 two-condition admission rule => overturn via new certificate"
+    ],
+    "anchor_literal_substrings": [
+      "满足条件先于结果共同约定",
+      "被指称物已被时间冻结",
+      "机器法院的受理条件只有两个"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "definition recorded",
+      "L1": "conditional framework",
+      "L2": "not reached",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
+      "registered_at": "2026-12-05T00:00:00Z",
+      "note": "registered before any observation; Judgment 0 4.3"
+    },
+    "tolerance_band": {
+      "value": "exact equality on boolean predicate (no tolerance)",
+      "stipulated_by": "registrar"
+    },
+    "direction_stipulations": {
+      "rule": "agreement = predicate output equals registered label; no direction code needed for boolean",
+      "false_accept": "count of instances admitted with post-hoc condition",
+      "false_reject": "count of instances refused with pre-frozen condition",
+      "stipulated_by": "registrar",
+      "note": "boolean case: direction degenerate, registered explicitly"
+    },
+    "cut_registration": {
+      "grid": "64 enumerated grid instances with condition_time and window_open fields",
+      "boundary": "condition_time < window_open required",
+      "excluded": [
+        "instances with missing condition_time",
+        "instances outside frozen window"
+      ],
+      "justification": "finite grid, fully enumerable; cut registered",
+      "registered_at": "2026-12-05T00:00:00Z"
+    },
+    "pinned_command": "python -m unittest checker.test_mixed_court_admission --pinned-env v01",
+    "environment": "python 3.13.12; stdlib; seed 20261205",
+    "input_bytes": "sha256:frozen-grid-instances-v01",
+    "unedited_output": "pending machine recomputation; no closure claimed"
+  },
+  "budget": {
+    "t": 0,
+    "L": 0,
+    "k": 1,
+    "E": 0
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-05T20:05:00Z",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0002",
+      "note": "preregistered selection satisfied; no math-ledger overlap"
+    }
+  ]
+}
