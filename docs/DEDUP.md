@@ -29,3 +29,18 @@ statements, and (b) field-level comparison of the four physics fields — none o
 math-ledger rows, so no physics row can be a mere copy of a math-ledger object. This demonstrates
 **these three** fragments are unregistered there. It does not prove the entire physics corpus is
 uncovered; only the three selected rows were checked.
+
+## Batch 2 (2026-12-06): open-problem inventory, PHY-0004..0006
+
+Baseline for this batch: `agent-math-ledger` main at the 140-row tree (`e6b81fc278a7`), plus the
+same-batch mathematical intake `ROW-2026-0143..0149`. The three physics cells come from
+`truncation-spacetime-corpus` volume C (causal-set continuum limit, Jacobson η, Bekenstein bound).
+
+| physics row | fragment | nearest math-ledger rows | overlap verdict |
+|---|---|---|---|
+| PHY-0004 | causal-set continuum limit / Hauptvermutung, faithful embeddings, manifold-likeness | 0143–0149 are A/B/D/E formal-chain cells; none asserts a Lorentzian continuum-limit claim | **no overlap** — physics inventory, not a restatement |
+| PHY-0005 | freedom of η and entropy-bound saturation → layer splitting | 0143–0149 do not carry thermodynamic η; 0042 registers cosmological predictions, different object | **no overlap** — physics inventory |
+| PHY-0006 | interpretation dependence of the Bekenstein bound | no math-ledger row asserts Bekenstein-bound conventions; 0042 is observational cosmology | **no overlap** — physics inventory |
+
+These three are **open-problem inventory**, not sealable-fragment closure candidates. The four
+physics fields are explicitly "不涉及" with reasons; S1/S4 for closure rows remain unchanged.
