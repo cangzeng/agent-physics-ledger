@@ -1,0 +1,94 @@
+{
+  "row_id": "PHY-0008",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "truncation-physics-bulk-inventory",
+    "field": "physics",
+    "object_name": "ROW-2026-0008",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "The emergent-gravity advocacy claim as worded in the author's Gravity-is-Not-a-Fundamental-Force repository.",
+    "source_anchor": "Gravity is Not a Fundamental Force（Verlinde 传统：热力学/全息涌现）",
+    "source_quote": "Gravity is Not a Fundamental Force（Verlinde 传统：热力学/全息涌现）",
+    "migrated_from": "ROW-2026-0008",
+    "admission": "bulk physics open-problem inventory; not a sealable fragment; closure lane not entered",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "open-problem-inventory",
+    "settlement_certificate_class": "Pi",
+    "d_deficit": 0,
+    "backend_declaration": {
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "status": "not-applicable"
+    },
+    "refutation_shape": [
+      "a registered physical model/reading contradicting the migrated statement",
+      "source retraction or replacement of the cited passage => new certificate path"
+    ],
+    "failure_branch_pays": "a decisive physical proof/counterexample/measurement, or source retraction; no essay-only refutation",
+    "anchor_literal_substrings": [
+      "Gravity is Not a Fundamental Force（Verlinde 传统：热力学/全息涌现）"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "migrated inventory: statement and source anchor preserved from ROW-2026-0008",
+      "L1": "not reached (inventory)",
+      "L2": "not reached",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "registered_at": "2026-12-06T17:25:00+08:00",
+      "note": "migration review window; no empirical data frozen"
+    },
+    "tolerance_band": {
+      "value": "不涉及（开放问题库存；尚无定量候选）",
+      "stipulated_by": "registrar",
+      "reason": "bulk inventory: no numeric claim is being tested yet"
+    },
+    "direction_stipulations": {
+      "rule": "尚未确定；本行只登记问题，不判 agreement",
+      "false_accept": "不涉及（无候选）",
+      "false_reject": "不涉及（无候选）",
+      "stipulated_by": "registrar",
+      "note": "direction must be stipulated outside the bound once a quantitative candidate exists"
+    },
+    "cut_registration": {
+      "grid": "不涉及（库存登记；无冻结样本）",
+      "boundary": "不涉及",
+      "excluded": [
+        "no empirical slice is sealed in this inventory row"
+      ],
+      "justification": "migrated physics inventory; cut reasonableness argued outside the protocol",
+      "registered_at": "2026-12-06T17:25:00+08:00"
+    },
+    "pinned_command": "不涉及（库存登记；无已冻结命令）",
+    "environment": "不涉及",
+    "input_bytes": "不涉及",
+    "unedited_output": "不涉及（未产生输出）"
+  },
+  "budget": {
+    "t": "open-ended",
+    "L": "1 row",
+    "k": "1",
+    "E": "none (inventory)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-06T17:25:00+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0008",
+      "note": "Migrated from ROW-2026-0008 under two-step physics-only policy. Bulk physics inventory; not a sealable fragment; closure lane not entered."
+    }
+  ]
+}
