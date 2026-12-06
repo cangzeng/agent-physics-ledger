@@ -1,0 +1,94 @@
+{
+  "row_id": "PHY-0040",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "Quantum Dimension Field",
+    "field": "physics",
+    "object_name": "QDF-G-higher: rigorous error bounds for the higher differentials are missing",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "At the boundary of its spectral-sequence collapse theorem, paper G states that rigorous error-bound derivation for higher differentials remains an open problem and that the current conclusion rests on the order-closure assumption of the three deformation conditions; if the Bianchi identity does not annihilate the image of d2(1,1), collapse fails at the first step. The open item is the error bound, or the failure.",
+    "source_anchor": "Quantum-Dimension-Field/Quantum Dimension Field G - A Quantum-Gravity Dimension Realization with a Decidable Ledger.pdf@80180dc8a34a806196ba4c519ba68ef470177c31:\"error-bound derivation for higher differentials remains an open problem\"",
+    "source_quote": "Quantum-Dimension-Field/Quantum Dimension Field G - A Quantum-Gravity Dimension Realization with a Decidable Ledger.pdf@80180dc8a34a806196ba4c519ba68ef470177c31",
+    "migrated_from": "ROW-2026-0086",
+    "admission": "bulk physics open-problem inventory; not a sealable fragment; closure lane not entered",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "open-problem-inventory",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 0,
+    "backend_declaration": {
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "status": "not-applicable"
+    },
+    "refutation_shape": [
+      "a deformation satisfying the three conditions whose d2(1,1) image is not annihilated (refutation), OR the error bound derived with its constants explicit (receipt)",
+      "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+    ],
+    "failure_branch_pays": "a decisive physical proof/counterexample/measurement, or source retraction; no essay-only refutation",
+    "anchor_literal_substrings": [
+      "Quantum-Dimension-Field/Quantum Dimension Field G - A Quantu"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "migrated inventory: statement and source anchor preserved from ROW-2026-0086",
+      "L1": "not reached (inventory)",
+      "L2": "not reached",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "registered_at": "2026-12-06T17:25:00+08:00",
+      "note": "migration review window; no empirical data frozen"
+    },
+    "tolerance_band": {
+      "value": "不涉及（开放问题库存；尚无定量候选）",
+      "stipulated_by": "registrar",
+      "reason": "bulk inventory: no numeric claim is being tested yet"
+    },
+    "direction_stipulations": {
+      "rule": "尚未确定；本行只登记问题，不判 agreement",
+      "false_accept": "不涉及（无候选）",
+      "false_reject": "不涉及（无候选）",
+      "stipulated_by": "registrar",
+      "note": "direction must be stipulated outside the bound once a quantitative candidate exists"
+    },
+    "cut_registration": {
+      "grid": "不涉及（库存登记；无冻结样本）",
+      "boundary": "不涉及",
+      "excluded": [
+        "no empirical slice is sealed in this inventory row"
+      ],
+      "justification": "migrated physics inventory; cut reasonableness argued outside the protocol",
+      "registered_at": "2026-12-06T17:25:00+08:00"
+    },
+    "pinned_command": "不涉及（库存登记；无已冻结命令）",
+    "environment": "不涉及",
+    "input_bytes": "不涉及",
+    "unedited_output": "不涉及（未产生输出）"
+  },
+  "budget": {
+    "t": "open-ended",
+    "L": "1 row",
+    "k": "1",
+    "E": "none (inventory)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-06T17:25:00+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0040",
+      "note": "Migrated from ROW-2026-0086 under two-step physics-only policy. Bulk physics inventory; not a sealable fragment; closure lane not entered."
+    }
+  ]
+}
