@@ -1,0 +1,96 @@
+{
+  "row_id": "PHY-0004",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "truncation-spacetime-corpus",
+    "field": "physics",
+    "tq_cell": "TQ-8",
+    "object_name": "Causal-set continuum limit and the Hauptvermutung",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "Causal-set continuum limit: does a manifold-like causal set uniquely determine conformal geometry in the continuum limit up to conformal isometry; plus faithful embeddings and manifold-likeness (C:7-Hauptvermutung).",
+    "source_anchor": "truncation-spacetime-corpus/QUESTIONS.md@cb1855265cff0d9a19ef6805d8e00cad6ce2e766:\"TQ-8\"",
+    "source_quote": "the causal-set Hauptvermutung",
+    "volume": "C",
+    "volume_anchor": "truncation-spacetime-corpus/attachments/Truncation Levels and Spacetime C; Time Layers and Spatial Layers---A Unified Language of Quotient Maps, Inverse Systems, and Projective Limits.pdf@cb1855265cff0d9a19ef6805d8e00cad6ce2e766:\"Truncation Levels and Spacetime C: Time Layers and Spatial Layers\"",
+    "admission": "open-problem inventory; not a sealable fragment; closure lane not entered",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "open-problem-inventory",
+    "settlement_certificate_class": "Pi",
+    "d_deficit": 0,
+    "backend_declaration": {
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "status": "not-applicable"
+    },
+    "refutation_shape": [
+      "a manifold-like causal set with two non-conformal continuum limits",
+      "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+    ],
+    "failure_branch_pays": "proof, counterexample, or precise manifold-likeness criterion with faithful-embedding theorem",
+    "anchor_literal_substrings": [
+      "the causal-set Hauptvermutung"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "filed: open-problem inventory from C:7; no sealable slice yet",
+      "L1": "not reached (inventory)",
+      "L2": "not reached",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "registered_at": "2026-12-06T17:05:00+08:00",
+      "note": "inventory review window; no empirical data frozen yet"
+    },
+    "tolerance_band": {
+      "value": "不涉及（开放问题；尚无定量候选）",
+      "stipulated_by": "registrar",
+      "reason": "open-problem inventory: no numeric claim is being tested yet"
+    },
+    "direction_stipulations": {
+      "rule": "尚未确定；本行只登记问题，不判 agreement",
+      "false_accept": "不涉及（无候选）",
+      "false_reject": "不涉及（无候选）",
+      "stipulated_by": "registrar",
+      "note": "direction must be stipulated outside the bound once a quantitative candidate exists"
+    },
+    "cut_registration": {
+      "grid": "不涉及（开放问题登记；无冻结样本）",
+      "boundary": "不涉及",
+      "excluded": [
+        "no empirical slice is sealed in this inventory row"
+      ],
+      "justification": "registered as open-problem inventory; cut reasonableness argued outside the protocol",
+      "registered_at": "2026-12-06T17:05:00+08:00"
+    },
+    "pinned_command": "不涉及（开放问题；无已冻结命令）",
+    "environment": "不涉及",
+    "input_bytes": "不涉及",
+    "unedited_output": "不涉及（未产生输出）"
+  },
+  "budget": {
+    "t": "long suspension",
+    "L": "0",
+    "k": "0",
+    "E": "none (inventory)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-06T17:05:00+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0004",
+      "note": "Truncation Levels and Spacetime open-problem inventory. Classified physics. Four fields explicitly 不涉及; this row does not enter the closure lane."
+    }
+  ]
+}
