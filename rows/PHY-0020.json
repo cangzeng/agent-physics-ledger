@@ -1,0 +1,94 @@
+{
+  "row_id": "PHY-0020",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "Gravity is Not a Fundamental Force",
+    "field": "physics",
+    "object_name": "GR-C-discrim: no current test distinguishes classical general relativity from an effective theory",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "Paper C concedes that ringdown and similar tests cannot yet distinguish classical general relativity from an effective theory. The open item is a discriminating observable executable on current or near-future data, with its threshold fixed in advance.",
+    "source_anchor": "Gravity is Not a Fundamental Force/Gravity is Not a Fundamental Force C; Manifestations of Gravity and the Other Three Forces Inside Black Holes.pdf@6edd5e66c824759b9f66bd3137812d7c9fb9507a:\"cannot yet distinguish classical general relativity from an effective theory\"",
+    "source_quote": "Gravity is Not a Fundamental Force/Gravity is Not a Fundamental Force C; Manifestations of Gravity and the Other Three Forces Inside Black Holes.pdf@6edd5e66c82",
+    "migrated_from": "ROW-2026-0066",
+    "admission": "bulk physics open-problem inventory; not a sealable fragment; closure lane not entered",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "open-problem-inventory",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 0,
+    "backend_declaration": {
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "status": "not-applicable"
+    },
+    "refutation_shape": [
+      "a computed discrimination curve showing the two hypotheses are indistinguishable at the declared precision (refutation of the existence claim for that class), OR a threshold-fixed test executed on public data with the separation realised (receipt)",
+      "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+    ],
+    "failure_branch_pays": "a decisive physical proof/counterexample/measurement, or source retraction; no essay-only refutation",
+    "anchor_literal_substrings": [
+      "Gravity is Not a Fundamental Force/Gravity is Not a Fundamen"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "migrated inventory: statement and source anchor preserved from ROW-2026-0066",
+      "L1": "not reached (inventory)",
+      "L2": "not reached",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "registered_at": "2026-12-06T17:25:00+08:00",
+      "note": "migration review window; no empirical data frozen"
+    },
+    "tolerance_band": {
+      "value": "不涉及（开放问题库存；尚无定量候选）",
+      "stipulated_by": "registrar",
+      "reason": "bulk inventory: no numeric claim is being tested yet"
+    },
+    "direction_stipulations": {
+      "rule": "尚未确定；本行只登记问题，不判 agreement",
+      "false_accept": "不涉及（无候选）",
+      "false_reject": "不涉及（无候选）",
+      "stipulated_by": "registrar",
+      "note": "direction must be stipulated outside the bound once a quantitative candidate exists"
+    },
+    "cut_registration": {
+      "grid": "不涉及（库存登记；无冻结样本）",
+      "boundary": "不涉及",
+      "excluded": [
+        "no empirical slice is sealed in this inventory row"
+      ],
+      "justification": "migrated physics inventory; cut reasonableness argued outside the protocol",
+      "registered_at": "2026-12-06T17:25:00+08:00"
+    },
+    "pinned_command": "不涉及（库存登记；无已冻结命令）",
+    "environment": "不涉及",
+    "input_bytes": "不涉及",
+    "unedited_output": "不涉及（未产生输出）"
+  },
+  "budget": {
+    "t": "open-ended",
+    "L": "1 row",
+    "k": "1",
+    "E": "none (inventory)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-06T17:25:00+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0020",
+      "note": "Migrated from ROW-2026-0066 under two-step physics-only policy. Bulk physics inventory; not a sealable fragment; closure lane not entered."
+    }
+  ]
+}
