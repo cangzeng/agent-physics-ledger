@@ -1,0 +1,93 @@
+{
+  "row_id": "PHY-0044",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "theoretical-cartography-corpus",
+    "field": "physics",
+    "object_name": "Deployment-scale leave-one-out validation of discovery capacity",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "At deployment scale, remove one bridge from a frozen archive, run the generator without that bridge, and require recovery of the blind bridge with zero false registrations; the calibration layer does not certify this (TC4 Boundary Six).",
+    "source_anchor": "theoretical-cartography-corpus/attachments/Theoretical Cartography 4; Remote Isomorphism Generator---Signature Search, Adjoint Existence, and Archive Transport.pdf@b56d34b5d2ba1b687e26ef7b1ec4962b8e333563:\"deployment-scale leave-one-out validation\"",
+    "source_quote": "deployment-scale leave-one-out validation",
+    "admission": "pre-registered validation slice; harness command not yet supplied; closure lane not entered",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "sealable-validation-protocol",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 1,
+    "backend_declaration": {
+      "backend": "leave-one-out validation harness",
+      "n_supplied": 0,
+      "status": "declared-not-supplied"
+    },
+    "refutation_shape": [
+      "any blind bridge not recovered at deployment scale => FALSIFIED for that fixture",
+      "any false registration on the frozen blind set => FALSIFIED",
+      "source protocol retraction or window shift => REVERSAL"
+    ],
+    "failure_branch_pays": "a blind bridge missed or a false registration accepted = refutation with the fixture attached",
+    "anchor_literal_substrings": [
+      "deployment-scale leave-one-out validation"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "filed: TC4 Boundary Six deployment-scale validation",
+      "L1": "protocol stated; harness not supplied",
+      "L2": "not reached",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-06T00:00:00Z/2027-06-30T23:59:59Z",
+      "registered_at": "2026-12-06T18:30:00+08:00",
+      "note": "registered before any deployment run"
+    },
+    "tolerance_band": {
+      "value": "exact: recovered set equals blind set; zero false registrations; no numeric tolerance",
+      "stipulated_by": "registrar"
+    },
+    "direction_stipulations": {
+      "rule": "pass = all blind bridges recovered AND zero false registrations; fail otherwise",
+      "false_accept": "a false registration counted as recovered",
+      "false_reject": "a recovered blind bridge rejected by the identity check",
+      "stipulated_by": "registrar"
+    },
+    "cut_registration": {
+      "grid": "four blind-test bridges from TC5 + calibration ledger 144 -> 30 -> 24 -> 20 -> 12",
+      "boundary": "deployment sample endpoints exclusive",
+      "excluded": [
+        "calibration-only planted ground truth",
+        "runs with ground-truth table access"
+      ],
+      "justification": "finite sealable deployment slice; cut is registered residue",
+      "registered_at": "2026-12-06T18:30:00+08:00"
+    },
+    "pinned_command": "pending: tools/leave_one_out_validation.py --pinned-env v01 (harness not yet implemented; this row pre-registers the slice)",
+    "environment": "python 3.13.14; exact integer/identity matching; no float",
+    "input_bytes": "blind set FS-4 @ theoretical-cartography-corpus b56d34b5",
+    "unedited_output": "pending (no run yet)"
+  },
+  "budget": {
+    "t": "weeks",
+    "L": "1 row",
+    "k": "1",
+    "E": "none (harness not supplied)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-06T18:30:00+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0044",
+      "note": "Mining batch deep-mine M1; purpose=矿仓深采; TC4 Boundary Six deployment-scale leave-one-out; d_deficit=1 because harness not supplied."
+    }
+  ]
+}
