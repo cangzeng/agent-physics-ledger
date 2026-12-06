@@ -75,3 +75,10 @@ on the books.
 
 Anchor form: `agent-physics-ledger/rows/PHY-0001.json@<40-hex-commit-sha>:"<verbatim prefix>"`.
 A commit sha, not a branch; a quote prefix, not a line number.
+
+## Batch 2 (2026-12-06): open-problem inventory
+
+Three physics open questions from `truncation-spacetime-corpus` volume C are filed as
+`PHY-0004..0006` **inventory**, not sealable-fragment closures. See
+`docs/OPEN-PROBLEM-INTAKE-2026-12-06.md` and `docs/SELECTION-PHYSICS-BATCH2.md`; the four
+physics fields are explicitly "不涉及" because no frozen quantitative slice exists yet.
