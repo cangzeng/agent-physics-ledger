@@ -82,3 +82,9 @@ Three physics open questions from `truncation-spacetime-corpus` volume C are fil
 `PHY-0004..0006` **inventory**, not sealable-fragment closures. See
 `docs/OPEN-PROBLEM-INTAKE-2026-12-06.md` and `docs/SELECTION-PHYSICS-BATCH2.md`; the four
 physics fields are explicitly "不涉及" because no frozen quantitative slice exists yet.
+
+## Batch 3 (2026-12-06): 37-row physics inventory migration
+
+The 37 physics rows from `agent-math-ledger` are carried as `PHY-0007..0043` inventory.
+See `docs/PHYSICS-INVENTORY-BATCH3.md`, `docs/SELECTION-PHYSICS-BATCH3.md`, and the
+batch-3 table in `docs/DEDUP.md`. The six external-refutation rows remain in math-ledger.
