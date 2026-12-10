@@ -1,5 +1,6 @@
 {
   "register": "physics",
+  "entry_ladder": [],
   "cards": [
     {
       "card_id": "PHY-0001/measure",
