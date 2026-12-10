@@ -1,0 +1,100 @@
+{
+  "row_id": "PHY-0001",
+  "object_registration": {
+    "lane": "conjecture",
+    "series": "judgment0-formal-instances",
+    "object_name": "Fano direction asymmetry on a frozen Bernoulli sample family",
+    "statement_en": "For U uniform on {0,1}^n and candidate C a deterministic function of U with anchor error rate p on a frozen window, the Fano-type lower bound I(C;U) >= 1-h2(p) is symmetric under p -> 1-p; therefore the bound alone cannot distinguish agreement from reversal.",
+    "source_anchor": "judgment-corpus/attachments/AI判词0.pdf@f6a36e37c4ae51db64e083e3c08c4699d3186b39:\"4.4 定量锚点：误差与信息之界及其方向残差\"",
+    "source_quote": "h₂(p) = h₂(1−p)。于是下界函数 b(p) = 1 − h₂(p) 在 p 越过二分之一之后回升",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "formal-fragment",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 0,
+    "backend_declaration": {
+      "backend": "python-exact-rational",
+      "n_supplied": 1,
+      "status": "declared"
+    },
+    "refutation_shape": [
+      "a frozen sample of length n where the measured I(C;U) falls below 1-h2(p) outside the registered band => FALSIFIED",
+      "a source retraction of the symmetry claim in Judgment 0 4.4 => overturn via new certificate"
+    ],
+    "anchor_literal_substrings": [
+      "h₂(p) = h₂(1−p)",
+      "方向条件必须在界外另行约定",
+      "1 − h₂(p)"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "definition recorded; no settlement",
+      "L1": "conditional framework",
+      "L2": "not reached",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
+      "registered_at": "2026-12-05T00:00:00Z",
+      "note": "registered before any observation; Judgment 0 4.3"
+    },
+    "tolerance_band": {
+      "value": "±1e-12 on the binary entropy evaluation (exact rational arithmetic)",
+      "stipulated_by": "registrar"
+    },
+    "direction_stipulations": {
+      "rule": "agreement = candidate equals reference within tolerance on frozen samples; p>1/2 counts as reversal, not agreement",
+      "false_accept": "count of frozen samples accepted while outside band",
+      "false_reject": "count of frozen samples rejected while inside band",
+      "stipulated_by": "registrar",
+      "note": "direction stipulated outside the bound per Judgment 0 4.4"
+    },
+    "cut_registration": {
+      "grid": "all binary strings of length n in {8,16,32}",
+      "boundary": "window endpoints exclusive",
+      "excluded": [
+        "p values outside [0,1]",
+        "hardware-level bit flips (second layer handled in PHY-0003)"
+      ],
+      "justification": "finite sealable slice; cut is registered residue, not erased",
+      "registered_at": "2026-12-05T00:00:00Z"
+    },
+    "pinned_command": "python checker/test_fano_direction.py --pinned-env v01",
+    "environment": "python 3.13.12; stdlib fractions; seed 20261205",
+    "input_bytes": "sha256:frozen-sample-family-v01",
+    "unedited_output": "pending machine recomputation; no closure claimed",
+    "pinned_environment": "python >= 3.8, stdlib only, no network",
+    "expected_output": "OK fano-symmetry points=189 worst_abs_diff<=1e-12",
+    "command_note": "the earlier command form `python -m unittest checker.test_fano_direction --pinned-env v01` cannot run: unittest treats the trailing flag as a test name. Replaced 2026-10-10 with the script form, which parses --pinned-env itself."
+  },
+  "budget": {
+    "t": 0,
+    "L": 0,
+    "k": 1,
+    "E": 0
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-05T20:05:00Z",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0001",
+      "note": "preregistered selection S1-S4 satisfied; dedup DEDUP.md no overlap"
+    },
+    {
+      "at": "2026-10-10",
+      "actor": "builder",
+      "event": "checker/test_fano_direction.py written; pinned_command declared and run twice in the working copy",
+      "receipt": "OK fano-symmetry points=189 worst_abs_diff=0.000e+00, replay identical"
+    }
+  ]
+}
