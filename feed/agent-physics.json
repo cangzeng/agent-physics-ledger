@@ -14,11 +14,16 @@
       "cut_grid": "all binary strings of length n in {8,16,32}",
       "backend": "python-exact-rational",
       "n_supplied": 1,
-      "state": "MATERIAL_DEBT",
-      "missing": [
-        "pinned_command",
-        "expected_output"
-      ],
+      "command": "python checker/test_fano_direction.py --pinned-env v01",
+      "expected_output": "OK fano-symmetry points=189 worst_abs_diff<=1e-12",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK fano-symmetry points",
+        "seconds": 0.5,
+        "trace_sha256": "ece3730714b8d68edd7b25dc80dae4a6df372a0d2531cc768e5d0b5e7cf24de0"
+      },
       "refutation_shape": [
         "a frozen sample of length n where the measured I(C;U) falls below 1-h2(p) outside the registered band => FALSIFIED",
         "a source retraction of the symmetry claim in Judgment 0 4.4 => overturn via new certificate"
@@ -38,11 +43,16 @@
       "cut_grid": "64 enumerated grid instances with condition_time and window_open fields",
       "backend": "python-exact-finite-grid",
       "n_supplied": 1,
-      "state": "MATERIAL_DEBT",
-      "missing": [
-        "pinned_command",
-        "expected_output"
-      ],
+      "command": "python checker/test_mixed_court_admission.py --pinned-env v01",
+      "expected_output": "OK mixed-court-admission instances=64 false_accept=0 false_reject=0",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK mixed-court-admission instances",
+        "seconds": 0.5,
+        "trace_sha256": "8fee7972405d6c092debfdcae0e9ef23fdb7f7dd5032683ff0303b14a8159498"
+      },
       "refutation_shape": [
         "a frozen grid instance admitted by the predicate whose condition was in fact fixed after the window opened => FALSIFIED",
         "a source retraction of the section 6 two-condition admission rule => overturn via new certificate"
@@ -62,11 +72,17 @@
       "cut_grid": "p = k/1000 for k=1..999 (all rational points)",
       "backend": "python-fraction-vs-integer-log-rational",
       "n_supplied": 2,
+      "command": null,
+      "expected_output": null,
       "state": "MATERIAL_DEBT",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "tolerance_band: '0 exact rational equality at registered grid points' conflicts with h2(p) being irrational for generic rational p; a finite declared band must be fixed before either implementation is written",
+        "checker/test_independent_entropy.py does not exist in the tree",
+        "second independent arithmetic path not vendored: n_supplied=2 declared, both paths absent from this repository"
       ],
+      "receipt": null,
       "refutation_shape": [
         "any p on the frozen rational grid where the two implementations differ beyond tolerance => FALSIFIED",
         "a source retraction of the independent-implementation discipline => overturn via new certificate"
@@ -86,11 +102,13 @@
       "cut_grid": "不涉及（开放问题登记；无冻结样本）",
       "backend": "none (open-problem inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a manifold-like causal set with two non-conformal continuum limits",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -110,11 +128,13 @@
       "cut_grid": "不涉及（开放问题登记；无冻结样本）",
       "backend": "none (open-problem inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a derivation that fixes η but changes the Einstein-equation output outside the registered convention",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -134,11 +154,13 @@
       "cut_grid": "不涉及（开放问题登记；无冻结样本）",
       "backend": "none (open-problem inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "two convention assignments yielding opposite verdicts on the same physical configuration",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -158,11 +180,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a registered physical model/reading contradicting the migrated statement",
         "source retraction or replacement of the cited passage => new certificate path"
@@ -182,11 +206,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a registered physical model/reading contradicting the migrated statement",
         "source retraction or replacement of the cited passage => new certificate path"
@@ -206,11 +232,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "the observation itself: any of the three measurements landing outside its registered band refutes the conditional framework",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -230,11 +258,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a constraint family for which Djoint can be proved empty (the framework is then silent on every downstream item), OR an explicit family whose Q0 scan returns a non-empty window with the scan trace attached, and the D3 tier-switch record; either one settles the row",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -254,11 +284,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "two inequivalent closed forms both consistent with the Weyl coefficients and the spectral action (C is then not unique, falsifying the premise), OR one closed form plus a re-run of the compatibility theorem with it substituted (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -278,11 +310,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "two configurations with different kappa but identical values of every registered observable once s is fixed (falsifies the claim as stated), OR s pinned by an independent route plus a kappa readout reproducible from the registered data (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -302,11 +336,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a non-trivial constraint family that passes all five premises with the joint-compatibility table filled in (receipt), OR a proof that the five premises are jointly unsatisfiable, which is the paper's own master falsification channel (refutation with the no-go derivation attached)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -326,11 +362,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "an N > 22 at which the r=1 or r=3 polynomial readout fails (the whole readout is then falsified, not just r=2), OR a closed form for r=2 checked against the value-by-value master table of Appendix H (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -350,11 +388,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "two microscopic implementations that both satisfy P1-P4 but yield different eta, with no independent selection principle between them (this turns eta = 1 into a convention), OR one model family whose eta is computed rather than fitted (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -374,11 +414,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a proof that P1-P4 are jointly unsatisfiable, OR a model that satisfies them only because its degree count was reverse-engineered from the area law (which makes P1 vacuous)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -398,11 +440,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a case that satisfies (i) and (ii) but can only answer (iii) with 'a suitable carrier has not yet been constructed' - the post hoc risk the paper itself names - OR a theory in which (iii) is decided (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -422,11 +466,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a no-go argument that no carrier can satisfy (iii) under (i)-(ii), OR an explicit carrier with its excitation spectrum computed (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -446,11 +492,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a derivation of (b) from (a) that adds no premise (this would close the row against the paper's own claim), OR a proof that every such derivation needs a new premise (receipt for the paper's position)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -470,11 +518,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a computed discrimination curve showing the two hypotheses are indistinguishable at the declared precision (refutation of the existence claim for that class), OR a threshold-fixed test executed on public data with the separation realised (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -494,11 +544,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "an ensemble average in which q remains a free fit (the 'structural relation' then reduces to a dimensional one), OR a computation fixing q from the microscopic ensemble (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -518,11 +570,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "two models satisfying the framework's premises that yield alpha differing by orders of magnitude (refutation of the O(1) claim), OR a computation of alpha with its inputs listed (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -542,11 +596,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a concrete model in which Eq. (5) fails, or in which the Jacobian degenerates exactly where the framework needs it (refutation), OR a worked model with the correspondence verified and the Jacobian's rank computed (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -566,11 +622,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a downstream number that changes beyond the declared precision when the measure changes, with both numbers attached (refutation of measure-independence), OR a sensitivity table over at least two measures (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -590,11 +648,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "one failure criterion that cannot be traced to a row index, or one constant with no registered source, or one prediction with no falsification entry (refutation), OR a machine check that walks the three circuits and reports zero open ends (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -614,11 +674,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a counterexample graph family whose spectral dimension converges to a value other than 4 under the frozen rule (refutation of N9), OR a proof of convergence with the frozen rule's version pinned (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -638,11 +700,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "any of the seven that cannot be run under the frozen rule (missing data window, undefined estimator), OR seven runs with outputs and uncertainties attached (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -662,11 +726,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a family with spectral gap decaying faster than logarithmically (triggers the first falsification criterion of Section 2.4), OR a proof of the logarithmic bound (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -686,11 +752,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a no-go showing no such sequence exists for the target group (refutation), OR an explicit sequence with the density and continuum-limit checks computed (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -710,11 +778,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "one debt whose settlement changes a theorem statement (it was a defect, not a debt), OR per-entry settlements with the affected theorem named and unchanged (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -734,11 +804,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a recomputed dL whose growth is not exponential, or exponential with a different exponent that no longer matches the registered value (refutation, as the entry's own criterion states), OR a recomputation table at two or more hypergraph arities (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -758,11 +830,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "three definitions yielding three different scalings with no selection principle (the state the paper describes), OR one definition frozen plus a recomputation of the exponent (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -782,11 +856,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a derivation of one premise from the other two (refutation: that premise was redundant), OR three independence witnesses, one per pair (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -806,11 +882,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "an entry that cannot be executed under the frozen rule (undefined estimator, missing window), OR executed entries with verdicts and artifacts attached (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -830,11 +908,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a proof that deff satisfies the defining properties of a spectral function of the representation object, OR a proof that it cannot (receipt for the demotion branch), OR an example showing the two readings give different D.2-4 (refutation of consistency)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -854,11 +934,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a proof that no local action reproduces the registered energy-momentum tensor (refutation of the construction programme), OR an explicit action whose variation yields the registered tensor (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -878,11 +960,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a pair of bulk objects the functor fails to relate as an equivalence requires (refutation), OR the equivalence proved with its unit and counit constructed (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -902,11 +986,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "an explicit parameter in the exceptional set (refutation of emptiness), OR a proof that the exceptional set is empty (receipt), OR an explicit parametrization of the set (receipt in the weaker, characterization form)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -926,11 +1012,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a regularization under which the counting law changes (refutation of W2), OR proofs of W1 and W2 with the correspondence decided either way (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -950,11 +1038,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a deformation satisfying the three conditions whose d2(1,1) image is not annihilated (refutation), OR the error bound derived with its constants explicit (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -974,11 +1064,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a morphism composition for which the functor fails to preserve structure (refutation with the composition attached), OR a complete type check with every composition verified (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -998,11 +1090,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a boundary example on which both candidate paths fail their own error bounds (refutation), OR one path fully formulated with conditions and bounds (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -1022,11 +1116,13 @@
       "cut_grid": "不涉及（库存登记；无冻结样本）",
       "backend": "none (bulk physics inventory)",
       "n_supplied": 0,
-      "state": "MATERIAL_DEBT",
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
       "missing": [
-        "pinned_command",
-        "expected_output"
+        "open-problem inventory: no frozen command, sealed slice not registered"
       ],
+      "receipt": null,
       "refutation_shape": [
         "a domain family whose critical rate grows slower than any exponential (refutation of the rate), OR the extension proved with the tensor-product construction explicit (receipt)",
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
@@ -1046,11 +1142,18 @@
       "cut_grid": "four blind-test bridges from TC5 + calibration ledger 144 -> 30 -> 24 -> 20 -> 12",
       "backend": "leave-one-out validation harness",
       "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
       "state": "MATERIAL_DEBT",
       "missing": [
         "pinned_command",
-        "expected_output"
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "tools/leave_one_out_validation.py harness not implemented",
+        "blind set FS-4 fixture not vendored; input_bytes cites theoretical-cartography-corpus@b56d34b5d2ba1b687e26ef7b1ec4962b8e333563",
+        "deployment-scale archive not supplied; leave-one-out run cannot be reproduced from this tree"
       ],
+      "receipt": null,
       "refutation_shape": [
         "any blind bridge not recovered at deployment scale => FALSIFIED for that fixture",
         "any false registration on the frozen blind set => FALSIFIED",
