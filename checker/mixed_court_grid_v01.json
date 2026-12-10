@@ -1,0 +1,393 @@
+{
+ "row_id": "PHY-0002",
+ "fixture": "mixed-court admission predicate, 64 frozen instances v01",
+ "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
+ "predicate": "admit iff condition_time < window_open and both present",
+ "instances": [
+  {
+   "id": "MC-001",
+   "condition_time": "2026-12-04T23:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-002",
+   "condition_time": "2026-12-04T22:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-003",
+   "condition_time": "2026-12-04T21:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-004",
+   "condition_time": "2026-12-04T20:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-005",
+   "condition_time": "2026-12-04T19:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-006",
+   "condition_time": "2026-12-04T18:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-007",
+   "condition_time": "2026-12-04T17:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-008",
+   "condition_time": "2026-12-04T16:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-009",
+   "condition_time": "2026-12-04T15:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-010",
+   "condition_time": "2026-12-04T14:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-011",
+   "condition_time": "2026-12-04T13:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-012",
+   "condition_time": "2026-12-04T12:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-013",
+   "condition_time": "2026-12-04T11:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-014",
+   "condition_time": "2026-12-04T10:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-015",
+   "condition_time": "2026-12-04T09:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-016",
+   "condition_time": "2026-12-04T08:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-017",
+   "condition_time": "2026-12-04T07:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-018",
+   "condition_time": "2026-12-04T06:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-019",
+   "condition_time": "2026-12-04T05:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-020",
+   "condition_time": "2026-12-04T04:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-021",
+   "condition_time": "2026-12-04T03:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-022",
+   "condition_time": "2026-12-04T02:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-023",
+   "condition_time": "2026-12-04T01:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-024",
+   "condition_time": "2026-12-04T00:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-025",
+   "condition_time": "2026-12-03T23:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-026",
+   "condition_time": "2026-12-03T22:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-027",
+   "condition_time": "2026-12-03T21:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-028",
+   "condition_time": "2026-12-03T20:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-029",
+   "condition_time": "2026-12-03T19:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-030",
+   "condition_time": "2026-12-03T18:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-031",
+   "condition_time": "2026-12-03T17:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-032",
+   "condition_time": "2026-12-03T16:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": true
+  },
+  {
+   "id": "MC-033",
+   "condition_time": "2026-12-05T13:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-034",
+   "condition_time": "2026-12-05T14:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-035",
+   "condition_time": "2026-12-05T15:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-036",
+   "condition_time": "2026-12-05T16:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-037",
+   "condition_time": "2026-12-05T17:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-038",
+   "condition_time": "2026-12-05T18:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-039",
+   "condition_time": "2026-12-05T19:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-040",
+   "condition_time": "2026-12-05T20:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-041",
+   "condition_time": "2026-12-05T21:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-042",
+   "condition_time": "2026-12-05T22:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-043",
+   "condition_time": "2026-12-05T23:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-044",
+   "condition_time": "2026-12-06T00:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-045",
+   "condition_time": "2026-12-06T01:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-046",
+   "condition_time": "2026-12-06T02:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-047",
+   "condition_time": "2026-12-06T03:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-048",
+   "condition_time": "2026-12-06T04:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-049",
+   "condition_time": "2026-12-06T05:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-050",
+   "condition_time": "2026-12-06T06:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-051",
+   "condition_time": "2026-12-06T07:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-052",
+   "condition_time": "2026-12-06T08:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-053",
+   "condition_time": "2026-12-06T09:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-054",
+   "condition_time": "2026-12-06T10:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-055",
+   "condition_time": "2026-12-06T11:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-056",
+   "condition_time": "2026-12-06T12:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-057",
+   "condition_time": "2026-12-06T13:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-058",
+   "condition_time": "2026-12-06T14:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-059",
+   "condition_time": "2026-12-06T15:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-060",
+   "condition_time": "2026-12-06T16:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-061",
+   "condition_time": "2026-12-06T17:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-062",
+   "condition_time": "2026-12-06T18:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-063",
+   "condition_time": "2026-12-06T19:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  },
+  {
+   "id": "MC-064",
+   "condition_time": "2026-12-06T20:00:00+08:00",
+   "window_open": "2026-12-05T12:00:00+08:00",
+   "label": false
+  }
+ ],
+ "input_bytes": "sha256:71935b23b14afb47c80d35a91ca10432b6b2ceedaab20672824fcbb9d73e77da"
+}
