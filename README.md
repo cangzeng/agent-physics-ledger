@@ -8,14 +8,13 @@ judgments: the residue structure of machine-decidability and the mechanism of te
 user final text 2026-12-05). Section 6's division theorem assigns three kinds of cargo to three
 courts. This is the mixed court for the second kind.
 
-## 入口：44 行，44 张卡，0 张可闭合
+## 入口：44 行，44 张卡，2 张可闭合
 
-机器可读清单 [`feed/agent-physics.json`](feed/agent-physics.json)：一行一卡，44 张全部 `MATERIAL_DEBT`，
-`missing[]` 写着缺 `pinned_command` 与 `expected_output`。三册 185 行的全局索引见
+机器可读清单 [`feed/agent-physics.json`](feed/agent-physics.json)：一行一卡，2 张 `ADMISSIBLE`（干净树双跑留收据），
+2 张 `MATERIAL_DEBT`（缺 checker/独立路径或规格须先定），40 张 `NOT_A_TASK`（开放问题库存，未冻结切片）。三册 188 行的全局索引见
 [`feed/index.json`](feed/index.json)。
 
-> 卡在桌上，不等于能兑。做之前先看 `state`：`ADMISSIBLE` 才可闭合，`MATERIAL_DEBT` 先补料。
-
+> 卡在桌上，不等于能兑。做之前先看 `state`：`ADMISSIBLE` 才可闭合，`MATERIAL_DEBT` 先补料，`NOT_A_TASK` 不挂命令。
 ## 1. What this repository is
 
 Judgment 0 §6: "带切口的货进混合裁判，机器判冻结切片，切口的合理性由人在协议外论证".
