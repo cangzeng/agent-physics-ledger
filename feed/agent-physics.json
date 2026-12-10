@@ -90,7 +90,7 @@
         "a source retraction of the independent-implementation discipline => overturn via new certificate"
       ],
       "read": "rows/PHY-0003.json",
-      "residual_code": "TRANSPORT"
+      "residual_code": "NO_HARNESS"
     },
     {
       "card_id": "PHY-0004/measure",
@@ -1203,7 +1203,7 @@
         "source protocol retraction or window shift => REVERSAL"
       ],
       "read": "rows/PHY-0044.json",
-      "residual_code": "TRANSPORT"
+      "residual_code": "NO_DEFINITION"
     }
   ],
   "count": 44
