@@ -1,0 +1,106 @@
+{
+  "row_id": "PHY-0046",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "ai-verdicts-corpus",
+    "field": "physics",
+    "object_name": "The light-cone lateness term in the leakage bound (sealed slice)",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "A:§5.7 port three and Prop. 5.2: evidence about a distant state carries a timestamp gap. The port is proved structurally and no quantitative term is given anywhere in the series. The cell asks what the port costs in the same units as A's information-theoretic anchor.",
+    "source_anchor": "ai-verdicts-corpus/QUESTIONS.md@b432d2ed23ad925135e48b5aa97496308eef8f7e:\"AV-09\"",
+    "source_quote": "light-cone lateness",
+    "volume": "A",
+    "volume_anchor": "ai-verdicts-corpus/attachments/text/AV-A.md@b432d2ed23ad925135e48b5aa97496308eef8f7e:\"light-cone lateness\"",
+    "volume_pdf": "ai-verdicts-corpus/attachments/AI Verdicts A;  The Boundary of the Verdict - The Residual Structure of Machine Decidability and the Mechanism of Temporal Leakage.pdf",
+    "volume_pdf_sha256": "19aebe82e74a00b2598ed8402bf7de1b4ec2b28ac1eeb87904d63f64165f1f52",
+    "provenance": {
+      "corpus": "ai-verdicts-corpus",
+      "commit": "b432d2ed23ad925135e48b5aa97496308eef8f7e",
+      "cell": "AV-09"
+    },
+    "admission": "pre-registered sealed slice; harness not supplied by the registrar; closure lane entered but not closeable today",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "sealable-validation-protocol",
+    "statement_zh": "A:§5.7 第三端口与命题 5.2：远方状态的信息以有限速度传播、尚未到达，故判据手中的证据总带时间戳缺口。该端口是结构性证明，全系列未给任何定量项。本行登记的问题是：把该端口折算到 A:Lemma-6.2 的同一单位下是多少。",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 1,
+    "backend_declaration": {
+      "backend": "pending harness",
+      "n_supplied": 0,
+      "status": "declared-not-supplied"
+    },
+    "refutation_shape": [
+      "the frozen slice returns a reading outside the tolerance band => FALSIFIED for that slice",
+      "the frozen slice returns a reading inside the band => SURVIVED receipt, not proof of the surrounding claim",
+      "source retraction or window switch after data => REVERSAL"
+    ],
+    "failure_branch_pays": "a reading outside the band is a refutation with the slice attached; a reading inside the band is a receipt and nothing more",
+    "anchor_literal_substrings": [
+      "light-cone lateness"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "filed: ai-verdicts-corpus/QUESTIONS.md AV-09 @b432d2ed23",
+      "L1": "protocol stated: window, tolerance, direction, cut registered",
+      "L2": "not reached: harness not supplied",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2027-01-01T00:00:00Z/2027-06-30T23:59:59Z",
+      "registered_at": "2026-12-10T14:33:29+08:00",
+      "note": "registered before any two-site series exists"
+    },
+    "tolerance_band": {
+      "value": "measured gap minus d/c within +/-10% of d/c",
+      "stipulated_by": "registrar",
+      "reason": "10% separates a propagation term from clock skew at the registered cadence"
+    },
+    "direction_stipulations": {
+      "rule": "agreement = the fitted latency term is positive and of the same order as A Lemma 6.2's anchor in its registered units",
+      "false_accept": "a gap attributed to propagation while the zero-separation control explains it as skew",
+      "false_reject": "a real d/c term dismissed as skew",
+      "stipulated_by": "registrar",
+      "note": "the port itself stays proved; only the term is at stake"
+    },
+    "cut_registration": {
+      "grid": "two sites, GNSS-disciplined clocks, one artefact, fixed query cadence, plus a zero-separation control pair",
+      "boundary": "window endpoints exclusive",
+      "excluded": [
+        "network retries",
+        "queueing above the declared percentile",
+        "reruns after seeing the distribution"
+      ],
+      "justification": "finite sealable slice; the control pair carries the skew cut",
+      "registered_at": "2026-12-10T14:33:29+08:00"
+    },
+    "pinned_command": "pending: two-site harness not supplied; slice pre-registered only",
+    "environment": "python 3.13.14; paired timestamps; skew estimated on the control pair",
+    "input_bytes": "paired timestamps, raw, hashed before analysis",
+    "unedited_output": "pending (no run yet)"
+  },
+  "budget": {
+    "t": "weeks once a harness exists",
+    "L": "1 row",
+    "k": "1",
+    "E": "none (harness not supplied)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-10T14:33:29+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0046",
+      "note": "A:§5.7 port three. d_deficit=1, no two-site series held. A receipt here supplies the term or shows it is not of the same order; it does not refute the port."
+    }
+  ]
+}

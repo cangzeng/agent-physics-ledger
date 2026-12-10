@@ -1,0 +1,107 @@
+{
+  "row_id": "PHY-0045",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "ai-verdicts-corpus",
+    "field": "physics",
+    "object_name": "Drift-rate calibration of identity (sealed slice)",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "A:§9.3 item five: the exponential decay is used as a shape only; the actual decay of identity in a given instrument is an empirical parameter. This row seals the restart condition as a finite slice: one instrument, one stable artefact, fixed cadence.",
+    "source_anchor": "ai-verdicts-corpus/QUESTIONS.md@b432d2ed23ad925135e48b5aa97496308eef8f7e:\"AV-08\"",
+    "source_quote": "the calibration of the drift rate against a real measurement process",
+    "volume": "A",
+    "volume_anchor": "ai-verdicts-corpus/attachments/text/AV-A.md@b432d2ed23ad925135e48b5aa97496308eef8f7e:\"the calibration of the drift rate against a real measurement process\"",
+    "volume_pdf": "ai-verdicts-corpus/attachments/AI Verdicts A;  The Boundary of the Verdict - The Residual Structure of Machine Decidability and the Mechanism of Temporal Leakage.pdf",
+    "volume_pdf_sha256": "19aebe82e74a00b2598ed8402bf7de1b4ec2b28ac1eeb87904d63f64165f1f52",
+    "provenance": {
+      "corpus": "ai-verdicts-corpus",
+      "commit": "b432d2ed23ad925135e48b5aa97496308eef8f7e",
+      "cell": "AV-08"
+    },
+    "admission": "pre-registered sealed slice; harness not supplied by the registrar; closure lane entered but not closeable today",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "sealable-validation-protocol",
+    "statement_zh": "A:§9.3 第五条：定理只把指数衰减当作形状，某一仪器中身份的实际衰减率是经验参数；重启条件是对同一对象的重复测量纵向记录。本行把该重启条件写成可封口切片：一台仪器、一件稳定器物、固定节拍。",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 1,
+    "backend_declaration": {
+      "backend": "pending harness",
+      "n_supplied": 0,
+      "status": "declared-not-supplied"
+    },
+    "refutation_shape": [
+      "the frozen slice returns a reading outside the tolerance band => FALSIFIED for that slice",
+      "the frozen slice returns a reading inside the band => SURVIVED receipt, not proof of the surrounding claim",
+      "source retraction or window switch after data => REVERSAL"
+    ],
+    "failure_branch_pays": "a reading outside the band is a refutation with the slice attached; a reading inside the band is a receipt and nothing more",
+    "anchor_literal_substrings": [
+      "the calibration of the drift rate against a real measurement process"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "filed: ai-verdicts-corpus/QUESTIONS.md AV-08 @b432d2ed23",
+      "L1": "protocol stated: window, tolerance, direction, cut registered",
+      "L2": "not reached: harness not supplied",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2027-01-01T00:00:00Z/2027-12-31T23:59:59Z",
+      "registered_at": "2026-12-10T14:33:29+08:00",
+      "note": "registered before any measurement of this slice"
+    },
+    "tolerance_band": {
+      "value": "fitted decay constant within +/-5% of the reference instrument's",
+      "stipulated_by": "registrar",
+      "reason": "tolerance chosen to separate instrument classes, not to favour a claimant"
+    },
+    "direction_stipulations": {
+      "rule": "agreement = fitted constant inside the band AND the one-parameter exponential fit is not improved by a two-parameter Weibull fit at the same cadence",
+      "false_accept": "a Weibull-improved series booked as exponential",
+      "false_reject": "an exponential series rejected by the identity check",
+      "stipulated_by": "registrar",
+      "note": "direction is stipulated outside the bound; the shape claim is the only thing A asserts"
+    },
+    "cut_registration": {
+      "grid": "one instrument type, one artefact, monthly cadence, 13 points",
+      "boundary": "window endpoints exclusive",
+      "excluded": [
+        "instrument change mid-window",
+        "artefact replacement",
+        "operator retraining",
+        "any rerun after seeing the fit"
+      ],
+      "justification": "finite sealable metrology slice; the cut is registered residue, not erased",
+      "registered_at": "2026-12-10T14:33:29+08:00"
+    },
+    "pinned_command": "pending: tools not supplied by the registrar; slice pre-registered only",
+    "environment": "python 3.13.14; least squares on 13 points; raw series hashed before fitting",
+    "input_bytes": "13 repeated measurements of one artefact, raw, with timestamps",
+    "unedited_output": "pending (no run yet)"
+  },
+  "budget": {
+    "t": "weeks once a harness exists",
+    "L": "1 row",
+    "k": "1",
+    "E": "none (harness not supplied)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-10T14:33:29+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0045",
+      "note": "A:§9.3 item five. Physics because closure is a measurement inside a frozen window; d_deficit=1, no instrument series held."
+    }
+  ]
+}
