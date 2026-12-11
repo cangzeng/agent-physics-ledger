@@ -1,0 +1,105 @@
+{
+  "row_id": "PHY-0047",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "algebraic-stability-cosmological-structure-corpus",
+    "field": "physics",
+    "object_name": "AS-14: full fit of the neutrino mass matrix (the record refutes one ratio only)",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "- Source: volume H, the measured record on the neutrino ratio (squared mass differences about 7.4e-5 over 2.5e-3, i.e. about 0.030; the predicted value is about 2.5 times the observation and outside the usual error band). The volume states the opportunity cost explicitly: a full fit of the neutrino mass matrix was not done, so the record refutes that single ratio only, not the whole mass mechanism. - Currently decidable: the full fit, as a registered and unperformed task. - Receipt: the mass-matrix fit with its parameter count, the predicted-versus-observed table, and a verdict stated per ratio rather than per mechanism. - Certificate class: L2 + numerical. - Failure branch pays: a fit that ",
+    "source_anchor": "algebraic-stability-cosmological-structure-corpus/QUESTIONS.md@7161838cebb4dc892fa36a0a934e53f0df3313eb:\"AS-14\"",
+    "source_quote": "a full fit of the neutrino mass matrix was not done",
+    "volume": "H",
+    "volume_anchor": "algebraic-stability-cosmological-structure-corpus/attachments/text/AS-H.md@7161838cebb4dc892fa36a0a934e53f0df3313eb:\"a full fit of the neutrino mass matrix was not done\"",
+    "volume_pdf": "algebraic-stability-cosmological-structure-corpus/attachments/Algebraic Stability and Cosmological Structure H - Constraint Network Dynamics and the Mass Spectrum.pdf",
+    "volume_pdf_sha256": "e756316a0bddd5669abf1361d4f619016c860e343a3e7442de8d34c307002f20",
+    "provenance": {
+      "corpus": "algebraic-stability-cosmological-structure-corpus",
+      "commit": "7161838cebb4dc892fa36a0a934e53f0df3313eb",
+      "volume": "H",
+      "cell": "AS-14"
+    },
+    "admission": "quantified boundary registered; no mass-matrix dataset held by the registrar",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar"
+  },
+  "proposition_registration": {
+    "claim_class": "sealable-validation-protocol",
+    "statement_zh": "AS-14（H:Boundary record）：该记录只否证 0.030 这一个比值（预测约为观测的 2.5 倍，落在通常误差带外），而完整中微子质量矩阵拟合未做。本行登记的问题是：在给定质量序与振荡参数下，把整矩阵拟合到同一数据集，看单一比值失败是否传导为机制失败。",
+    "settlement_certificate_class": "Sigma",
+    "d_deficit": 1,
+    "backend_declaration": {
+      "backend": "pending dataset",
+      "n_supplied": 0,
+      "status": "declared-not-supplied"
+    },
+    "refutation_shape": [
+      "the frozen fit returns a tension outside the registered band => FALSIFIED for that slice",
+      "the frozen fit stays inside the band => SURVIVED receipt, not proof of the surrounding claim",
+      "source retraction or window switch after data => REVERSAL"
+    ],
+    "failure_branch_pays": "a tension outside the band is a refutation with the dataset attached; inside the band is a receipt and nothing more",
+    "anchor_literal_substrings": [
+      "a full fit of the neutrino mass matrix was not done"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "filed: AS QUESTIONS.md AS-14 @7161838c; text track AS-H.md",
+      "L1": "protocol stated: window, tolerance, direction, cut registered",
+      "L2": "not reached: no oscillation dataset supplied",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2027-01-01T00:00:00Z/2027-12-31T23:59:59Z",
+      "registered_at": "2026-12-11T21:40:00+08:00",
+      "note": "registered before any global-fit dataset is assembled by the registrar"
+    },
+    "tolerance_band": {
+      "value": "fit tension within the published 1-sigma band of the oscillation parameters",
+      "stipulated_by": "registrar",
+      "reason": "a single-ratio verdict of 2.5x cannot be carried over to the matrix without a fit"
+    },
+    "direction_stipulations": {
+      "rule": "agreement = the matrix fit does not worsen the single-ratio tension beyond the band",
+      "false_accept": "a fit that fixes the ratio by retuning an unregistered parameter",
+      "false_reject": "a real matrix tension dismissed as a ratio artefact",
+      "stipulated_by": "registrar"
+    },
+    "cut_registration": {
+      "grid": "published oscillation parameters plus one mass ordering, fixed before fitting",
+      "boundary": "window endpoints exclusive",
+      "excluded": [
+        "post-hoc parameter retuning",
+        "reruns after seeing the residual"
+      ],
+      "justification": "the record itself names the opportunity cost; this row seals it",
+      "registered_at": "2026-12-11T21:40:00+08:00"
+    },
+    "pinned_command": "pending: no oscillation dataset held; slice pre-registered only",
+    "environment": "python 3.13.14; published parameter values as inputs",
+    "input_bytes": "oscillation parameter table, hashed before analysis",
+    "unedited_output": "pending (no run yet)"
+  },
+  "budget": {
+    "t": "weeks once a dataset exists",
+    "L": "1 row",
+    "k": "1",
+    "E": "none (dataset not supplied)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-11T21:40:00+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0047",
+      "note": "AS-14. d_deficit=1, no dataset held. A receipt supplies the matrix verdict or shows the ratio failure does not propagate."
+    }
+  ]
+}
