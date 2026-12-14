@@ -74,7 +74,15 @@
   "unedited_output": "pending machine recomputation; no closure claimed",
   "pinned_environment": "python >= 3.8, stdlib only, no network",
   "expected_output": "OK fano-symmetry points=189 worst_abs_diff<=1e-12",
-  "command_note": "the earlier command form `python -m unittest checker.test_fano_direction --pinned-env v01` cannot run: unittest treats the trailing flag as a test name. Replaced 2026-10-10 with the script form, which parses --pinned-env itself."
+  "command_note": "the earlier command form `python -m unittest checker.test_fano_direction --pinned-env v01` cannot run: unittest treats the trailing flag as a test name. Replaced 2026-10-10 with the script form, which parses --pinned-env itself.",
+  "correction_set": {
+   "family": null,
+   "cardinality": null,
+   "symmetry_breaking_source": null,
+   "status": "not_registered",
+   "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
+   "noted_at": "2026-12-14"
+  }
  },
  "budget": {
   "t": 0,
@@ -95,6 +103,13 @@
    "event": "checker/test_fano_direction.py written; pinned_command declared and run twice in the working copy",
    "receipt": "OK fano-symmetry points=189 worst_abs_diff=0.000e+00, replay identical",
    "timestamp": "2026-10-10T00:00:00Z"
+  },
+  {
+   "timestamp": "2026-12-14T07:30:00Z",
+   "event": "slot_registered",
+   "actor": "registrar",
+   "note": "protocol_slots.correction_set added by the 2026-12-14 schema clause; status not_registered because the candidate family was never enumerated for this row",
+   "slot": "correction_set"
   }
  ]
 }

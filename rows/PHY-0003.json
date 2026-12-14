@@ -76,7 +76,15 @@
    "tolerance_band: '0 exact rational equality at registered grid points' conflicts with h2(p) being irrational for generic rational p; a finite declared band must be fixed before either implementation is written",
    "checker/test_independent_entropy.py does not exist in the tree",
    "second independent arithmetic path not vendored: n_supplied=2 declared, both paths absent from this repository"
-  ]
+  ],
+  "correction_set": {
+   "family": null,
+   "cardinality": null,
+   "symmetry_breaking_source": null,
+   "status": "not_registered",
+   "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
+   "noted_at": "2026-12-14"
+  }
  },
  "budget": {
   "t": 0,
@@ -98,6 +106,13 @@
    "actor": "builder",
    "row_id": "PHY-0003",
    "note": "spec defect recorded before any code; tolerance must be declared first, checker not to be written against the current 0-band"
+  },
+  {
+   "timestamp": "2026-12-14T07:30:00Z",
+   "event": "slot_registered",
+   "actor": "registrar",
+   "note": "protocol_slots.correction_set added by the 2026-12-14 schema clause; status not_registered because the candidate family was never enumerated for this row",
+   "slot": "correction_set"
   }
  ]
 }

@@ -74,7 +74,15 @@
     "pinned_command": "不涉及（库存登记；无已冻结命令）",
     "environment": "不涉及",
     "input_bytes": "不涉及",
-    "unedited_output": "不涉及（未产生输出）"
+    "unedited_output": "不涉及（未产生输出）",
+    "correction_set": {
+      "family": null,
+      "cardinality": null,
+      "symmetry_breaking_source": null,
+      "status": "not_registered",
+      "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
+      "noted_at": "2026-12-14"
+    }
   },
   "budget": {
     "t": "open-ended",
@@ -89,6 +97,13 @@
       "actor": "registrar",
       "row_id": "PHY-0040",
       "note": "Migrated from ROW-2026-0086 under two-step physics-only policy. Bulk physics inventory; not a sealable fragment; closure lane not entered."
+    },
+    {
+      "timestamp": "2026-12-14T07:30:00Z",
+      "event": "slot_registered",
+      "actor": "registrar",
+      "note": "protocol_slots.correction_set added by the 2026-12-14 schema clause; status not_registered because the candidate family was never enumerated for this row",
+      "slot": "correction_set"
     }
   ]
 }

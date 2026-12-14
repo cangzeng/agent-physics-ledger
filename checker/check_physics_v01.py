@@ -177,6 +177,110 @@ def registration_actor(r):
 # ---------- physics-port four-field gate ----------
 FOUR = ("frozen_window", "tolerance_band", "direction_stipulations", "cut_registration")
 
+# The fifth field arrived 2026-12-14 with 0C theorem 10. Rows registered before that date may
+# declare `not_registered`; rows after it may not, otherwise the escape hatch is permanent.
+CORRECTION_EFFECTIVE = "2026-12-14"
+
+
+def _registered_on(r):
+    ts = str((r["history"][0] or {}).get("timestamp", ""))[:10]
+    return ts
+
+
+def check_correction_set(rows, effective=CORRECTION_EFFECTIVE):
+    """Returns a list of violations (empty means the rows satisfy the fifth field).
+
+    Why this is not lenient: without a cardinality, "refuted" and "one hypothesis of the
+    conjunction is wrong" are the same row. Theorem 10 says an observation gives the boundary
+    of a candidate family (2^m minimal correction sets, m of them incomparable); locating the
+    culprit needs an extra source. A row that cannot name that source has not located
+    anything, and must not be allowed to close.
+    """
+    errs = []
+    for rid, r in rows.items():
+        ps = r.get("protocol_slots") or {}
+        cs = ps.get("correction_set")
+        if not isinstance(cs, dict) or not cs:
+            errs.append("%s: correction_set slot missing" % rid)
+            continue
+        status = cs.get("status")
+        if status not in ("registered", "not_registered"):
+            errs.append("%s: correction_set.status %r illegal" % (rid, status))
+            continue
+        closed = r["certificate_status"].get("state") != "SUSPENDED"
+        if status == "not_registered":
+            if not str(cs.get("reason") or "").strip():
+                errs.append("%s: correction_set not_registered without a reason" % rid)
+            if closed:
+                errs.append("%s: closed while the correction set is unlocated" % rid)
+            if _registered_on(r) >= effective:
+                errs.append("%s: registered on %s, after the clause took effect on %s, so it "
+                            "may not use not_registered" % (rid, _registered_on(r), effective))
+            continue
+        fam = cs.get("family")
+        if isinstance(fam, str):
+            if not fam.strip() or "若干" in fam or "several" in fam.lower():
+                errs.append("%s: correction_set.family is a placeholder" % rid)
+        elif not (isinstance(fam, list) and fam):
+            errs.append("%s: correction_set.family missing" % rid)
+        card = cs.get("cardinality")
+        if not isinstance(card, int) or isinstance(card, bool):
+            errs.append("%s: correction_set.cardinality must be an integer (null is unmeasured, "
+                        "not zero)" % rid)
+        elif card < 1:
+            errs.append("%s: correction_set.cardinality %d < 1" % (rid, card))
+        elif card > 1 and not str(cs.get("symmetry_breaking_source") or "").strip():
+            errs.append("%s: cardinality %d > 1 without a symmetry-breaking source -- the "
+                        "refutation is unlocated" % (rid, card))
+    return errs
+
+
+def gate_correction_set(rows):
+    errs = check_correction_set(rows)
+    if errs:
+        fail(errs[0] + ("  (+%d more)" % (len(errs) - 1) if len(errs) > 1 else ""))
+
+
+def _selftest():
+    """The fifth field must be able to refuse. Eight cases, no network, no repo."""
+    def row(state="SUSPENDED", ts="2026-12-12T00:00:00Z", slot=None):
+        return {
+            "row_id": "PHY-9999",
+            "history": [{"timestamp": ts, "event": "registered"}],
+            "certificate_status": {"state": state},
+            "protocol_slots": {"correction_set": slot} if slot is not None else {},
+        }
+
+    good = {"family": ["p"], "cardinality": 1, "symmetry_breaking_source": None,
+            "status": "registered", "reason": None, "noted_at": "2026-12-14"}
+    legacy = {"family": None, "cardinality": None, "symmetry_breaking_source": None,
+              "status": "not_registered", "reason": "predates the clause", "noted_at": "2026-12-14"}
+
+    def one(r):
+        return check_correction_set({"PHY-9999": r})
+
+    cases = []
+    cases.append(("registered, cardinality 1", one(row(slot=good)), False))
+    c3 = dict(good, cardinality=3, family=["p", "n", "k"])
+    cases.append(("cardinality 3 without source", one(row(slot=c3)), True))
+    c3b = dict(c3, symmetry_breaking_source="calibration run 2026-12-06")
+    cases.append(("cardinality 3 with source", one(row(slot=c3b)), False))
+    cases.append(("legacy not_registered, SUSPENDED", one(row(slot=legacy)), False))
+    cases.append(("legacy not_registered, VERIFIED", one(row(state="VERIFIED", slot=legacy)), True))
+    cases.append(("new row using not_registered", one(row(ts="2026-12-15T00:00:00Z", slot=legacy)), True))
+    cases.append(("slot missing", one(row()), True))
+    cases.append(("registered with cardinality null", one(row(slot=dict(good, cardinality=None))), True))
+
+    ok = True
+    for name, errs, want_fail in cases:
+        failed = bool(errs)
+        mark = "ok" if failed == want_fail else "MISMATCH"
+        ok &= failed == want_fail
+        print("  %-34s errors=%d want_fail=%s %s" % (name, len(errs), want_fail, mark))
+    print("RESULT: %s" % ("POISON PASS" if ok else "POISON FAIL"))
+    return 0 if ok else 1
+
+
 def gate_physics_fields(rows):
     for rid, r in rows.items():
         if not rid.startswith("PHY-"):
@@ -248,6 +352,8 @@ def scoreboard(rows):
     return demand
 
 def main():
+    if "--selftest" in sys.argv:
+        sys.exit(_selftest())
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     rows_dir = args[0] if args else "rows"
     tag_spec = None
@@ -258,6 +364,7 @@ def main():
     rows = load(rows_dir)
     for rid, r in rows.items(): base_check(rid, r)
     gate_conjecture(rows); gate_duel(rows); gate_repair(rows); gate_physics_fields(rows)
+    gate_correction_set(rows)
     scoreboard(rows)
     print("CHECKER PHYSICS v0.1-PORT DONE.")
 

@@ -78,7 +78,15 @@
    "tools/leave_one_out_validation.py harness not implemented",
    "blind set FS-4 fixture not vendored; input_bytes cites theoretical-cartography-corpus@b56d34b5d2ba1b687e26ef7b1ec4962b8e333563",
    "deployment-scale archive not supplied; leave-one-out run cannot be reproduced from this tree"
-  ]
+  ],
+  "correction_set": {
+   "family": null,
+   "cardinality": null,
+   "symmetry_breaking_source": null,
+   "status": "not_registered",
+   "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
+   "noted_at": "2026-12-14"
+  }
  },
  "budget": {
   "t": "weeks",
@@ -100,6 +108,13 @@
    "actor": "builder",
    "row_id": "PHY-0044",
    "note": "pre-registered validation slice; closure lane not entered until harness and blind set are supplied"
+  },
+  {
+   "timestamp": "2026-12-14T07:30:00Z",
+   "event": "slot_registered",
+   "actor": "registrar",
+   "note": "protocol_slots.correction_set added by the 2026-12-14 schema clause; status not_registered because the candidate family was never enumerated for this row",
+   "slot": "correction_set"
   }
  ]
 }

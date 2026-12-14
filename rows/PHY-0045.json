@@ -87,7 +87,15 @@
     "pinned_command": "pending: tools not supplied by the registrar; slice pre-registered only",
     "environment": "python 3.13.14; least squares on 13 points; raw series hashed before fitting",
     "input_bytes": "13 repeated measurements of one artefact, raw, with timestamps",
-    "unedited_output": "pending (no run yet)"
+    "unedited_output": "pending (no run yet)",
+    "correction_set": {
+      "family": null,
+      "cardinality": null,
+      "symmetry_breaking_source": null,
+      "status": "not_registered",
+      "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
+      "noted_at": "2026-12-14"
+    }
   },
   "budget": {
     "t": "weeks once a harness exists",
@@ -102,6 +110,13 @@
       "actor": "registrar",
       "row_id": "PHY-0045",
       "note": "A:§9.3 item five. Physics because closure is a measurement inside a frozen window; d_deficit=1, no instrument series held."
+    },
+    {
+      "timestamp": "2026-12-14T07:30:00Z",
+      "event": "slot_registered",
+      "actor": "registrar",
+      "note": "protocol_slots.correction_set added by the 2026-12-14 schema clause; status not_registered because the candidate family was never enumerated for this row",
+      "slot": "correction_set"
     }
   ]
 }
