@@ -20,6 +20,33 @@ TOPLEVEL_EXTRA = {"replaces", "planted_defect"}   # v0.3 whitelisted top-level f
 REGISTRAR = "registrar"
 BEACON_ID = "PHY-0001"
 REG_EVENTS = ("registered", "beacon_registered", "registrar_own_claim_demoted")
+RELATED_ACTORS = "registry/related-actors.json"
+
+
+def load_related_actors(path=RELATED_ACTORS):
+    """Actors declared by the registrar as not independent of the registrar.
+
+    Why a file and not a recollection: the scoreboard's only defence against self-supply
+    dressed as external demand is a set-membership test, and a set that lives in someone's
+    memory cannot be tested. Fail-closed -- a malformed file stops the run instead of
+    silently scoring every actor as external, which is the direction that would flatter
+    the register.
+    """
+    if not os.path.exists(path):
+        return frozenset()
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+        actors = d["actors"]
+        if not isinstance(actors, dict):
+            raise ValueError("actors must be an object")
+        for name, meta in actors.items():
+            if not isinstance(name, str) or not name.strip():
+                raise ValueError("actor name must be a non-empty string")
+            if not isinstance(meta, dict) or not str(meta.get("relation") or "").strip():
+                raise ValueError("actor %r lacks a relation" % name)
+        return frozenset(actors)
+    except Exception as e:
+        raise SystemExit("RELATED-ACTORS FAIL: %s (%s)" % (path, e))
 
 def fail(msg):
     print(f"CHECK REJECT: {msg}"); sys.exit(1)
@@ -281,6 +308,41 @@ def _selftest():
     return 0 if ok else 1
 
 
+def _selftest_actors():
+    """The related-actor table must be able to refuse, like everything else here."""
+    import tempfile
+    d = tempfile.mkdtemp(prefix="actors-")
+    absent = os.path.join(d, "none.json")
+    good = os.path.join(d, "good.json")
+    bad = os.path.join(d, "bad.json")
+    open(good, "w", encoding="utf-8").write(
+        '{"actors": {"someone": {"relation": "registrar-alternate"}}}')
+    open(bad, "w", encoding="utf-8").write('{"actors": {"someone": {"relation": ""}}}')
+
+    cases = []
+    cases.append(("file absent -> empty set", lambda: load_related_actors(absent), frozenset()))
+    cases.append(("well-formed -> declared set",
+                  lambda: load_related_actors(good), frozenset({"someone"})))
+    cases.append(("malformed -> stops the run", lambda: load_related_actors(bad), SystemExit))
+
+    ok = True
+    for name, fn, want in cases:
+        try:
+            got = fn()
+            status = "returned %r" % (sorted(got),)
+            good_case = (got == want)
+        except SystemExit as e:
+            status = "refused: %s" % str(e)[:40]
+            good_case = (want is SystemExit)
+        except Exception as e:                      # noqa: BLE001
+            status = "crash %s" % type(e).__name__
+            good_case = False
+        ok &= good_case
+        print("  %-30s %-45s %s" % (name, status, "ok" if good_case else "MISMATCH"))
+    print("ACTORS RESULT: %s" % ("FAIL-CLOSED PASS" if ok else "FAIL-CLOSED FAIL"))
+    return 0 if ok else 1
+
+
 def gate_physics_fields(rows):
     for rid, r in rows.items():
         if not rid.startswith("PHY-"):
@@ -303,7 +365,7 @@ def gate_physics_fields(rows):
             fail(f"{rid}: refutation_shape needs at least two machine-decidable branches")
         if "d_deficit" not in pr: fail(f"{rid}: d_deficit declaration missing")
 
-def scoreboard(rows):
+def scoreboard(rows, related=frozenset()):
     if not rows: fail("rows/ is empty: an empty register cannot produce a valid scoreboard")
     if BEACON_ID not in rows: fail(f"beacon row {BEACON_ID} missing")
     demand = calibration = registrar = self_dealt = 0.0
@@ -327,9 +389,13 @@ def scoreboard(rows):
                               if h.get("event") in ("state_transition", "Sigma trace closure",
                                                     "certificate_closure", "alignment_closure")), None)
         claimant = registration_actor(r)
-        same_actor = bool(claimant and closure_actor and claimant == closure_actor
-                          and closure_actor != REGISTRAR)
-        if closure_actor == REGISTRAR:
+        # Identity normalisation: a declared registrar-related account IS the registrar for
+        # scoring purposes. Without this, the registrar could open a row as one account and
+        # close it as another and the scoreboard would call the difference external demand.
+        ident = lambda a: REGISTRAR if (a == REGISTRAR or a in related) else a
+        same_actor = bool(claimant and closure_actor and ident(claimant) == ident(closure_actor)
+                          and ident(closure_actor) != REGISTRAR)
+        if ident(closure_actor) == REGISTRAR:
             lane = "registrar"
         elif same_actor:
             # Self-dealt closure: same actor string opened and closed the row. This is the
@@ -349,11 +415,15 @@ def scoreboard(rows):
     print(f"  CALIBRATION (L0+0)    : {calibration:5.1f}  (NOT demand evidence)")
     print(f"  REGISTRAR-AUTHORED    : {registrar:5.1f}  (excluded)")
     print(f"  SELF-DEALTING         : {self_dealt:5.1f}  (same-actor closure; excluded)")
+    if related:
+        print("  RELATED ACTORS        : %s  (scored as registrar)" % ", ".join(sorted(related)))
     return demand
 
 def main():
     if "--selftest" in sys.argv:
-        sys.exit(_selftest())
+        rc = _selftest()
+        rc |= _selftest_actors()
+        sys.exit(rc)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     rows_dir = args[0] if args else "rows"
     tag_spec = None
@@ -365,7 +435,7 @@ def main():
     for rid, r in rows.items(): base_check(rid, r)
     gate_conjecture(rows); gate_duel(rows); gate_repair(rows); gate_physics_fields(rows)
     gate_correction_set(rows)
-    scoreboard(rows)
+    scoreboard(rows, load_related_actors(os.path.join(os.path.dirname(rows_dir) or ".", RELATED_ACTORS)))
     print("CHECKER PHYSICS v0.1-PORT DONE.")
 
 if __name__ == "__main__":

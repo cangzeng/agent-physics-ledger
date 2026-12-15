@@ -48,15 +48,18 @@
    "note": "registered before any observation; Judgment 0 4.3"
   },
   "tolerance_band": {
-   "value": "0 (exact rational equality at registered grid points)",
-   "stipulated_by": "registrar"
+   "value": "2^-57 absolute on the interval enclosure each path returns; agreement = the two enclosures intersect. Each path truncates its series at 2^-58, so the band is a consequence of the truncation, not a number fitted to a reading",
+   "stipulated_by": "registrar",
+   "amended_at": "2026-12-15",
+   "amendment_note": "ordering stated plainly: the row was registered 2026-12-05 with the unreachable band '0 exact rational equality'; the defect was recorded 2026-12-10 by the builder BEFORE any code existed; the finite band was declared in the harness header on 2026-12-12, before the harness body was written; it was transcribed into the row 2026-12-15. The transcription is after the fact and therefore cannot serve as this row's pre-registration -- it is recorded as a transcription, not laundered into a freeze."
   },
   "direction_stipulations": {
-   "rule": "agreement = both implementations return the same rational at each frozen grid point",
-   "false_accept": "count of grid points accepted while unequal",
-   "false_reject": "count of grid points rejected while equal",
+   "rule": "agreement = the two rational interval enclosures intersect at each frozen grid point",
+   "false_accept": "grid points where the enclosures intersect while one of them excludes h2(p)",
+   "false_reject": "grid points where the enclosures are disjoint although both contain h2(p)",
    "stipulated_by": "registrar",
-   "note": "exact rational arithmetic; no direction issue"
+   "amended_at": "2026-12-15",
+   "note": "exact rational arithmetic on the decision path; float appears only in the evidence channel"
   },
   "cut_registration": {
    "grid": "p = k/1000 for k=1..999 (all rational points)",
@@ -68,15 +71,11 @@
    "justification": "finite rational grid; implementation residue registered, not erased",
    "registered_at": "2026-12-05T00:00:00Z"
   },
-  "pinned_command": "python -m unittest checker.test_independent_entropy --pinned-env v01",
-  "environment": "python 3.13.12; stdlib fractions + independent integer-log path; seed 20261205",
+  "pinned_command": "python checker/test_independent_entropy.py --pinned-env v01",
+  "environment": "python 3.13.16 on the registrar machine / 3.12.7 in the submitting session; stdlib fractions only, no network, no writes; seed 20261205",
   "input_bytes": "sha256:rational-entropy-grid-v01",
-  "unedited_output": "pending machine recomputation; no closure claimed",
-  "material_debt": [
-   "tolerance_band: '0 exact rational equality at registered grid points' conflicts with h2(p) being irrational for generic rational p; a finite declared band must be fixed before either implementation is written",
-   "checker/test_independent_entropy.py does not exist in the tree",
-   "second independent arithmetic path not vendored: n_supplied=2 declared, both paths absent from this repository"
-  ],
+  "unedited_output": "OK independent-entropy points=999 agree=999 monotone=499 symmetric=999 gap<=2^-57 width<=2^-58\ntrace_sha256=ea8cb3b9b536d738f7dc80cc10624d919ecb84a4266dabd9498b1ca88ad4ddd1\n(registrar run, 2026-12-15, python 3.13.16, 6.7 s, exit 0; byte-identical trace hash across two consecutive runs and against the submitting session's own run)",
+  "material_debt": [],
   "correction_set": {
    "family": null,
    "cardinality": null,
@@ -84,7 +83,12 @@
    "status": "not_registered",
    "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
    "noted_at": "2026-12-14"
-  }
+  },
+  "expected_output": "OK independent-entropy points=999 agree=999 monotone=499 symmetric=999 gap<=2^-57 width<=2^-58",
+  "material_debt_cleared_at": "2026-12-15",
+  "material_debt_residue": [
+   "backend_declaration.backend still reads 'python-fraction-vs-integer-log-rational', but the second path supplied is a Mercator series path, not an integer-log path. The name is retained rather than silently renamed; the mismatch is recorded here and in the receipt."
+  ]
  },
  "budget": {
   "t": 0,
@@ -113,6 +117,20 @@
    "actor": "registrar",
    "note": "protocol_slots.correction_set added by the 2026-12-14 schema clause; status not_registered because the candidate family was never enumerated for this row",
    "slot": "correction_set"
+  },
+  {
+   "timestamp": "2026-12-15T02:10:00Z",
+   "event": "material_supplied",
+   "actor": "registrar",
+   "row_id": "PHY-0003",
+   "note": "PR #1 merged (008bb52), harness independently re-run by the registrar (999/999 agree, trace ea8cb3b9, verified against a 90-digit third path at 20 sampled points, worst |bound-truth| 1.795e-18). Band transcribed, pinned_command corrected to a command that actually runs (the registered one could never run: unittest rejects --pinned-env)."
+  },
+  {
+   "timestamp": "2026-12-15T02:12:00Z",
+   "event": "closure_deferred",
+   "actor": "registrar",
+   "row_id": "PHY-0003",
+   "note": "state stays SUSPENDED by decision, not by omission. The supplying actor is a declared registrar-related account (registry/related-actors.json), so this is self-supply: it cannot be the independent reproduction that closes the row. Closing it would score as registrar-authored at best and as self-dealing at worst."
   }
  ]
 }

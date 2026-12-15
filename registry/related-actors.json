@@ -1,0 +1,17 @@
+{
+  "declared_at": "2026-12-15",
+  "declared_by": "registrar",
+  "note": "Actors listed here are not independent of the registrar. They are scored as the registrar: their supply lands as material, it never counts as external demand, and it never counts as independent reproduction. The list is a file so the test is a set membership, not a recollection.",
+  "actors": {
+    "ziqingsuper": {
+      "relation": "registrar-alternate",
+      "basis": "declared by the registrar on 2026-12-15 as the registrar's own second account",
+      "first_seen_in_this_court": "2026-12-12, PR #1 on PHY-0003 (two-path entropy harness)",
+      "consequences": [
+        "PR #1 is self-supply: material accepted, no external-demand credit",
+        "it cannot serve as the independent reproduction that would close PHY-0003",
+        "any future row opened by this actor is scored in the registrar lane"
+      ]
+    }
+  }
+}
