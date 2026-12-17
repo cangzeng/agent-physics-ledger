@@ -30,16 +30,43 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "definition recorded",
    "L1": "conditional framework",
    "L2": "not reached",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-exact-finite-grid",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_mixed_court_admission.py --pinned-env v01",
+    "pinned_environment": "python >= 3.8, stdlib only, no network",
+    "exit_code": 0,
+    "stdout_sha256": "e82f1494fb6034acc3a14ec1a44e1715d876da57fe2c7ed0b135dd6019e4e4bb",
+    "stdout_sha256_note": "host- and formatting-dependent (CRLF here); the stable anchors are verdict_line and the fixture sha256",
+    "verdict_line": "OK mixed-court-admission instances=64 false_accept=0 false_reject=0",
+    "instances": 64,
+    "false_accept": 0,
+    "false_reject": 0,
+    "fixture_digest": "sha256:71935b23b14afb47c80d35a91ca10432b6b2ceedaab20672824fcbb9d73e77da",
+    "fixture_file_sha256": "4d063b6b5147a8e4e97dcbc029c99b35df1fa90578cdec1d66a71d14bc452d64",
+    "fixture_hash_match": true,
+    "checker_sha256": "f1c2c231c3a9a0b42592e9860b9d413b41356ae3f6e1aacbb350139f714d756d",
+    "receipt": "docs/RECEIPT-PHY-0002-CLOSURE-2026-12-17.md",
+    "reproduced_at": "2026-12-17T14:49:08+0800",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Art.16.1 tier 0: discrete equality of a boolean predicate on a finite frozen grid (0-path definitional equality). Independent external run; unittest form passes 3/3 as well."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -74,12 +101,16 @@
   "unedited_output": "OK mixed-court-admission instances=64 false_accept=0 false_reject=0",
   "expected_output": "OK mixed-court-admission instances=64 false_accept=0 false_reject=0",
   "correction_set": {
-   "family": null,
-   "cardinality": null,
-   "symmetry_breaking_source": null,
-   "status": "not_registered",
-   "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
-   "noted_at": "2026-12-14"
+   "status": "registered",
+   "family": [
+    "boundary convention: the strict cut condition_time < window_open (protocol_slots.cut_registration.boundary)",
+    "missing-field default: an instance missing condition_time or window_open is excluded, not admitted by default",
+    "label assignment of the 64 frozen instances in checker/mixed_court_grid_v01.json"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "each member is fixed independently of the predicate code: the boundary by protocol_slots.cut_registration.boundary ('condition_time < window_open required', registered 2026-12-05), the missing-field rule by the object_registration.source_quote ('机器法院的受理条件只有两个'), and the 64 labels by the fixture digest sha256:71935b23... declared in input_bytes (re-derived inside the checker by fixture_hash(), fixture_hash_match=YES)",
+   "reason": null,
+   "noted_at": "2026-12-17"
   }
  },
  "budget": {
@@ -109,6 +140,27 @@
    "actor": "registrar",
    "note": "protocol_slots.correction_set added by the 2026-12-14 schema clause; status not_registered because the candidate family was never enumerated for this row",
    "slot": "correction_set"
+  },
+  {
+   "timestamp": "2026-12-17T14:49:08+0800",
+   "event": "certificate_closure",
+   "actor": "david8881818",
+   "accepted": true,
+   "note": "PHY-0002 Sigma closure: pinned command exit 0; verdict line matches the slot's unedited_output; fixture sha256 71935b23... matches input_bytes; stdout sha256 e82f1494fb6034acc3a14ec1a44e1715d876da57fe2c7ed0b135dd6019e4e4bb. correction_set registered (family of 3, symmetry broken by pinned sources).",
+   "certificate_type": "Sigma",
+   "verdict_line": "OK mixed-court-admission instances=64 false_accept=0 false_reject=0",
+   "stdout_sha256": "e82f1494fb6034acc3a14ec1a44e1715d876da57fe2c7ed0b135dd6019e4e4bb",
+   "receipt": "docs/RECEIPT-PHY-0002-CLOSURE-2026-12-17.md"
+  },
+  {
+   "timestamp": "2026-12-17T14:49:08+0800",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "External closure of the mixed-court admission predicate row by david8881818 (not in registry/related-actors.json). Gate: SCHEMA PASS; checker test_mixed_court_admission --pinned-env v01 exit 0, 4 lines: pinned_env=v01 instances=64 / false_accept=0 false_reject=0 / fixture_hash_match=YES / OK mixed-court-admission instances=64 false_accept=0 false_reject=0. Art.16.1 auto_verifiable_tier=0 (discrete boolean equality). correction_set filled registered (cardinality 3, symmetry-breaking source named).",
+   "source": "docs/RECEIPT-PHY-0002-CLOSURE-2026-12-17.md"
   }
  ]
 }
