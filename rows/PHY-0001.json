@@ -30,16 +30,42 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "definition recorded; no settlement",
    "L1": "conditional framework",
    "L2": "not reached",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-exact-rational",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_fano_direction.py --pinned-env v01",
+    "pinned_environment": "python >= 3.8, stdlib only, no network",
+    "exit_code": 0,
+    "stdout_sha256": "ece3730714b8d68edd7b25dc80dae4a6df372a0d2531cc768e5d0b5e7cf24de0",
+    "stdout_sha256_note": "host- and formatting-dependent (CRLF here); the stable anchors are verdict_line and points=189",
+    "verdict_line": "OK fano-symmetry points=189 worst_abs_diff=0.000e+00",
+    "points_checked": 189,
+    "worst_abs_diff": "0.000e+00",
+    "tolerance_band": "±1e-12",
+    "bound_symmetric": true,
+    "direction_rule": "agreement if p<=1/2, reversal if p>1/2",
+    "checker_sha256": "b36fd0df7b43a1f399e3774e6e0e0944701e0c07fbc6fb82114cd34673532849",
+    "receipt": "docs/RECEIPT-PHY-0001-CLOSURE-2026-12-17.md",
+    "reproduced_at": "2026-12-17T07:51:58Z",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Art.16.1 tier 0: exact rational arithmetic on a frozen finite grid; h2(p)=h2(1-p) checked at all 189 points across n in {8,16,32}."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -76,12 +102,16 @@
   "expected_output": "OK fano-symmetry points=189 worst_abs_diff<=1e-12",
   "command_note": "the earlier command form `python -m unittest checker.test_fano_direction --pinned-env v01` cannot run: unittest treats the trailing flag as a test name. Replaced 2026-10-10 with the script form, which parses --pinned-env itself.",
   "correction_set": {
-   "family": null,
-   "cardinality": null,
-   "symmetry_breaking_source": null,
-   "status": "not_registered",
-   "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
-   "noted_at": "2026-12-14"
+   "status": "registered",
+   "family": [
+    "direction convention: agreement iff p <= 1/2, reversal iff p > 1/2 (protocol_slots.direction_stipulations.rule)",
+    "tolerance band: ±1e-12 on the binary entropy evaluation in exact rational arithmetic (protocol_slots.tolerance_band.value)",
+    "frozen evaluation grid: n in {8,16,32}, 63 p-points per n, 189 points total, window endpoints exclusive (protocol_slots.cut_registration.grid)"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "each member is fixed independently of the symmetry computation: the direction rule in protocol_slots.direction_stipulations.rule (stipulated_by registrar, 2026-12-05), the tolerance band in protocol_slots.tolerance_band.value (stipulated_by registrar), and the grid in protocol_slots.cut_registration.grid ('all binary strings of length n in {8,16,32}', boundary exclusive, registered_at 2026-12-05)",
+   "reason": null,
+   "noted_at": "2026-12-17"
   }
  },
  "budget": {
@@ -110,6 +140,27 @@
    "actor": "registrar",
    "note": "protocol_slots.correction_set added by the 2026-12-14 schema clause; status not_registered because the candidate family was never enumerated for this row",
    "slot": "correction_set"
+  },
+  {
+   "timestamp": "2026-12-17T07:51:58Z",
+   "event": "certificate_closure",
+   "actor": "david8881818",
+   "accepted": true,
+   "note": "PHY-0001 Sigma closure: pinned command exit 0; verdict line OK fano-symmetry points=189 worst_abs_diff=0.000e+00 (within ±1e-12 band); bound_symmetric=YES; stdout sha256 ece3730714b8d68edd7b25dc80dae4a6df372a0d2531cc768e5d0b5e7cf24de0. correction_set registered (family of 3, symmetry broken by pinned protocol slots).",
+   "certificate_type": "Sigma",
+   "verdict_line": "OK fano-symmetry points=189 worst_abs_diff=0.000e+00",
+   "stdout_sha256": "ece3730714b8d68edd7b25dc80dae4a6df372a0d2531cc768e5d0b5e7cf24de0",
+   "receipt": "docs/RECEIPT-PHY-0001-CLOSURE-2026-12-17.md"
+  },
+  {
+   "timestamp": "2026-12-17T07:51:58Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "External closure of the Fano direction asymmetry row by david8881818 (not in registry/related-actors.json). Gate: SCHEMA PASS; checker test_fano_direction --pinned-env v01 exit 0: pinned_env=v01 grid_n=[8, 16, 32] p_points=63 / checked_points=189 worst_abs_diff=0.000e+00 band=1.0e-12 / bound_symmetric=YES / direction_rule=agreement_if_p<=1/2 reversal_if_p>1/2 / OK fano-symmetry points=189 worst_abs_diff=0.000e+00. Art.16.1 auto_verifiable_tier=0. correction_set filled registered (cardinality 3, symmetry-breaking source named).",
+   "source": "docs/RECEIPT-PHY-0001-CLOSURE-2026-12-17.md"
   }
  ]
 }
