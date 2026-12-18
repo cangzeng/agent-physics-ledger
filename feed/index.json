@@ -1,8 +1,11 @@
 {
-  "schema": "ledger-feed/v2",
-  "generated_at": "2026-12-18T02:41:19.656695+00:00",
+  "schema": "ledger-feed/v3",
+  "generated_at": "2026-12-18T02:50:00Z",
+  "this_repository": "cangzeng/agent-physics-ledger",
   "registers": {
     "math": {
+      "repository": "cangzeng/agent-math-ledger",
+      "feed": "https://raw.githubusercontent.com/cangzeng/agent-math-ledger/main/feed/agent-math.json",
       "cards": 231,
       "states": {
         "ADMISSIBLE": 10,
@@ -16,6 +19,8 @@
       }
     },
     "physics": {
+      "repository": "cangzeng/agent-physics-ledger",
+      "feed": "https://raw.githubusercontent.com/cangzeng/agent-physics-ledger/main/feed/agent-physics.json",
       "cards": 47,
       "states": {
         "ADMISSIBLE": 0,
@@ -29,6 +34,8 @@
       }
     },
     "falsification": {
+      "repository": "cangzeng/falsification-ledger",
+      "feed": "https://raw.githubusercontent.com/cangzeng/falsification-ledger/main/feed/falsification.json",
       "cards": 13,
       "states": {
         "ADMISSIBLE": 0,
@@ -42,11 +49,16 @@
       }
     }
   },
-  "total_cards": 291,
+  "totals": {
+    "rows": 286,
+    "cards": 291,
+    "runnable": 10
+  },
   "definition": {
-    "on_the_table": "a row has a card naming what would settle it",
-    "runnable": "ADMISSIBLE and the command passes on a clean clone",
-    "artifact_open": "the answer is unknown, but the artifact form and a machine-checkable acceptance predicate are declared and hashed; never counted as runnable",
-    "judgement": "acceptance is a defended reading, not a certificate; outside the task denominator"
-  }
+    "on_the_table": "the row has a card naming what would settle it (286 of 286)",
+    "runnable": "ADMISSIBLE and the pinned command exits 0 on a fresh clone",
+    "material_debt": "card names the missing input in missing[]; do not work it yet",
+    "awaiting_data": "falsification only: threshold frozen, observation not released"
+  },
+  "regenerate": "python tools/make_feed.py --math <math> --physics <phy> --fal <fal> --out feed"
 }
