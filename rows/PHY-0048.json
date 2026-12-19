@@ -1,0 +1,107 @@
+{
+ "row_id": "PHY-0048",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "truncation-spacetime-B-machine-checks",
+  "field": "physics",
+  "object_name": "Finite-capacity cutoff arithmetic n*=C+1 and excess 2^C (Truncation B, machine check one)",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "For finite capacity C bits, the first indistinguishable level satisfies n*=C+1 and the state-number excess is 2^C; at C in {2,4,8,16,32}: n* = 3,5,9,17,33 and excess = 4,16,256,65536,4294967296.",
+  "source_anchor": "truncation-spacetime-corpus/attachments/Truncation Levels and Spacetime B; The Necessary Termination of Hierarchical Chains under the Two Weakest Constraints.pdf@cb1855265cff0d9a19ef6805d8e00cad6ce2e766:\"The first indistinguishable level n*satisfies 2^n*>2^C and is minimal, that is, n*=C+1.\"",
+  "source_quote": "The first indistinguishable level n∗satisfies 2n∗> 2C and is minimal, that is, n∗= C + 1.",
+  "admission": "sealed deterministic numeric slice from the corpus; formal-fragment claim, not empirical measurement; re-executable by pinned command",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "formal-fragment",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-exact-integer",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
+   "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "When C takes 2, 4, 8, 16, 32, n∗is respectively 3, 5, 9, 17, 33",
+   "state-",
+   "4, 16, 256, 65536, 4294967296"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: corpus numeric assertion anchored and sealed",
+   "L1": "harness pinned; deterministic replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T06:00:00Z",
+   "note": "deterministic finite slice fixed at corpus commit; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "exact integer equality on all five C values (no tolerance)",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff computed (n*, excess) equals the registered table for every C in {2,4,8,16,32}",
+   "false_accept": "count of C values where the table is declared satisfied while computed values differ",
+   "false_reject": "count of C values rejected while computed values equal the registered table",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within band"
+  },
+  "cut_registration": {
+   "grid": "C in {2,4,8,16,32}, five finite cases",
+   "boundary": "finite table; all five cases included",
+   "excluded": [
+    "C outside {2,4,8,16,32}",
+    "continuous or non-pigeonhole interpretations"
+   ],
+   "justification": "closed-form arithmetic over the text's five registered capacities; finite and fully enumerable",
+   "registered_at": "2026-12-19T06:00:00Z"
+  },
+  "pinned_command": "python checker/test_trunc_b_mc1.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib only, no network",
+  "input_bytes": "sha256:trunc-b-mc1-capacity-table-v01",
+  "unedited_output": "OK trunc-b-mc1 cases=5 nstar=3,5,9,17,33 excess_ok=5",
+  "expected_output": "OK trunc-b-mc1 cases=5 nstar=3,5,9,17,33 excess_ok=5",
+  "correction_set": {
+   "family": [
+    "cutoff rule n*=C+1 (text)",
+    "excess definition 2^n*-2^C (text)",
+    "registered C set {2,4,8,16,32} (text)"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "all three coordinates are quoted verbatim in Truncation B Appendix A machine check one at corpus commit cb1855265cff, fixed before the harness was written",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T06:00:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0048",
+   "note": "sealed from Truncation B Appendix A machine check one; exact integer harness; four-field slice registered"
+  }
+ ]
+}

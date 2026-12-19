@@ -1,0 +1,107 @@
+{
+ "row_id": "PHY-0050",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "theoretical-cartography-1-appendix-tables",
+  "field": "physics",
+  "object_name": "Two weight schemes and edge-wise residual table for the 12-node 11-hyperedge running example (Cartography 1, Tables 1-2)",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "On the running example (12 nodes, 11 hyperedges), cone weights Nv=|cone(v)|+1 pass all 11 hyperedges with minimum residual +0.1133 at e4; naive incidence weights Nv=2+incidences pass 10 and reject e10 with residual -0.4463, with e4 and e9 on the zero boundary 0.0000.",
+  "source_anchor": "theoretical-cartography-corpus/attachments/Theoretical Cartography 1; Weighted Hypergraph Formalization of Theoretical Space---Conservation Flow, Cohesive Closure, and Proof Relevance.pdf@b56d34b5d2ba1b687e26ef7b1ec4962b8e333563:\"The cone-weight scheme passes all 11 hyperedges; the minimum surplus is +0.1133 at e4\"",
+  "source_quote": "The cone-weight scheme passes all 11 hyperedges; the minimum surplus is +0.1133 at e4",
+  "admission": "sealed deterministic numeric slice from the corpus; formal-fragment claim, not empirical measurement; re-executable by pinned command",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "formal-fragment",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-float-4dp",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
+   "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "The naive incidence-weight scheme passes 10 and rejects 1",
+   "residual −0.4463",
+   "surpluses at e4 and e9 are exactly 0.0000"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: corpus numeric assertion anchored and sealed",
+   "L1": "harness pinned; deterministic replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T06:00:00Z",
+   "note": "deterministic finite slice fixed at corpus commit; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "weights and residuals match registered 4-decimal readings within 5.5e-5",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff all 12 node weights under both schemes and all 11 residuals match the tables within band; pass counts are 11/11 and 10/11",
+   "false_accept": "count of table entries accepted while computed value lies outside the 5.5e-5 band",
+   "false_reject": "count of table entries rejected while computed value lies inside the 5.5e-5 band",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within band"
+  },
+  "cut_registration": {
+   "grid": "12 nodes and 11 hyperedges of the running example Tex; two schemes",
+   "boundary": "all registered table cells included; epsilon=5.5e-5 is half of the last printed decimal",
+   "excluded": [
+    "nodes or hyperedges outside the running example",
+    "alternative eta values"
+   ],
+   "justification": "finite 12-node hypergraph printed in Section 3.4 and Tables 1-2; all cells enumerable",
+   "registered_at": "2026-12-19T06:00:00Z"
+  },
+  "pinned_command": "python checker/test_tc1_weights.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib only (math.log), no network",
+  "input_bytes": "sha256:tc1-weights-residuals-v01",
+  "unedited_output": "OK tc1-weights nodes=12 edges=11 cone_pass=11 naive_pass=10 cone_min=e4:+0.1133 naive_reject=e10:-0.4463",
+  "expected_output": "OK tc1-weights nodes=12 edges=11 cone_pass=11 naive_pass=10 cone_min=e4:+0.1133 naive_reject=e10:-0.4463",
+  "correction_set": {
+   "family": [
+    "node and hyperedge list in Section 3.4 / Tables 1-2 (text)",
+    "cone weight Nv=|cone(v)|+1 (text)",
+    "naive weight Nv=2+incidences and eta=ln 2 (text)"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "the three coordinates are fixed by the printed running example, the two weight definitions, and eta=ln 2 in Cartography 1 at corpus commit b56d34b5, before the harness was written",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T06:00:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0050",
+   "note": "sealed from Theoretical Cartography 1 Appendix A Tables 1-2; exact table harness; four-field slice registered"
+  }
+ ]
+}

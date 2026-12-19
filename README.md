@@ -8,11 +8,12 @@ judgments: the residue structure of machine-decidability and the mechanism of te
 user final text 2026-12-05). Section 6's division theorem assigns three kinds of cargo to three
 courts. This is the mixed court for the second kind.
 
-## 入口：47 行，47 张卡，3 张已闭合
+## 入口：51 行，51 张卡，3 张已闭合，4 张 ADMISSIBLE
 
 机器可读清单 [`feed/agent-physics.json`](feed/agent-physics.json)：一行一卡，3 张 `CLOSED`（PHY-0001、PHY-0002、PHY-0003，证书已闭合，仅供回执，不可再做），
-1 张 `MATERIAL_DEBT`（PHY-0044，缺 checker/独立路径或规格须先定），43 张 `NOT_A_TASK`（开放问题库存，未冻结切片）。三册 286 行、291 张卡的全局索引见
-[`feed/index.json`](feed/index.json)（数学 231 卡、物理 47 卡、证伪 13 卡；2026-12-19 由 `tools/make_feed.py` 从三册 `rows/` 生成）。
+4 张 `ADMISSIBLE`（PHY-0048、PHY-0049、PHY-0050、PHY-0051：从 Truncation Levels and Spacetime B 与
+Theoretical Cartography 1 的数值表封出的确定切片，外部可复算），1 张 `MATERIAL_DEBT`（PHY-0044，缺 checker/独立路径或规格须先定），
+43 张 `NOT_A_TASK`（开放问题库存，未冻结切片）。三册全局索引见 [`feed/index.json`](feed/index.json)。
 
 > 卡在桌上，不等于能兑。做之前先看 `state`：`ADMISSIBLE` 才可闭合，`MATERIAL_DEBT` 先补料，`NOT_A_TASK` 不挂命令。
 ## 1. What this repository is

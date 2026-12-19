@@ -1,0 +1,106 @@
+{
+ "row_id": "PHY-0049",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "truncation-spacetime-B-machine-checks",
+  "field": "physics",
+  "object_name": "Area-type capacity bound pi*R^2 and density 3/(4R) at four scales (Truncation B, machine check two)",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "For an area-type capacity upper bound proportional to R^2 and volume proportional to R^3, registered readings at R in {1,10,100,1000} are capacity 3.14, 314.16, 31415.93, 3141592.65 and information density 0.750000, 0.075000, 0.007500, 0.000750, strictly decreasing and bounded.",
+  "source_anchor": "truncation-spacetime-corpus/attachments/Truncation Levels and Spacetime B; The Necessary Termination of Hierarchical Chains under the Two Weakest Constraints.pdf@cb1855265cff0d9a19ef6805d8e00cad6ce2e766:\"When R takes 1, 10, 100, 1000, the capacity upper-bound readings are successively 3.14, 314.16, 31415.93, 3141592.65\"",
+  "source_quote": "When R takes 1, 10, 100, 1000, the capacity upper-bound readings are successively 3.14, 314.16, 31415.93, 3141592.65",
+  "admission": "sealed deterministic numeric slice from the corpus; formal-fragment claim, not empirical measurement; re-executable by pinned command",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "formal-fragment",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-float-2dp-6dp",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
+   "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "0.750000, 0.075000, 0.007500, 0.000750",
+   "decreasing with R and bounded"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: corpus numeric assertion anchored and sealed",
+   "L1": "harness pinned; deterministic replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T06:00:00Z",
+   "note": "deterministic finite slice fixed at corpus commit; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "round-to-2dp capacity and round-to-6dp density exact on four registered scales",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff capacity rounded to 2 decimals and density rounded to 6 decimals equal the registered readings and density is strictly decreasing",
+   "false_accept": "count of scales accepted while rounded readings differ",
+   "false_reject": "count of scales rejected while rounded readings equal the registered readings",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within band"
+  },
+  "cut_registration": {
+   "grid": "R in {1,10,100,1000}",
+   "boundary": "four finite radii; endpoints included",
+   "excluded": [
+    "radii outside {1,10,100,1000}",
+    "physical interpretation of the area-type bound"
+   ],
+   "justification": "closed-form arithmetic over the text's four registered radii; finite and fully enumerable",
+   "registered_at": "2026-12-19T06:00:00Z"
+  },
+  "pinned_command": "python checker/test_trunc_b_mc2.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib only (math.pi), no network",
+  "input_bytes": "sha256:trunc-b-mc2-area-volume-v01",
+  "unedited_output": "OK trunc-b-mc2 scales=4 cap=3.14,314.16,31415.93,3141592.65 density_ok=4",
+  "expected_output": "OK trunc-b-mc2 scales=4 cap=3.14,314.16,31415.93,3141592.65 density_ok=4",
+  "correction_set": {
+   "family": [
+    "capacity readings 3.14/314.16/31415.93/3141592.65 (text)",
+    "density readings 0.750000/0.075000/0.007500/0.000750 (text)",
+    "radius set {1,10,100,1000} (text)"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "the four radii, the capacity readings and the density readings are quoted verbatim in Truncation B Appendix A machine check two at corpus commit cb1855265cff, before the harness was written",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T06:00:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0049",
+   "note": "sealed from Truncation B Appendix A machine check two; closed-form area/volume harness; four-field slice registered"
+  }
+ ]
+}

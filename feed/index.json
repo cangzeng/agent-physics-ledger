@@ -1,6 +1,6 @@
 {
   "schema": "ledger-feed/v3",
-  "generated_at": "2026-12-19T06:19:49Z",
+  "generated_at": "2026-12-19T07:53:39Z",
   "this_repository": "cangzeng/agent-physics-ledger",
   "registers": {
     "math": {
@@ -8,57 +8,37 @@
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-math-ledger/main/feed/agent-math.json",
       "cards": 231,
       "states": {
-        "ADMISSIBLE": 10,
-        "ARTIFACT_OPEN": 42,
-        "JUDGEMENT": 3,
-        "MATERIAL_DEBT": 85,
-        "BACKEND_LIMITED": 0,
-        "AWAITING_DATA": 0,
+        "MATERIAL_DEBT": 86,
+        "CLOSED": 15,
+        "ADMISSIBLE": 9,
         "NOT_A_TASK": 76,
-        "CLOSED": 15
+        "ARTIFACT_OPEN": 42,
+        "JUDGEMENT": 3
       }
     },
     "physics": {
       "repository": "cangzeng/agent-physics-ledger",
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-physics-ledger/main/feed/agent-physics.json",
-      "cards": 47,
+      "cards": 51,
       "states": {
-        "ADMISSIBLE": 0,
-        "ARTIFACT_OPEN": 0,
-        "JUDGEMENT": 0,
-        "MATERIAL_DEBT": 1,
-        "BACKEND_LIMITED": 0,
-        "AWAITING_DATA": 0,
+        "CLOSED": 3,
         "NOT_A_TASK": 43,
-        "CLOSED": 3
+        "MATERIAL_DEBT": 1,
+        "ADMISSIBLE": 4
       }
     },
     "falsification": {
       "repository": "cangzeng/falsification-ledger",
       "feed": "https://raw.githubusercontent.com/cangzeng/falsification-ledger/main/feed/falsification.json",
-      "cards": 13,
+      "cards": 23,
       "states": {
-        "ADMISSIBLE": 0,
-        "ARTIFACT_OPEN": 0,
-        "JUDGEMENT": 0,
-        "MATERIAL_DEBT": 0,
-        "BACKEND_LIMITED": 0,
-        "AWAITING_DATA": 13,
-        "NOT_A_TASK": 0,
-        "CLOSED": 0
+        "AWAITING_DATA": 23
       }
     }
   },
   "totals": {
-    "rows": 286,
-    "cards": 291,
-    "runnable": 10
-  },
-  "definition": {
-    "on_the_table": "the row has a card naming what would settle it (286 of 286)",
-    "runnable": "ADMISSIBLE and the pinned command exits 0 on a fresh clone",
-    "material_debt": "card names the missing input in missing[]; do not work it yet",
-    "awaiting_data": "falsification only: threshold frozen, observation not released"
-  },
-  "regenerate": "python tools/make_feed.py --math <math> --physics <phy> --fal <fal> --out feed"
+    "rows": 300,
+    "cards": 305,
+    "runnable": 13
+  }
 }

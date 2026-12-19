@@ -1,0 +1,107 @@
+{
+ "row_id": "PHY-0051",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "theoretical-cartography-1-appendix-reading",
+  "field": "physics",
+  "object_name": "Closure-size distribution, ledger identity, and GF(2) beta1 readings (Cartography 1, Appendix A.4-A.5)",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "On the 12-node running example: the 4096 subsets have closure-size distribution 1,7,23,55,106,170,262,336,448,512,640,512,1024; the two-path global ledger equals 9.5582 (error <1e-9); the hyperedge-filled complex has n1=19, n2=4, rank d1=11, rank d2=4, beta1=4; the flag complex has n2=6, rank d2=6, beta1=2.",
+  "source_anchor": "theoretical-cartography-corpus/attachments/Theoretical Cartography 1; Weighted Hypergraph Formalization of Theoretical Space---Conservation Flow, Cohesive Closure, and Proof Relevance.pdf@b56d34b5d2ba1b687e26ef7b1ec4962b8e333563:\"Exhaustive verification over all 4096 node subsets\"",
+  "source_quote": "Exhaustive verification over all 4096 node subsets confirms that the cohesive closure satisfies extensivity, idempotence, and monotonicity",
+  "admission": "sealed deterministic numeric slice from the corpus; formal-fragment claim, not empirical measurement; re-executable by pinned command",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "formal-fragment",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-exact-combinatorial-gf2",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
+   "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "1, 7, 23, 55, 106, 170, 262, 336, 448, 512, 640, 512, 1024",
+   "β1 = n1 −rank ∂1 −rank ∂2 = 4",
+   "The two sides are equal, with error less than 10−9"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: corpus numeric assertion anchored and sealed",
+   "L1": "harness pinned; deterministic replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T06:00:00Z",
+   "note": "deterministic finite slice fixed at corpus commit; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "exact equality on closure distribution, ranks and beta1; ledger equality absolute error < 1e-9",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff all four registered readings (closure sizes, ledger value 9.5582, beta1=4, flag beta1=2) match exactly within 5.5e-5 for the 4-decimal ledger",
+   "false_accept": "count of readings accepted while computed value differs",
+   "false_reject": "count of readings rejected while computed value is equal",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within band"
+  },
+  "cut_registration": {
+   "grid": "all 4096 subsets of the 12 nodes; hyperedge-filled and flag 2-simplices as defined in Appendix A.5",
+   "boundary": "finite combinatorics; all subsets and simplices included",
+   "excluded": [
+    "nodes/hyperedges outside the running example",
+    "higher-dimensional homology beyond H1"
+   ],
+   "justification": "finite combinatorial enumeration over 4096 subsets and GF(2) boundary ranks; fully deterministic",
+   "registered_at": "2026-12-19T06:00:00Z"
+  },
+  "pinned_command": "python checker/test_tc1_closure_homology.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib only, no network",
+  "input_bytes": "sha256:tc1-closure-ledger-homology-v01",
+  "unedited_output": "OK tc1-closure subsets=4096 sizes=1,7,23,55,106,170,262,336,448,512,640,512,1024 ledger=9.5582 beta1=4 flag_beta1=2",
+  "expected_output": "OK tc1-closure subsets=4096 sizes=1,7,23,55,106,170,262,336,448,512,640,512,1024 ledger=9.5582 beta1=4 flag_beta1=2",
+  "correction_set": {
+   "family": [
+    "closure-size distribution (Appendix A.4)",
+    "GF(2) ranks and β1=4; flag β1=2 (Appendix A.5)",
+    "two-path ledger value 9.5582 (Appendix A.5)"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "the distribution, ledger value and homology readings are quoted verbatim from Appendix A.4-A.5 of Cartography 1 at corpus commit b56d34b5, before the harness was written",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T06:00:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0051",
+   "note": "sealed from Theoretical Cartography 1 Appendix A.4-A.5; enumeration+GF(2) harness; four-field slice registered"
+  }
+ ]
+}
