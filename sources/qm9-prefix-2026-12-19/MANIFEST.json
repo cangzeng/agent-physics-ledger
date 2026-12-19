@@ -1,0 +1,22 @@
+{
+  "source_url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/qm9.csv",
+  "source_description": "DeepChem MoleculeNet QM9 CSV (original QM9 property table; B3LYP/6-31G(2df,p) level declared in QM9 metadata)",
+  "theory_level": "QM9 B3LYP/6-31G(2df,p) (Ramakrishnan et al., Scientific Data 2014); values are computed, printed decimals; no uncertainty column",
+  "requested_range": "0-20000",
+  "http_status": 206,
+  "content_range": "bytes 0-20000/29856825",
+  "total_size_bytes": 29856825,
+  "etag": "\"84d1e24e955bf96ed6b2986687119ad9-4\"",
+  "last_modified": "Fri, 10 Jul 2020 07:00:04 GMT",
+  "retrieved_at": "2026-12-19T08:47:59Z",
+  "raw_range_file": "raw_range_0_20000.bin",
+  "raw_range_sha256": "a4fa1e2a55c34583b1d2e7b2a656c6ea541d85e5a0c92ed11234b48ea3b9f449",
+  "slice_csv_file": "QM9-SLICE.csv",
+  "slice_csv_sha256": "6bfaf4f7db21f6e90c17375c3d5a098d5c641162ecdcf24a4bdde902624b619f",
+  "slice_rows": 96,
+  "first_mol_id": "gdb_1",
+  "last_mol_id": "gdb_96",
+  "extracted_tsv_file": "QM9-EXTRACTED.tsv",
+  "extracted_tsv_sha256": "67f302e5cb8f55ccc4a68c33858dc7c2d9dd17b77785dd70eca4f03868337b23",
+  "license_note": "QM9 dataset (Ramakrishnan et al. 2014), publicly distributed via DeepChem MoleculeNet S3; attribution retained."
+}

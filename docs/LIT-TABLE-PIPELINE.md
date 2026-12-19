@@ -132,3 +132,51 @@ OK cccbdb-rot-water-formaldehyde checks=8 measured_ok=8
 OK cccbdb-rot-methanol-acetone checks=8 measured_ok=8
 OK cccbdb-rot-benzene-methane checks=8 measured_ok=8
 ```
+## Seed 5: QM9 frozen prefix slice (2026-12-19)
+
+- Source: DeepChem MoleculeNet QM9 CSV
+  `https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/qm9.csv`
+  (HTTP 206, requested `Range: bytes=0-20000`, response
+  `Content-Range: bytes 0-20000/29856825`, ETag
+  `"84d1e24e955bf96ed6b2986687119ad9-4"`, Last-Modified
+  `Fri, 10 Jul 2020 07:00:04 GMT`, retrieved `2026-12-19T08:47:59Z`).
+- Theory level: QM9 computed property table at B3LYP/6-31G(2df,p)
+  (Ramakrishnan et al., Scientific Data 2014); values are computed and printed
+  to finite decimals without an uncertainty column.
+- Freeze: raw 20,001-byte range sha256
+  `a4fa1e2a55c34583b1d2e7b2a656c6ea541d85e5a0c92ed11234b48ea3b9f449`;
+  trimmed to the last complete CSV row (96 data rows, `gdb_1`..`gdb_96`) as
+  `sources/qm9-prefix-2026-12-19/QM9-SLICE.csv` sha256
+  `6bfaf4f7db21f6e90c17375c3d5a098d5c641162ecdcf24a4bdde902624b619f`;
+  derived `QM9-EXTRACTED.tsv` sha256
+  `67f302e5cb8f55ccc4a68c33858dc7c2d9dd17b77785dd70eca4f03868337b23`;
+  hashes and headers in `sources/qm9-prefix-2026-12-19/MANIFEST.json`.
+- Extraction tool: `tools/qm9_prefix_extract.py`.
+- Identities (half-ULP rounding mode): `H298 - U298 = RT` with
+  `RT = k_B*298.15/E_h = 0.0009441848676445276...` Hartree from SI exact k_B,
+  T=298.15 K, and CODATA 2022 E_h (relative uncertainty 1.1e-12, negligible
+  against the printed 1e-6 Hartree band); and `gap = LUMO - HOMO`.
+- Spec: `data/lit-tables/qm9-prefix-2026-12-19.json`.
+- Rows: `PHY-0061` (`gdb_1..gdb_48`) and `PHY-0062` (`gdb_49..gdb_96`),
+  96 checks each, 192 checks total; max residual/band ratio is 0.8151323554
+  (the RT identity); gap checks max ratio 0.6666666666.
+- Checkers: `checker/test_qm9_thermo_gap_gdb_1_to_48.py`,
+  `checker/test_qm9_thermo_gap_gdb_49_to_96.py`.
+
+Run:
+
+```text
+python tools/lit_table_ingest.py --spec data/lit-tables/qm9-prefix-2026-12-19.json --emit-checkers
+python checker/test_qm9_thermo_gap_gdb_1_to_48.py --pinned-env v01
+python checker/test_qm9_thermo_gap_gdb_49_to_96.py --pinned-env v01
+```
+
+Verdict lines:
+
+```text
+OK qm9-thermo-gap-gdb-1-to-48 checks=96 measured_ok=96
+OK qm9-thermo-gap-gdb-49-to-96 checks=96 measured_ok=96
+```
+
+Poison test (first check expression changed to `gdb_1_u298 + RT * 2`, temporary
+spec outside the repo) exits 1, confirming the checker rejects a wrong RT factor.

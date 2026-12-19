@@ -1,0 +1,1282 @@
+{
+  "table_id": "qm9-prefix-2026-12-19",
+  "title": "QM9 frozen prefix slice gdb_1..gdb_96: H298-U298=RT and gap=LUMO-HOMO",
+  "mode": "rounding",
+  "source_format": "tsv",
+  "theory_level": "QM9 B3LYP/6-31G(2df,p) (Ramakrishnan et al., Scientific Data 2014); computed property table printed to finite decimals; no uncertainty column, tolerance = half-ULP rounding propagation",
+  "publisher": "QM9 / DeepChem MoleculeNet S3",
+  "url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/qm9.csv (HTTP range 0-20000; total 29856825 bytes)",
+  "retrieved_at": "2026-12-19T08:47:59Z",
+  "source_file": "sources/qm9-prefix-2026-12-19/QM9-EXTRACTED.tsv",
+  "source_sha256": "67f302e5cb8f55ccc4a68c33858dc7c2d9dd17b77785dd70eca4f03868337b23",
+  "provenance_file": "sources/qm9-prefix-2026-12-19/MANIFEST.json",
+  "license_note": "QM9 dataset (Ramakrishnan et al. 2014), distributed via DeepChem MoleculeNet S3; raw 20KB byte-range hash and trimmed slice hash recorded in MANIFEST.json.",
+  "base_constants": {
+    "RT": "0.00094418486764452763233719153241251140949784780762295"
+  },
+  "base_constants_note": "RT = k_B*298.15/E_h in Hartree = 0.0009441848676445...; k_B=1.380649e-23 J/K exact SI; E_h=4.3597447222060e-18 J (CODATA 2022, relative uncertainty 1.1e-12, negligible against the 1e-6 Hartree printed rounding band); T=298.15 K fixed in QM9 thermochemistry.",
+  "rounding_quantities": {
+    "gdb_1 h298": "gdb_1_h298",
+    "gdb_1 u298": "gdb_1_u298",
+    "gdb_1 gap": "gdb_1_gap",
+    "gdb_1 homo": "gdb_1_homo",
+    "gdb_1 lumo": "gdb_1_lumo",
+    "gdb_2 h298": "gdb_2_h298",
+    "gdb_2 u298": "gdb_2_u298",
+    "gdb_2 gap": "gdb_2_gap",
+    "gdb_2 homo": "gdb_2_homo",
+    "gdb_2 lumo": "gdb_2_lumo",
+    "gdb_3 h298": "gdb_3_h298",
+    "gdb_3 u298": "gdb_3_u298",
+    "gdb_3 gap": "gdb_3_gap",
+    "gdb_3 homo": "gdb_3_homo",
+    "gdb_3 lumo": "gdb_3_lumo",
+    "gdb_4 h298": "gdb_4_h298",
+    "gdb_4 u298": "gdb_4_u298",
+    "gdb_4 gap": "gdb_4_gap",
+    "gdb_4 homo": "gdb_4_homo",
+    "gdb_4 lumo": "gdb_4_lumo",
+    "gdb_5 h298": "gdb_5_h298",
+    "gdb_5 u298": "gdb_5_u298",
+    "gdb_5 gap": "gdb_5_gap",
+    "gdb_5 homo": "gdb_5_homo",
+    "gdb_5 lumo": "gdb_5_lumo",
+    "gdb_6 h298": "gdb_6_h298",
+    "gdb_6 u298": "gdb_6_u298",
+    "gdb_6 gap": "gdb_6_gap",
+    "gdb_6 homo": "gdb_6_homo",
+    "gdb_6 lumo": "gdb_6_lumo",
+    "gdb_7 h298": "gdb_7_h298",
+    "gdb_7 u298": "gdb_7_u298",
+    "gdb_7 gap": "gdb_7_gap",
+    "gdb_7 homo": "gdb_7_homo",
+    "gdb_7 lumo": "gdb_7_lumo",
+    "gdb_8 h298": "gdb_8_h298",
+    "gdb_8 u298": "gdb_8_u298",
+    "gdb_8 gap": "gdb_8_gap",
+    "gdb_8 homo": "gdb_8_homo",
+    "gdb_8 lumo": "gdb_8_lumo",
+    "gdb_9 h298": "gdb_9_h298",
+    "gdb_9 u298": "gdb_9_u298",
+    "gdb_9 gap": "gdb_9_gap",
+    "gdb_9 homo": "gdb_9_homo",
+    "gdb_9 lumo": "gdb_9_lumo",
+    "gdb_10 h298": "gdb_10_h298",
+    "gdb_10 u298": "gdb_10_u298",
+    "gdb_10 gap": "gdb_10_gap",
+    "gdb_10 homo": "gdb_10_homo",
+    "gdb_10 lumo": "gdb_10_lumo",
+    "gdb_11 h298": "gdb_11_h298",
+    "gdb_11 u298": "gdb_11_u298",
+    "gdb_11 gap": "gdb_11_gap",
+    "gdb_11 homo": "gdb_11_homo",
+    "gdb_11 lumo": "gdb_11_lumo",
+    "gdb_12 h298": "gdb_12_h298",
+    "gdb_12 u298": "gdb_12_u298",
+    "gdb_12 gap": "gdb_12_gap",
+    "gdb_12 homo": "gdb_12_homo",
+    "gdb_12 lumo": "gdb_12_lumo",
+    "gdb_13 h298": "gdb_13_h298",
+    "gdb_13 u298": "gdb_13_u298",
+    "gdb_13 gap": "gdb_13_gap",
+    "gdb_13 homo": "gdb_13_homo",
+    "gdb_13 lumo": "gdb_13_lumo",
+    "gdb_14 h298": "gdb_14_h298",
+    "gdb_14 u298": "gdb_14_u298",
+    "gdb_14 gap": "gdb_14_gap",
+    "gdb_14 homo": "gdb_14_homo",
+    "gdb_14 lumo": "gdb_14_lumo",
+    "gdb_15 h298": "gdb_15_h298",
+    "gdb_15 u298": "gdb_15_u298",
+    "gdb_15 gap": "gdb_15_gap",
+    "gdb_15 homo": "gdb_15_homo",
+    "gdb_15 lumo": "gdb_15_lumo",
+    "gdb_16 h298": "gdb_16_h298",
+    "gdb_16 u298": "gdb_16_u298",
+    "gdb_16 gap": "gdb_16_gap",
+    "gdb_16 homo": "gdb_16_homo",
+    "gdb_16 lumo": "gdb_16_lumo",
+    "gdb_17 h298": "gdb_17_h298",
+    "gdb_17 u298": "gdb_17_u298",
+    "gdb_17 gap": "gdb_17_gap",
+    "gdb_17 homo": "gdb_17_homo",
+    "gdb_17 lumo": "gdb_17_lumo",
+    "gdb_18 h298": "gdb_18_h298",
+    "gdb_18 u298": "gdb_18_u298",
+    "gdb_18 gap": "gdb_18_gap",
+    "gdb_18 homo": "gdb_18_homo",
+    "gdb_18 lumo": "gdb_18_lumo",
+    "gdb_19 h298": "gdb_19_h298",
+    "gdb_19 u298": "gdb_19_u298",
+    "gdb_19 gap": "gdb_19_gap",
+    "gdb_19 homo": "gdb_19_homo",
+    "gdb_19 lumo": "gdb_19_lumo",
+    "gdb_20 h298": "gdb_20_h298",
+    "gdb_20 u298": "gdb_20_u298",
+    "gdb_20 gap": "gdb_20_gap",
+    "gdb_20 homo": "gdb_20_homo",
+    "gdb_20 lumo": "gdb_20_lumo",
+    "gdb_21 h298": "gdb_21_h298",
+    "gdb_21 u298": "gdb_21_u298",
+    "gdb_21 gap": "gdb_21_gap",
+    "gdb_21 homo": "gdb_21_homo",
+    "gdb_21 lumo": "gdb_21_lumo",
+    "gdb_22 h298": "gdb_22_h298",
+    "gdb_22 u298": "gdb_22_u298",
+    "gdb_22 gap": "gdb_22_gap",
+    "gdb_22 homo": "gdb_22_homo",
+    "gdb_22 lumo": "gdb_22_lumo",
+    "gdb_23 h298": "gdb_23_h298",
+    "gdb_23 u298": "gdb_23_u298",
+    "gdb_23 gap": "gdb_23_gap",
+    "gdb_23 homo": "gdb_23_homo",
+    "gdb_23 lumo": "gdb_23_lumo",
+    "gdb_24 h298": "gdb_24_h298",
+    "gdb_24 u298": "gdb_24_u298",
+    "gdb_24 gap": "gdb_24_gap",
+    "gdb_24 homo": "gdb_24_homo",
+    "gdb_24 lumo": "gdb_24_lumo",
+    "gdb_25 h298": "gdb_25_h298",
+    "gdb_25 u298": "gdb_25_u298",
+    "gdb_25 gap": "gdb_25_gap",
+    "gdb_25 homo": "gdb_25_homo",
+    "gdb_25 lumo": "gdb_25_lumo",
+    "gdb_26 h298": "gdb_26_h298",
+    "gdb_26 u298": "gdb_26_u298",
+    "gdb_26 gap": "gdb_26_gap",
+    "gdb_26 homo": "gdb_26_homo",
+    "gdb_26 lumo": "gdb_26_lumo",
+    "gdb_27 h298": "gdb_27_h298",
+    "gdb_27 u298": "gdb_27_u298",
+    "gdb_27 gap": "gdb_27_gap",
+    "gdb_27 homo": "gdb_27_homo",
+    "gdb_27 lumo": "gdb_27_lumo",
+    "gdb_28 h298": "gdb_28_h298",
+    "gdb_28 u298": "gdb_28_u298",
+    "gdb_28 gap": "gdb_28_gap",
+    "gdb_28 homo": "gdb_28_homo",
+    "gdb_28 lumo": "gdb_28_lumo",
+    "gdb_29 h298": "gdb_29_h298",
+    "gdb_29 u298": "gdb_29_u298",
+    "gdb_29 gap": "gdb_29_gap",
+    "gdb_29 homo": "gdb_29_homo",
+    "gdb_29 lumo": "gdb_29_lumo",
+    "gdb_30 h298": "gdb_30_h298",
+    "gdb_30 u298": "gdb_30_u298",
+    "gdb_30 gap": "gdb_30_gap",
+    "gdb_30 homo": "gdb_30_homo",
+    "gdb_30 lumo": "gdb_30_lumo",
+    "gdb_31 h298": "gdb_31_h298",
+    "gdb_31 u298": "gdb_31_u298",
+    "gdb_31 gap": "gdb_31_gap",
+    "gdb_31 homo": "gdb_31_homo",
+    "gdb_31 lumo": "gdb_31_lumo",
+    "gdb_32 h298": "gdb_32_h298",
+    "gdb_32 u298": "gdb_32_u298",
+    "gdb_32 gap": "gdb_32_gap",
+    "gdb_32 homo": "gdb_32_homo",
+    "gdb_32 lumo": "gdb_32_lumo",
+    "gdb_33 h298": "gdb_33_h298",
+    "gdb_33 u298": "gdb_33_u298",
+    "gdb_33 gap": "gdb_33_gap",
+    "gdb_33 homo": "gdb_33_homo",
+    "gdb_33 lumo": "gdb_33_lumo",
+    "gdb_34 h298": "gdb_34_h298",
+    "gdb_34 u298": "gdb_34_u298",
+    "gdb_34 gap": "gdb_34_gap",
+    "gdb_34 homo": "gdb_34_homo",
+    "gdb_34 lumo": "gdb_34_lumo",
+    "gdb_35 h298": "gdb_35_h298",
+    "gdb_35 u298": "gdb_35_u298",
+    "gdb_35 gap": "gdb_35_gap",
+    "gdb_35 homo": "gdb_35_homo",
+    "gdb_35 lumo": "gdb_35_lumo",
+    "gdb_36 h298": "gdb_36_h298",
+    "gdb_36 u298": "gdb_36_u298",
+    "gdb_36 gap": "gdb_36_gap",
+    "gdb_36 homo": "gdb_36_homo",
+    "gdb_36 lumo": "gdb_36_lumo",
+    "gdb_37 h298": "gdb_37_h298",
+    "gdb_37 u298": "gdb_37_u298",
+    "gdb_37 gap": "gdb_37_gap",
+    "gdb_37 homo": "gdb_37_homo",
+    "gdb_37 lumo": "gdb_37_lumo",
+    "gdb_38 h298": "gdb_38_h298",
+    "gdb_38 u298": "gdb_38_u298",
+    "gdb_38 gap": "gdb_38_gap",
+    "gdb_38 homo": "gdb_38_homo",
+    "gdb_38 lumo": "gdb_38_lumo",
+    "gdb_39 h298": "gdb_39_h298",
+    "gdb_39 u298": "gdb_39_u298",
+    "gdb_39 gap": "gdb_39_gap",
+    "gdb_39 homo": "gdb_39_homo",
+    "gdb_39 lumo": "gdb_39_lumo",
+    "gdb_40 h298": "gdb_40_h298",
+    "gdb_40 u298": "gdb_40_u298",
+    "gdb_40 gap": "gdb_40_gap",
+    "gdb_40 homo": "gdb_40_homo",
+    "gdb_40 lumo": "gdb_40_lumo",
+    "gdb_41 h298": "gdb_41_h298",
+    "gdb_41 u298": "gdb_41_u298",
+    "gdb_41 gap": "gdb_41_gap",
+    "gdb_41 homo": "gdb_41_homo",
+    "gdb_41 lumo": "gdb_41_lumo",
+    "gdb_42 h298": "gdb_42_h298",
+    "gdb_42 u298": "gdb_42_u298",
+    "gdb_42 gap": "gdb_42_gap",
+    "gdb_42 homo": "gdb_42_homo",
+    "gdb_42 lumo": "gdb_42_lumo",
+    "gdb_43 h298": "gdb_43_h298",
+    "gdb_43 u298": "gdb_43_u298",
+    "gdb_43 gap": "gdb_43_gap",
+    "gdb_43 homo": "gdb_43_homo",
+    "gdb_43 lumo": "gdb_43_lumo",
+    "gdb_44 h298": "gdb_44_h298",
+    "gdb_44 u298": "gdb_44_u298",
+    "gdb_44 gap": "gdb_44_gap",
+    "gdb_44 homo": "gdb_44_homo",
+    "gdb_44 lumo": "gdb_44_lumo",
+    "gdb_45 h298": "gdb_45_h298",
+    "gdb_45 u298": "gdb_45_u298",
+    "gdb_45 gap": "gdb_45_gap",
+    "gdb_45 homo": "gdb_45_homo",
+    "gdb_45 lumo": "gdb_45_lumo",
+    "gdb_46 h298": "gdb_46_h298",
+    "gdb_46 u298": "gdb_46_u298",
+    "gdb_46 gap": "gdb_46_gap",
+    "gdb_46 homo": "gdb_46_homo",
+    "gdb_46 lumo": "gdb_46_lumo",
+    "gdb_47 h298": "gdb_47_h298",
+    "gdb_47 u298": "gdb_47_u298",
+    "gdb_47 gap": "gdb_47_gap",
+    "gdb_47 homo": "gdb_47_homo",
+    "gdb_47 lumo": "gdb_47_lumo",
+    "gdb_48 h298": "gdb_48_h298",
+    "gdb_48 u298": "gdb_48_u298",
+    "gdb_48 gap": "gdb_48_gap",
+    "gdb_48 homo": "gdb_48_homo",
+    "gdb_48 lumo": "gdb_48_lumo",
+    "gdb_49 h298": "gdb_49_h298",
+    "gdb_49 u298": "gdb_49_u298",
+    "gdb_49 gap": "gdb_49_gap",
+    "gdb_49 homo": "gdb_49_homo",
+    "gdb_49 lumo": "gdb_49_lumo",
+    "gdb_50 h298": "gdb_50_h298",
+    "gdb_50 u298": "gdb_50_u298",
+    "gdb_50 gap": "gdb_50_gap",
+    "gdb_50 homo": "gdb_50_homo",
+    "gdb_50 lumo": "gdb_50_lumo",
+    "gdb_51 h298": "gdb_51_h298",
+    "gdb_51 u298": "gdb_51_u298",
+    "gdb_51 gap": "gdb_51_gap",
+    "gdb_51 homo": "gdb_51_homo",
+    "gdb_51 lumo": "gdb_51_lumo",
+    "gdb_52 h298": "gdb_52_h298",
+    "gdb_52 u298": "gdb_52_u298",
+    "gdb_52 gap": "gdb_52_gap",
+    "gdb_52 homo": "gdb_52_homo",
+    "gdb_52 lumo": "gdb_52_lumo",
+    "gdb_53 h298": "gdb_53_h298",
+    "gdb_53 u298": "gdb_53_u298",
+    "gdb_53 gap": "gdb_53_gap",
+    "gdb_53 homo": "gdb_53_homo",
+    "gdb_53 lumo": "gdb_53_lumo",
+    "gdb_54 h298": "gdb_54_h298",
+    "gdb_54 u298": "gdb_54_u298",
+    "gdb_54 gap": "gdb_54_gap",
+    "gdb_54 homo": "gdb_54_homo",
+    "gdb_54 lumo": "gdb_54_lumo",
+    "gdb_55 h298": "gdb_55_h298",
+    "gdb_55 u298": "gdb_55_u298",
+    "gdb_55 gap": "gdb_55_gap",
+    "gdb_55 homo": "gdb_55_homo",
+    "gdb_55 lumo": "gdb_55_lumo",
+    "gdb_56 h298": "gdb_56_h298",
+    "gdb_56 u298": "gdb_56_u298",
+    "gdb_56 gap": "gdb_56_gap",
+    "gdb_56 homo": "gdb_56_homo",
+    "gdb_56 lumo": "gdb_56_lumo",
+    "gdb_57 h298": "gdb_57_h298",
+    "gdb_57 u298": "gdb_57_u298",
+    "gdb_57 gap": "gdb_57_gap",
+    "gdb_57 homo": "gdb_57_homo",
+    "gdb_57 lumo": "gdb_57_lumo",
+    "gdb_58 h298": "gdb_58_h298",
+    "gdb_58 u298": "gdb_58_u298",
+    "gdb_58 gap": "gdb_58_gap",
+    "gdb_58 homo": "gdb_58_homo",
+    "gdb_58 lumo": "gdb_58_lumo",
+    "gdb_59 h298": "gdb_59_h298",
+    "gdb_59 u298": "gdb_59_u298",
+    "gdb_59 gap": "gdb_59_gap",
+    "gdb_59 homo": "gdb_59_homo",
+    "gdb_59 lumo": "gdb_59_lumo",
+    "gdb_60 h298": "gdb_60_h298",
+    "gdb_60 u298": "gdb_60_u298",
+    "gdb_60 gap": "gdb_60_gap",
+    "gdb_60 homo": "gdb_60_homo",
+    "gdb_60 lumo": "gdb_60_lumo",
+    "gdb_61 h298": "gdb_61_h298",
+    "gdb_61 u298": "gdb_61_u298",
+    "gdb_61 gap": "gdb_61_gap",
+    "gdb_61 homo": "gdb_61_homo",
+    "gdb_61 lumo": "gdb_61_lumo",
+    "gdb_62 h298": "gdb_62_h298",
+    "gdb_62 u298": "gdb_62_u298",
+    "gdb_62 gap": "gdb_62_gap",
+    "gdb_62 homo": "gdb_62_homo",
+    "gdb_62 lumo": "gdb_62_lumo",
+    "gdb_63 h298": "gdb_63_h298",
+    "gdb_63 u298": "gdb_63_u298",
+    "gdb_63 gap": "gdb_63_gap",
+    "gdb_63 homo": "gdb_63_homo",
+    "gdb_63 lumo": "gdb_63_lumo",
+    "gdb_64 h298": "gdb_64_h298",
+    "gdb_64 u298": "gdb_64_u298",
+    "gdb_64 gap": "gdb_64_gap",
+    "gdb_64 homo": "gdb_64_homo",
+    "gdb_64 lumo": "gdb_64_lumo",
+    "gdb_65 h298": "gdb_65_h298",
+    "gdb_65 u298": "gdb_65_u298",
+    "gdb_65 gap": "gdb_65_gap",
+    "gdb_65 homo": "gdb_65_homo",
+    "gdb_65 lumo": "gdb_65_lumo",
+    "gdb_66 h298": "gdb_66_h298",
+    "gdb_66 u298": "gdb_66_u298",
+    "gdb_66 gap": "gdb_66_gap",
+    "gdb_66 homo": "gdb_66_homo",
+    "gdb_66 lumo": "gdb_66_lumo",
+    "gdb_67 h298": "gdb_67_h298",
+    "gdb_67 u298": "gdb_67_u298",
+    "gdb_67 gap": "gdb_67_gap",
+    "gdb_67 homo": "gdb_67_homo",
+    "gdb_67 lumo": "gdb_67_lumo",
+    "gdb_68 h298": "gdb_68_h298",
+    "gdb_68 u298": "gdb_68_u298",
+    "gdb_68 gap": "gdb_68_gap",
+    "gdb_68 homo": "gdb_68_homo",
+    "gdb_68 lumo": "gdb_68_lumo",
+    "gdb_69 h298": "gdb_69_h298",
+    "gdb_69 u298": "gdb_69_u298",
+    "gdb_69 gap": "gdb_69_gap",
+    "gdb_69 homo": "gdb_69_homo",
+    "gdb_69 lumo": "gdb_69_lumo",
+    "gdb_70 h298": "gdb_70_h298",
+    "gdb_70 u298": "gdb_70_u298",
+    "gdb_70 gap": "gdb_70_gap",
+    "gdb_70 homo": "gdb_70_homo",
+    "gdb_70 lumo": "gdb_70_lumo",
+    "gdb_71 h298": "gdb_71_h298",
+    "gdb_71 u298": "gdb_71_u298",
+    "gdb_71 gap": "gdb_71_gap",
+    "gdb_71 homo": "gdb_71_homo",
+    "gdb_71 lumo": "gdb_71_lumo",
+    "gdb_72 h298": "gdb_72_h298",
+    "gdb_72 u298": "gdb_72_u298",
+    "gdb_72 gap": "gdb_72_gap",
+    "gdb_72 homo": "gdb_72_homo",
+    "gdb_72 lumo": "gdb_72_lumo",
+    "gdb_73 h298": "gdb_73_h298",
+    "gdb_73 u298": "gdb_73_u298",
+    "gdb_73 gap": "gdb_73_gap",
+    "gdb_73 homo": "gdb_73_homo",
+    "gdb_73 lumo": "gdb_73_lumo",
+    "gdb_74 h298": "gdb_74_h298",
+    "gdb_74 u298": "gdb_74_u298",
+    "gdb_74 gap": "gdb_74_gap",
+    "gdb_74 homo": "gdb_74_homo",
+    "gdb_74 lumo": "gdb_74_lumo",
+    "gdb_75 h298": "gdb_75_h298",
+    "gdb_75 u298": "gdb_75_u298",
+    "gdb_75 gap": "gdb_75_gap",
+    "gdb_75 homo": "gdb_75_homo",
+    "gdb_75 lumo": "gdb_75_lumo",
+    "gdb_76 h298": "gdb_76_h298",
+    "gdb_76 u298": "gdb_76_u298",
+    "gdb_76 gap": "gdb_76_gap",
+    "gdb_76 homo": "gdb_76_homo",
+    "gdb_76 lumo": "gdb_76_lumo",
+    "gdb_77 h298": "gdb_77_h298",
+    "gdb_77 u298": "gdb_77_u298",
+    "gdb_77 gap": "gdb_77_gap",
+    "gdb_77 homo": "gdb_77_homo",
+    "gdb_77 lumo": "gdb_77_lumo",
+    "gdb_78 h298": "gdb_78_h298",
+    "gdb_78 u298": "gdb_78_u298",
+    "gdb_78 gap": "gdb_78_gap",
+    "gdb_78 homo": "gdb_78_homo",
+    "gdb_78 lumo": "gdb_78_lumo",
+    "gdb_79 h298": "gdb_79_h298",
+    "gdb_79 u298": "gdb_79_u298",
+    "gdb_79 gap": "gdb_79_gap",
+    "gdb_79 homo": "gdb_79_homo",
+    "gdb_79 lumo": "gdb_79_lumo",
+    "gdb_80 h298": "gdb_80_h298",
+    "gdb_80 u298": "gdb_80_u298",
+    "gdb_80 gap": "gdb_80_gap",
+    "gdb_80 homo": "gdb_80_homo",
+    "gdb_80 lumo": "gdb_80_lumo",
+    "gdb_81 h298": "gdb_81_h298",
+    "gdb_81 u298": "gdb_81_u298",
+    "gdb_81 gap": "gdb_81_gap",
+    "gdb_81 homo": "gdb_81_homo",
+    "gdb_81 lumo": "gdb_81_lumo",
+    "gdb_82 h298": "gdb_82_h298",
+    "gdb_82 u298": "gdb_82_u298",
+    "gdb_82 gap": "gdb_82_gap",
+    "gdb_82 homo": "gdb_82_homo",
+    "gdb_82 lumo": "gdb_82_lumo",
+    "gdb_83 h298": "gdb_83_h298",
+    "gdb_83 u298": "gdb_83_u298",
+    "gdb_83 gap": "gdb_83_gap",
+    "gdb_83 homo": "gdb_83_homo",
+    "gdb_83 lumo": "gdb_83_lumo",
+    "gdb_84 h298": "gdb_84_h298",
+    "gdb_84 u298": "gdb_84_u298",
+    "gdb_84 gap": "gdb_84_gap",
+    "gdb_84 homo": "gdb_84_homo",
+    "gdb_84 lumo": "gdb_84_lumo",
+    "gdb_85 h298": "gdb_85_h298",
+    "gdb_85 u298": "gdb_85_u298",
+    "gdb_85 gap": "gdb_85_gap",
+    "gdb_85 homo": "gdb_85_homo",
+    "gdb_85 lumo": "gdb_85_lumo",
+    "gdb_86 h298": "gdb_86_h298",
+    "gdb_86 u298": "gdb_86_u298",
+    "gdb_86 gap": "gdb_86_gap",
+    "gdb_86 homo": "gdb_86_homo",
+    "gdb_86 lumo": "gdb_86_lumo",
+    "gdb_87 h298": "gdb_87_h298",
+    "gdb_87 u298": "gdb_87_u298",
+    "gdb_87 gap": "gdb_87_gap",
+    "gdb_87 homo": "gdb_87_homo",
+    "gdb_87 lumo": "gdb_87_lumo",
+    "gdb_88 h298": "gdb_88_h298",
+    "gdb_88 u298": "gdb_88_u298",
+    "gdb_88 gap": "gdb_88_gap",
+    "gdb_88 homo": "gdb_88_homo",
+    "gdb_88 lumo": "gdb_88_lumo",
+    "gdb_89 h298": "gdb_89_h298",
+    "gdb_89 u298": "gdb_89_u298",
+    "gdb_89 gap": "gdb_89_gap",
+    "gdb_89 homo": "gdb_89_homo",
+    "gdb_89 lumo": "gdb_89_lumo",
+    "gdb_90 h298": "gdb_90_h298",
+    "gdb_90 u298": "gdb_90_u298",
+    "gdb_90 gap": "gdb_90_gap",
+    "gdb_90 homo": "gdb_90_homo",
+    "gdb_90 lumo": "gdb_90_lumo",
+    "gdb_91 h298": "gdb_91_h298",
+    "gdb_91 u298": "gdb_91_u298",
+    "gdb_91 gap": "gdb_91_gap",
+    "gdb_91 homo": "gdb_91_homo",
+    "gdb_91 lumo": "gdb_91_lumo",
+    "gdb_92 h298": "gdb_92_h298",
+    "gdb_92 u298": "gdb_92_u298",
+    "gdb_92 gap": "gdb_92_gap",
+    "gdb_92 homo": "gdb_92_homo",
+    "gdb_92 lumo": "gdb_92_lumo",
+    "gdb_93 h298": "gdb_93_h298",
+    "gdb_93 u298": "gdb_93_u298",
+    "gdb_93 gap": "gdb_93_gap",
+    "gdb_93 homo": "gdb_93_homo",
+    "gdb_93 lumo": "gdb_93_lumo",
+    "gdb_94 h298": "gdb_94_h298",
+    "gdb_94 u298": "gdb_94_u298",
+    "gdb_94 gap": "gdb_94_gap",
+    "gdb_94 homo": "gdb_94_homo",
+    "gdb_94 lumo": "gdb_94_lumo",
+    "gdb_95 h298": "gdb_95_h298",
+    "gdb_95 u298": "gdb_95_u298",
+    "gdb_95 gap": "gdb_95_gap",
+    "gdb_95 homo": "gdb_95_homo",
+    "gdb_95 lumo": "gdb_95_lumo",
+    "gdb_96 h298": "gdb_96_h298",
+    "gdb_96 u298": "gdb_96_u298",
+    "gdb_96 gap": "gdb_96_gap",
+    "gdb_96 homo": "gdb_96_homo",
+    "gdb_96 lumo": "gdb_96_lumo"
+  },
+  "groups": [
+    {
+      "row_id": "PHY-0061",
+      "slug": "qm9-thermo-gap-gdb-1-to-48",
+      "checks": [
+        {
+          "quantity": "gdb_1 h298",
+          "expr": "gdb_1_u298 + RT"
+        },
+        {
+          "quantity": "gdb_1 gap",
+          "expr": "gdb_1_lumo - gdb_1_homo"
+        },
+        {
+          "quantity": "gdb_2 h298",
+          "expr": "gdb_2_u298 + RT"
+        },
+        {
+          "quantity": "gdb_2 gap",
+          "expr": "gdb_2_lumo - gdb_2_homo"
+        },
+        {
+          "quantity": "gdb_3 h298",
+          "expr": "gdb_3_u298 + RT"
+        },
+        {
+          "quantity": "gdb_3 gap",
+          "expr": "gdb_3_lumo - gdb_3_homo"
+        },
+        {
+          "quantity": "gdb_4 h298",
+          "expr": "gdb_4_u298 + RT"
+        },
+        {
+          "quantity": "gdb_4 gap",
+          "expr": "gdb_4_lumo - gdb_4_homo"
+        },
+        {
+          "quantity": "gdb_5 h298",
+          "expr": "gdb_5_u298 + RT"
+        },
+        {
+          "quantity": "gdb_5 gap",
+          "expr": "gdb_5_lumo - gdb_5_homo"
+        },
+        {
+          "quantity": "gdb_6 h298",
+          "expr": "gdb_6_u298 + RT"
+        },
+        {
+          "quantity": "gdb_6 gap",
+          "expr": "gdb_6_lumo - gdb_6_homo"
+        },
+        {
+          "quantity": "gdb_7 h298",
+          "expr": "gdb_7_u298 + RT"
+        },
+        {
+          "quantity": "gdb_7 gap",
+          "expr": "gdb_7_lumo - gdb_7_homo"
+        },
+        {
+          "quantity": "gdb_8 h298",
+          "expr": "gdb_8_u298 + RT"
+        },
+        {
+          "quantity": "gdb_8 gap",
+          "expr": "gdb_8_lumo - gdb_8_homo"
+        },
+        {
+          "quantity": "gdb_9 h298",
+          "expr": "gdb_9_u298 + RT"
+        },
+        {
+          "quantity": "gdb_9 gap",
+          "expr": "gdb_9_lumo - gdb_9_homo"
+        },
+        {
+          "quantity": "gdb_10 h298",
+          "expr": "gdb_10_u298 + RT"
+        },
+        {
+          "quantity": "gdb_10 gap",
+          "expr": "gdb_10_lumo - gdb_10_homo"
+        },
+        {
+          "quantity": "gdb_11 h298",
+          "expr": "gdb_11_u298 + RT"
+        },
+        {
+          "quantity": "gdb_11 gap",
+          "expr": "gdb_11_lumo - gdb_11_homo"
+        },
+        {
+          "quantity": "gdb_12 h298",
+          "expr": "gdb_12_u298 + RT"
+        },
+        {
+          "quantity": "gdb_12 gap",
+          "expr": "gdb_12_lumo - gdb_12_homo"
+        },
+        {
+          "quantity": "gdb_13 h298",
+          "expr": "gdb_13_u298 + RT"
+        },
+        {
+          "quantity": "gdb_13 gap",
+          "expr": "gdb_13_lumo - gdb_13_homo"
+        },
+        {
+          "quantity": "gdb_14 h298",
+          "expr": "gdb_14_u298 + RT"
+        },
+        {
+          "quantity": "gdb_14 gap",
+          "expr": "gdb_14_lumo - gdb_14_homo"
+        },
+        {
+          "quantity": "gdb_15 h298",
+          "expr": "gdb_15_u298 + RT"
+        },
+        {
+          "quantity": "gdb_15 gap",
+          "expr": "gdb_15_lumo - gdb_15_homo"
+        },
+        {
+          "quantity": "gdb_16 h298",
+          "expr": "gdb_16_u298 + RT"
+        },
+        {
+          "quantity": "gdb_16 gap",
+          "expr": "gdb_16_lumo - gdb_16_homo"
+        },
+        {
+          "quantity": "gdb_17 h298",
+          "expr": "gdb_17_u298 + RT"
+        },
+        {
+          "quantity": "gdb_17 gap",
+          "expr": "gdb_17_lumo - gdb_17_homo"
+        },
+        {
+          "quantity": "gdb_18 h298",
+          "expr": "gdb_18_u298 + RT"
+        },
+        {
+          "quantity": "gdb_18 gap",
+          "expr": "gdb_18_lumo - gdb_18_homo"
+        },
+        {
+          "quantity": "gdb_19 h298",
+          "expr": "gdb_19_u298 + RT"
+        },
+        {
+          "quantity": "gdb_19 gap",
+          "expr": "gdb_19_lumo - gdb_19_homo"
+        },
+        {
+          "quantity": "gdb_20 h298",
+          "expr": "gdb_20_u298 + RT"
+        },
+        {
+          "quantity": "gdb_20 gap",
+          "expr": "gdb_20_lumo - gdb_20_homo"
+        },
+        {
+          "quantity": "gdb_21 h298",
+          "expr": "gdb_21_u298 + RT"
+        },
+        {
+          "quantity": "gdb_21 gap",
+          "expr": "gdb_21_lumo - gdb_21_homo"
+        },
+        {
+          "quantity": "gdb_22 h298",
+          "expr": "gdb_22_u298 + RT"
+        },
+        {
+          "quantity": "gdb_22 gap",
+          "expr": "gdb_22_lumo - gdb_22_homo"
+        },
+        {
+          "quantity": "gdb_23 h298",
+          "expr": "gdb_23_u298 + RT"
+        },
+        {
+          "quantity": "gdb_23 gap",
+          "expr": "gdb_23_lumo - gdb_23_homo"
+        },
+        {
+          "quantity": "gdb_24 h298",
+          "expr": "gdb_24_u298 + RT"
+        },
+        {
+          "quantity": "gdb_24 gap",
+          "expr": "gdb_24_lumo - gdb_24_homo"
+        },
+        {
+          "quantity": "gdb_25 h298",
+          "expr": "gdb_25_u298 + RT"
+        },
+        {
+          "quantity": "gdb_25 gap",
+          "expr": "gdb_25_lumo - gdb_25_homo"
+        },
+        {
+          "quantity": "gdb_26 h298",
+          "expr": "gdb_26_u298 + RT"
+        },
+        {
+          "quantity": "gdb_26 gap",
+          "expr": "gdb_26_lumo - gdb_26_homo"
+        },
+        {
+          "quantity": "gdb_27 h298",
+          "expr": "gdb_27_u298 + RT"
+        },
+        {
+          "quantity": "gdb_27 gap",
+          "expr": "gdb_27_lumo - gdb_27_homo"
+        },
+        {
+          "quantity": "gdb_28 h298",
+          "expr": "gdb_28_u298 + RT"
+        },
+        {
+          "quantity": "gdb_28 gap",
+          "expr": "gdb_28_lumo - gdb_28_homo"
+        },
+        {
+          "quantity": "gdb_29 h298",
+          "expr": "gdb_29_u298 + RT"
+        },
+        {
+          "quantity": "gdb_29 gap",
+          "expr": "gdb_29_lumo - gdb_29_homo"
+        },
+        {
+          "quantity": "gdb_30 h298",
+          "expr": "gdb_30_u298 + RT"
+        },
+        {
+          "quantity": "gdb_30 gap",
+          "expr": "gdb_30_lumo - gdb_30_homo"
+        },
+        {
+          "quantity": "gdb_31 h298",
+          "expr": "gdb_31_u298 + RT"
+        },
+        {
+          "quantity": "gdb_31 gap",
+          "expr": "gdb_31_lumo - gdb_31_homo"
+        },
+        {
+          "quantity": "gdb_32 h298",
+          "expr": "gdb_32_u298 + RT"
+        },
+        {
+          "quantity": "gdb_32 gap",
+          "expr": "gdb_32_lumo - gdb_32_homo"
+        },
+        {
+          "quantity": "gdb_33 h298",
+          "expr": "gdb_33_u298 + RT"
+        },
+        {
+          "quantity": "gdb_33 gap",
+          "expr": "gdb_33_lumo - gdb_33_homo"
+        },
+        {
+          "quantity": "gdb_34 h298",
+          "expr": "gdb_34_u298 + RT"
+        },
+        {
+          "quantity": "gdb_34 gap",
+          "expr": "gdb_34_lumo - gdb_34_homo"
+        },
+        {
+          "quantity": "gdb_35 h298",
+          "expr": "gdb_35_u298 + RT"
+        },
+        {
+          "quantity": "gdb_35 gap",
+          "expr": "gdb_35_lumo - gdb_35_homo"
+        },
+        {
+          "quantity": "gdb_36 h298",
+          "expr": "gdb_36_u298 + RT"
+        },
+        {
+          "quantity": "gdb_36 gap",
+          "expr": "gdb_36_lumo - gdb_36_homo"
+        },
+        {
+          "quantity": "gdb_37 h298",
+          "expr": "gdb_37_u298 + RT"
+        },
+        {
+          "quantity": "gdb_37 gap",
+          "expr": "gdb_37_lumo - gdb_37_homo"
+        },
+        {
+          "quantity": "gdb_38 h298",
+          "expr": "gdb_38_u298 + RT"
+        },
+        {
+          "quantity": "gdb_38 gap",
+          "expr": "gdb_38_lumo - gdb_38_homo"
+        },
+        {
+          "quantity": "gdb_39 h298",
+          "expr": "gdb_39_u298 + RT"
+        },
+        {
+          "quantity": "gdb_39 gap",
+          "expr": "gdb_39_lumo - gdb_39_homo"
+        },
+        {
+          "quantity": "gdb_40 h298",
+          "expr": "gdb_40_u298 + RT"
+        },
+        {
+          "quantity": "gdb_40 gap",
+          "expr": "gdb_40_lumo - gdb_40_homo"
+        },
+        {
+          "quantity": "gdb_41 h298",
+          "expr": "gdb_41_u298 + RT"
+        },
+        {
+          "quantity": "gdb_41 gap",
+          "expr": "gdb_41_lumo - gdb_41_homo"
+        },
+        {
+          "quantity": "gdb_42 h298",
+          "expr": "gdb_42_u298 + RT"
+        },
+        {
+          "quantity": "gdb_42 gap",
+          "expr": "gdb_42_lumo - gdb_42_homo"
+        },
+        {
+          "quantity": "gdb_43 h298",
+          "expr": "gdb_43_u298 + RT"
+        },
+        {
+          "quantity": "gdb_43 gap",
+          "expr": "gdb_43_lumo - gdb_43_homo"
+        },
+        {
+          "quantity": "gdb_44 h298",
+          "expr": "gdb_44_u298 + RT"
+        },
+        {
+          "quantity": "gdb_44 gap",
+          "expr": "gdb_44_lumo - gdb_44_homo"
+        },
+        {
+          "quantity": "gdb_45 h298",
+          "expr": "gdb_45_u298 + RT"
+        },
+        {
+          "quantity": "gdb_45 gap",
+          "expr": "gdb_45_lumo - gdb_45_homo"
+        },
+        {
+          "quantity": "gdb_46 h298",
+          "expr": "gdb_46_u298 + RT"
+        },
+        {
+          "quantity": "gdb_46 gap",
+          "expr": "gdb_46_lumo - gdb_46_homo"
+        },
+        {
+          "quantity": "gdb_47 h298",
+          "expr": "gdb_47_u298 + RT"
+        },
+        {
+          "quantity": "gdb_47 gap",
+          "expr": "gdb_47_lumo - gdb_47_homo"
+        },
+        {
+          "quantity": "gdb_48 h298",
+          "expr": "gdb_48_u298 + RT"
+        },
+        {
+          "quantity": "gdb_48 gap",
+          "expr": "gdb_48_lumo - gdb_48_homo"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0062",
+      "slug": "qm9-thermo-gap-gdb-49-to-96",
+      "checks": [
+        {
+          "quantity": "gdb_49 h298",
+          "expr": "gdb_49_u298 + RT"
+        },
+        {
+          "quantity": "gdb_49 gap",
+          "expr": "gdb_49_lumo - gdb_49_homo"
+        },
+        {
+          "quantity": "gdb_50 h298",
+          "expr": "gdb_50_u298 + RT"
+        },
+        {
+          "quantity": "gdb_50 gap",
+          "expr": "gdb_50_lumo - gdb_50_homo"
+        },
+        {
+          "quantity": "gdb_51 h298",
+          "expr": "gdb_51_u298 + RT"
+        },
+        {
+          "quantity": "gdb_51 gap",
+          "expr": "gdb_51_lumo - gdb_51_homo"
+        },
+        {
+          "quantity": "gdb_52 h298",
+          "expr": "gdb_52_u298 + RT"
+        },
+        {
+          "quantity": "gdb_52 gap",
+          "expr": "gdb_52_lumo - gdb_52_homo"
+        },
+        {
+          "quantity": "gdb_53 h298",
+          "expr": "gdb_53_u298 + RT"
+        },
+        {
+          "quantity": "gdb_53 gap",
+          "expr": "gdb_53_lumo - gdb_53_homo"
+        },
+        {
+          "quantity": "gdb_54 h298",
+          "expr": "gdb_54_u298 + RT"
+        },
+        {
+          "quantity": "gdb_54 gap",
+          "expr": "gdb_54_lumo - gdb_54_homo"
+        },
+        {
+          "quantity": "gdb_55 h298",
+          "expr": "gdb_55_u298 + RT"
+        },
+        {
+          "quantity": "gdb_55 gap",
+          "expr": "gdb_55_lumo - gdb_55_homo"
+        },
+        {
+          "quantity": "gdb_56 h298",
+          "expr": "gdb_56_u298 + RT"
+        },
+        {
+          "quantity": "gdb_56 gap",
+          "expr": "gdb_56_lumo - gdb_56_homo"
+        },
+        {
+          "quantity": "gdb_57 h298",
+          "expr": "gdb_57_u298 + RT"
+        },
+        {
+          "quantity": "gdb_57 gap",
+          "expr": "gdb_57_lumo - gdb_57_homo"
+        },
+        {
+          "quantity": "gdb_58 h298",
+          "expr": "gdb_58_u298 + RT"
+        },
+        {
+          "quantity": "gdb_58 gap",
+          "expr": "gdb_58_lumo - gdb_58_homo"
+        },
+        {
+          "quantity": "gdb_59 h298",
+          "expr": "gdb_59_u298 + RT"
+        },
+        {
+          "quantity": "gdb_59 gap",
+          "expr": "gdb_59_lumo - gdb_59_homo"
+        },
+        {
+          "quantity": "gdb_60 h298",
+          "expr": "gdb_60_u298 + RT"
+        },
+        {
+          "quantity": "gdb_60 gap",
+          "expr": "gdb_60_lumo - gdb_60_homo"
+        },
+        {
+          "quantity": "gdb_61 h298",
+          "expr": "gdb_61_u298 + RT"
+        },
+        {
+          "quantity": "gdb_61 gap",
+          "expr": "gdb_61_lumo - gdb_61_homo"
+        },
+        {
+          "quantity": "gdb_62 h298",
+          "expr": "gdb_62_u298 + RT"
+        },
+        {
+          "quantity": "gdb_62 gap",
+          "expr": "gdb_62_lumo - gdb_62_homo"
+        },
+        {
+          "quantity": "gdb_63 h298",
+          "expr": "gdb_63_u298 + RT"
+        },
+        {
+          "quantity": "gdb_63 gap",
+          "expr": "gdb_63_lumo - gdb_63_homo"
+        },
+        {
+          "quantity": "gdb_64 h298",
+          "expr": "gdb_64_u298 + RT"
+        },
+        {
+          "quantity": "gdb_64 gap",
+          "expr": "gdb_64_lumo - gdb_64_homo"
+        },
+        {
+          "quantity": "gdb_65 h298",
+          "expr": "gdb_65_u298 + RT"
+        },
+        {
+          "quantity": "gdb_65 gap",
+          "expr": "gdb_65_lumo - gdb_65_homo"
+        },
+        {
+          "quantity": "gdb_66 h298",
+          "expr": "gdb_66_u298 + RT"
+        },
+        {
+          "quantity": "gdb_66 gap",
+          "expr": "gdb_66_lumo - gdb_66_homo"
+        },
+        {
+          "quantity": "gdb_67 h298",
+          "expr": "gdb_67_u298 + RT"
+        },
+        {
+          "quantity": "gdb_67 gap",
+          "expr": "gdb_67_lumo - gdb_67_homo"
+        },
+        {
+          "quantity": "gdb_68 h298",
+          "expr": "gdb_68_u298 + RT"
+        },
+        {
+          "quantity": "gdb_68 gap",
+          "expr": "gdb_68_lumo - gdb_68_homo"
+        },
+        {
+          "quantity": "gdb_69 h298",
+          "expr": "gdb_69_u298 + RT"
+        },
+        {
+          "quantity": "gdb_69 gap",
+          "expr": "gdb_69_lumo - gdb_69_homo"
+        },
+        {
+          "quantity": "gdb_70 h298",
+          "expr": "gdb_70_u298 + RT"
+        },
+        {
+          "quantity": "gdb_70 gap",
+          "expr": "gdb_70_lumo - gdb_70_homo"
+        },
+        {
+          "quantity": "gdb_71 h298",
+          "expr": "gdb_71_u298 + RT"
+        },
+        {
+          "quantity": "gdb_71 gap",
+          "expr": "gdb_71_lumo - gdb_71_homo"
+        },
+        {
+          "quantity": "gdb_72 h298",
+          "expr": "gdb_72_u298 + RT"
+        },
+        {
+          "quantity": "gdb_72 gap",
+          "expr": "gdb_72_lumo - gdb_72_homo"
+        },
+        {
+          "quantity": "gdb_73 h298",
+          "expr": "gdb_73_u298 + RT"
+        },
+        {
+          "quantity": "gdb_73 gap",
+          "expr": "gdb_73_lumo - gdb_73_homo"
+        },
+        {
+          "quantity": "gdb_74 h298",
+          "expr": "gdb_74_u298 + RT"
+        },
+        {
+          "quantity": "gdb_74 gap",
+          "expr": "gdb_74_lumo - gdb_74_homo"
+        },
+        {
+          "quantity": "gdb_75 h298",
+          "expr": "gdb_75_u298 + RT"
+        },
+        {
+          "quantity": "gdb_75 gap",
+          "expr": "gdb_75_lumo - gdb_75_homo"
+        },
+        {
+          "quantity": "gdb_76 h298",
+          "expr": "gdb_76_u298 + RT"
+        },
+        {
+          "quantity": "gdb_76 gap",
+          "expr": "gdb_76_lumo - gdb_76_homo"
+        },
+        {
+          "quantity": "gdb_77 h298",
+          "expr": "gdb_77_u298 + RT"
+        },
+        {
+          "quantity": "gdb_77 gap",
+          "expr": "gdb_77_lumo - gdb_77_homo"
+        },
+        {
+          "quantity": "gdb_78 h298",
+          "expr": "gdb_78_u298 + RT"
+        },
+        {
+          "quantity": "gdb_78 gap",
+          "expr": "gdb_78_lumo - gdb_78_homo"
+        },
+        {
+          "quantity": "gdb_79 h298",
+          "expr": "gdb_79_u298 + RT"
+        },
+        {
+          "quantity": "gdb_79 gap",
+          "expr": "gdb_79_lumo - gdb_79_homo"
+        },
+        {
+          "quantity": "gdb_80 h298",
+          "expr": "gdb_80_u298 + RT"
+        },
+        {
+          "quantity": "gdb_80 gap",
+          "expr": "gdb_80_lumo - gdb_80_homo"
+        },
+        {
+          "quantity": "gdb_81 h298",
+          "expr": "gdb_81_u298 + RT"
+        },
+        {
+          "quantity": "gdb_81 gap",
+          "expr": "gdb_81_lumo - gdb_81_homo"
+        },
+        {
+          "quantity": "gdb_82 h298",
+          "expr": "gdb_82_u298 + RT"
+        },
+        {
+          "quantity": "gdb_82 gap",
+          "expr": "gdb_82_lumo - gdb_82_homo"
+        },
+        {
+          "quantity": "gdb_83 h298",
+          "expr": "gdb_83_u298 + RT"
+        },
+        {
+          "quantity": "gdb_83 gap",
+          "expr": "gdb_83_lumo - gdb_83_homo"
+        },
+        {
+          "quantity": "gdb_84 h298",
+          "expr": "gdb_84_u298 + RT"
+        },
+        {
+          "quantity": "gdb_84 gap",
+          "expr": "gdb_84_lumo - gdb_84_homo"
+        },
+        {
+          "quantity": "gdb_85 h298",
+          "expr": "gdb_85_u298 + RT"
+        },
+        {
+          "quantity": "gdb_85 gap",
+          "expr": "gdb_85_lumo - gdb_85_homo"
+        },
+        {
+          "quantity": "gdb_86 h298",
+          "expr": "gdb_86_u298 + RT"
+        },
+        {
+          "quantity": "gdb_86 gap",
+          "expr": "gdb_86_lumo - gdb_86_homo"
+        },
+        {
+          "quantity": "gdb_87 h298",
+          "expr": "gdb_87_u298 + RT"
+        },
+        {
+          "quantity": "gdb_87 gap",
+          "expr": "gdb_87_lumo - gdb_87_homo"
+        },
+        {
+          "quantity": "gdb_88 h298",
+          "expr": "gdb_88_u298 + RT"
+        },
+        {
+          "quantity": "gdb_88 gap",
+          "expr": "gdb_88_lumo - gdb_88_homo"
+        },
+        {
+          "quantity": "gdb_89 h298",
+          "expr": "gdb_89_u298 + RT"
+        },
+        {
+          "quantity": "gdb_89 gap",
+          "expr": "gdb_89_lumo - gdb_89_homo"
+        },
+        {
+          "quantity": "gdb_90 h298",
+          "expr": "gdb_90_u298 + RT"
+        },
+        {
+          "quantity": "gdb_90 gap",
+          "expr": "gdb_90_lumo - gdb_90_homo"
+        },
+        {
+          "quantity": "gdb_91 h298",
+          "expr": "gdb_91_u298 + RT"
+        },
+        {
+          "quantity": "gdb_91 gap",
+          "expr": "gdb_91_lumo - gdb_91_homo"
+        },
+        {
+          "quantity": "gdb_92 h298",
+          "expr": "gdb_92_u298 + RT"
+        },
+        {
+          "quantity": "gdb_92 gap",
+          "expr": "gdb_92_lumo - gdb_92_homo"
+        },
+        {
+          "quantity": "gdb_93 h298",
+          "expr": "gdb_93_u298 + RT"
+        },
+        {
+          "quantity": "gdb_93 gap",
+          "expr": "gdb_93_lumo - gdb_93_homo"
+        },
+        {
+          "quantity": "gdb_94 h298",
+          "expr": "gdb_94_u298 + RT"
+        },
+        {
+          "quantity": "gdb_94 gap",
+          "expr": "gdb_94_lumo - gdb_94_homo"
+        },
+        {
+          "quantity": "gdb_95 h298",
+          "expr": "gdb_95_u298 + RT"
+        },
+        {
+          "quantity": "gdb_95 gap",
+          "expr": "gdb_95_lumo - gdb_95_homo"
+        },
+        {
+          "quantity": "gdb_96 h298",
+          "expr": "gdb_96_u298 + RT"
+        },
+        {
+          "quantity": "gdb_96 gap",
+          "expr": "gdb_96_lumo - gdb_96_homo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+ "row_id": "PHY-0061",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "qm9-prefix-2026-12-19",
+  "field": "physics",
+  "object_name": "QM9 frozen prefix slice (gdb_1..gdb_48) thermochemistry and HOMO-LUMO gap recomputation",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "For each of 48 molecules (gdb_1..gdb_48) in a frozen 96-row prefix slice of the DeepChem QM9 CSV, two printed-decimal identities are recomputed in 80-digit Decimal: H298 = U298 + RT with RT = k_B*298.15/E_h = 0.0009441848676445... Hartree, and gap = LUMO - HOMO. A check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. QM9 computed level: B3LYP/6-31G(2df,p); values are computed, not experimental, and no uncertainty column exists.",
+  "source_anchor": "sources/qm9-prefix-2026-12-19/QM9-EXTRACTED.tsv@67f302e5cb8f55ccc4a68c33858dc7c2d9dd17b77785dd70eca4f03868337b23: first+last anchor lines gdb_1..gdb_48 (raw 20KB byte-range and trimmed slice hashes in sources/qm9-prefix-2026-12-19/MANIFEST.json)",
+  "source_quote": "gdb_1 h298\t-40.475117\tHartree\ngdb_1 u298\t-40.476062\tHartree\ngdb_1 gap\t0.5048\teV\ngdb_1 homo\t-0.3877\teV\ngdb_1 lumo\t0.1171\teV\ngdb_48 h298\t-193.029024\tHartree\ngdb_48 u298\t-193.029968\tHartree\ngdb_48 gap\t0.3283\teV\ngdb_48 homo\t-0.2424\teV\ngdb_48 lumo\t0.0859\teV",
+  "admission": "half-ULP rounding-band recomputation of a frozen QM9 computed-property prefix slice; QM9 theory level B3LYP/6-31G(2df,p) declared in spec; not experimental data and not a DFT prediction beyond the frozen printed values; re-executable by pinned command; raw HTTP range and trimmed CSV hashes frozen in MANIFEST.json",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "computed-table-consistency",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-decimal-rounding-band",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen QM9 prefix slice yields a different verdict line or exit != 0 => FALSIFIED",
+   "a source correction of the cited QM9 printed values, changed theory-level attribution, or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "gdb_1 h298",
+   "-40.475117",
+   "gdb_1 u298",
+   "-40.476062",
+   "gdb_1 gap",
+   "0.5048",
+   "gdb_1 homo",
+   "-0.3877",
+   "gdb_1 lumo",
+   "0.1171",
+   "gdb_48 h298",
+   "-193.029024",
+   "gdb_48 gap",
+   "0.3283"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: QM9 frozen prefix slice gdb_1..gdb_48 anchored at QM9-EXTRACTED.tsv sha256 and sealed",
+   "L1": "harness pinned; deterministic Decimal replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T08:55:00Z",
+   "note": "snapshot fixed at QM9 prefix slice sha256 6bfaf4f7db21f6e90c17375c3d5a098d5c641162ecdcf24a4bdde902624b619f (raw HTTP range sha256 a4fa1e2a55c34583b1d2e7b2a656c6ea541d85e5a0c92ed11234b48ea3b9f449); window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "published QM9 decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (RT exact from SI k_B, T=298.15 K and CODATA 2022 E_h; E_h relative uncertainty 1.1e-12 negligible against the 1e-6 Hartree printed rounding band)",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff every registered QM9 printed-decimal identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+   "false_accept": "count of checks declared satisfied while |computed - published| exceeds u_computed + u_published",
+   "false_reject": "count of checks rejected while the residual lies within u_computed + u_published",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within the rounding band"
+  },
+  "cut_registration": {
+   "grid": "96 checks (48 molecules x 2 identities: H298-U298=RT and gap=LUMO-HOMO) of frozen QM9 prefix slice, group qm9-thermo-gap-gdb-1-to-48",
+   "boundary": "finite computed-property slice from HTTP range bytes 0-20000 of qm9.csv (total 29856825 bytes), trimmed to the last complete CSV row; 96 molecules total in slice; selected half only",
+   "excluded": [
+    "the 130k+ QM9 entries beyond the frozen 20KB prefix range",
+    "experimental comparison data (QM9 is computed at B3LYP/6-31G(2df,p); no experimental uncertainty column exists)",
+    "QM9 geometry coordinates and vibrational frequencies (not present in this CSV column set)",
+    "later QM9 mirrors or corrected releases"
+   ],
+   "justification": "finite rounding-band consistency slice from a frozen QM9 computed-property prefix with raw HTTP range hash and trimmed CSV hash in MANIFEST.json",
+   "registered_at": "2026-12-19T08:55:00Z"
+  },
+  "pinned_command": "python checker/test_qm9_thermo_gap_gdb_1_to_48.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib decimal only, no network",
+  "input_bytes": "sha256:67f302e5cb8f55ccc4a68c33858dc7c2d9dd17b77785dd70eca4f03868337b23; provenance:sources/qm9-prefix-2026-12-19/MANIFEST.json sha256:fbc1276f84323e2806492dfa2eb78519f839c37b73854d88808ee97e22903ee6",
+  "unedited_output": "OK qm9-thermo-gap-gdb-1-to-48 checks=96 measured_ok=96",
+  "expected_output": "OK qm9-thermo-gap-gdb-1-to-48 checks=96 measured_ok=96",
+  "correction_set": {
+   "family": [
+    "base constant RT = k_B*298.15/E_h in Hartree = 0.0009441848676445... from SI exact k_B, T=298.15 K, and CODATA 2022 E_h (frozen in spec base_constants_note)",
+    "frozen QM9 20KB HTTP range (raw sha256 a4fa1e2a...), trimmed 96-row CSV (sha256 6bfaf4f7...), and derived QM9-EXTRACTED.tsv sha256",
+    "identities H298-U298=RT and gap=LUMO-HOMO with half-ULP rounding propagation in data/lit-tables/qm9-prefix-2026-12-19.json"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "all identities and the frozen prefix slice (MANIFEST.json + QM9-EXTRACTED.tsv sha256 67f302e5cb8f55ccc4a68c33858dc7c2d9dd17b77785dd70eca4f03868337b23) were fixed before the checker was emitted; theory level B3LYP/6-31G(2df,p) declared in spec",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T08:55:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0061",
+   "note": "sealed from frozen QM9 prefix slice (gdb_1..gdb_48) via tools/lit_table_ingest.py rounding mode; 96 Decimal half-ULP checks; generated checker"
+  }
+ ]
+}
