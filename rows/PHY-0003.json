@@ -30,16 +30,36 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "definition recorded",
    "L1": "conditional framework",
-   "L2": "not reached",
+   "L2": "closed: pinned command independently re-executed on clean main snapshot; OK independent-entropy points=999 agree=999 monotone=499 symmetric=999 gap<=2^-57 width<=2^-58; trace sha256 ea8cb3b9... matches registered output; exit 0",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-exact-rational",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_independent_entropy.py --pinned-env v01",
+    "pinned_environment": "python 3.13.16, stdlib fractions only, no network, seed 20261205",
+    "exit_code": 0,
+    "trace_sha256": "ea8cb3b9b536d738f7dc80cc10624d919ecb84a4266dabd9498b1ca88ad4ddd1",
+    "stdout_sha256": "d9acc72d8035c12658a660f86c9525f65c5b5c181337598879478edb14743f99",
+    "verdict_line": "OK independent-entropy points=999 agree=999 monotone=499 symmetric=999 gap<=2^-57 width<=2^-58",
+    "checker_sha256": "b30204840550175c598063a384ef68709e5760b6df610e670662789afae700e0",
+    "receipt": "docs/RECEIPT-PHY-0003-EXTERNAL-2026-12-19-david8881818.md",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Independent external reproduction from a clean main snapshot by a non-registrar-related account; frozen harness unmodified; output and trace byte-identical to the registered receipt."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -77,12 +97,16 @@
   "unedited_output": "OK independent-entropy points=999 agree=999 monotone=499 symmetric=999 gap<=2^-57 width<=2^-58\ntrace_sha256=ea8cb3b9b536d738f7dc80cc10624d919ecb84a4266dabd9498b1ca88ad4ddd1\n(registrar run, 2026-12-15, python 3.13.16, 6.7 s, exit 0; byte-identical trace hash across two consecutive runs and against the submitting session's own run)",
   "material_debt": [],
   "correction_set": {
-   "family": null,
-   "cardinality": null,
-   "symmetry_breaking_source": null,
-   "status": "not_registered",
-   "reason": "this row predates the correction_set clause (2026-12-14); no candidate correction family was enumerated at registration time, so the cardinality is unmeasured -- null, not zero",
-   "noted_at": "2026-12-14"
+   "family": [
+    "direction_stipulations.rule: agreement iff the two rational interval enclosures intersect at each frozen grid point",
+    "tolerance_band.value: 2^-57 absolute on each enclosure; each path truncates at 2^-58",
+    "cut_registration.grid: p=k/1000 for k=1..999, endpoints excluded"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "each member is a protocol_slots field registered 2026-12-05 before any implementation existed; the three coordinates are fixed by the preregistration, not selected from observed outputs",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
   },
   "expected_output": "OK independent-entropy points=999 agree=999 monotone=499 symmetric=999 gap<=2^-57 width<=2^-58",
   "material_debt_cleared_at": "2026-12-15",
@@ -131,6 +155,21 @@
    "actor": "registrar",
    "row_id": "PHY-0003",
    "note": "state stays SUSPENDED by decision, not by omission. The supplying actor is a declared registrar-related account (registry/related-actors.json), so this is self-supply: it cannot be the independent reproduction that closes the row. Closing it would score as registrar-authored at best and as self-dealing at worst."
+  },
+  {
+   "timestamp": "2026-12-19T04:30:00Z",
+   "event": "certificate_closure",
+   "actor": "david8881818",
+   "accepted": true,
+   "note": "Independent external reproduction on clean main snapshot 2ceda2f385; pinned command exit 0, stdout sha256 d9acc72d..., trace sha256 ea8cb3b9... matches registered output; actor not declared in registry/related-actors.json. Receipt docs/RECEIPT-PHY-0003-EXTERNAL-2026-12-19-david8881818.md."
+  },
+  {
+   "timestamp": "2026-12-19T04:30:00Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "note": "External independent reproduction closes the 2026-12-15 closure_deferred gap; correction_set registered with the three preregistered protocol coordinates."
   }
  ]
 }
