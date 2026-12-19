@@ -1,0 +1,18 @@
+{
+  "retrieved_at": "2026-12-19T09:33:27Z",
+  "source": "arXiv:2010.07097v1 — CAPD::DynSys: a flexible C++ toolbox for rigorous numerical analysis of dynamical systems",
+  "url": "https://arxiv.org/pdf/2010.07097v1",
+  "raw_file": "raw-2010.07097.pdf",
+  "raw_sha256": "1b890811b6894c361e417b108bfca863f3360caabc16589a7c5a9c2267d1fb71",
+  "extracted_file": "EXTRACTED.txt",
+  "extracted_sha256": "aba2439281ab4c17fb9bbe8e7dbf40b56be7c85dbe175a12e4265730a51b23b8",
+  "section": "2.4 The role of coordinate systems in integration of ODEs and computation of Poincare maps",
+  "object": "pendulum x''=-sin(x), x(0)=[2,3], x'(0)=5-x(0), s2=[2,3]^2, t=2, CAPD output rounded to 6 digits",
+  "anchor_literals": [
+    "s2(t=2): {[4.4177, 11.7408], [-0.930075, 6.3727]}",
+    "s2(t=2): {[4.4177, 11.7408] ,[ -0.930075, 6.3727]}",
+    "x(0) in [2, 3]",
+    "x'(0) = 5 - x(0)"
+  ],
+  "license_note": "arXiv paper; raw PDF retained for provenance and excerpted for the sealed slice; no redistribution claim beyond research verification."
+}

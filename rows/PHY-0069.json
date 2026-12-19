@@ -1,0 +1,126 @@
+{
+ "row_id": "PHY-0069",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "qm9-prefix-gdb97-2026-12-19",
+  "field": "physics",
+  "object_name": "QM9 frozen prefix slice (gdb_145..gdb_192) thermochemistry and HOMO-LUMO gap recomputation",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "For each of 48 molecules (gdb_145..gdb_192) in a frozen slice of the DeepChem QM9 CSV (HTTP range 0-50000, selected ids), two printed-decimal identities are recomputed in 80-digit Decimal: H298 = U298 + RT with RT = k_B*298.15/E_h = 0.0009441848676445... Hartree, and gap = LUMO - HOMO. A check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. QM9 computed level: B3LYP/6-31G(2df,p); values are computed, not experimental, and no uncertainty column exists.",
+  "source_anchor": "sources/qm9-prefix-gdb97-2026-12-19/QM9-EXTRACTED.tsv@485d9e17acd86b09cfd1fc9e823bbd66b8b9100f9037957e014859021c860ff9: first+last anchor lines gdb_145..gdb_192 (raw 50KB byte-range and trimmed slice hashes in sources/qm9-prefix-gdb97-2026-12-19/MANIFEST.json)",
+  "source_quote": "gdb_145 h298\t-231.139157\tHartree\ngdb_145 u298\t-231.140101\tHartree\ngdb_145 gap\t0.2329\teV\ngdb_145 homo\t-0.2486\teV\ngdb_145 lumo\t-0.0157\teV\ngdb_146 h298\t-247.178575\tHartree\ngdb_146 u298\t-247.179519\tHartree\ngdb_146 gap\t0.2258\teV\ngdb_146 homo\t-0.2639\teV\ngdb_146 lumo\t-0.0381\teV\ngdb_147 h298\t-267.05454\tHartree\ngdb_147 u298\t-267.055484\tHartree\ngdb_147 gap\t0.2217\teV\ngdb_147 homo\t-0.2636\teV\ngdb_147 lumo\t-0.0418\teV\ngdb_148 h298\t-247.186682\tHartree\ngdb_148 u298\t-247.187626\tHartree\ngdb_148 gap\t0.2542\teV\ngdb_148 homo\t-0.2555\teV\ngdb_148 lumo\t-0.0013\teV\ngdb_149 h298\t-196.398448\tHartree\ngdb_149 u298\t-196.399392\tHartree\ngdb_149 gap\t0.3709\teV\ngdb_149 homo\t-0.2723\teV\ngdb_149 lumo\t0.0986\teV\ngdb_150 h298\t-232.321557\tHartree\ngdb_150 u298\t-232.322501\tHartree\ngdb_150 gap\t0.3599\teV\ngdb_150 homo\t-0.2623\teV\ngdb_150 lumo\t0.0976\teV\ngdb_151 h298\t-212.432633\tHartree\ngdb_151 u298\t-212.433577\tHartree\ngdb_151 gap\t0.3249\teV\ngdb_151 homo\t-0.2299\teV\ngdb_151 lumo\t0.095\teV\ngdb_152 h298\t-232.310798\tHartree\ngdb_152 u298\t-232.311743\tHartree\ngdb_152 gap\t0.3395\teV\ngdb_152 homo\t-0.244\teV\ngdb_152 lumo\t0.0955\teV\ngdb_153 h298\t-232.318312\tHartree\ngdb_153 u298\t-232.319256\tHartree\ngdb_153 gap\t0.339\teV\ngdb_153 homo\t-0.2601\teV\ngdb_153 lumo\t0.079\teV\ngdb_154 h298\t-248.357864\tHartree\ngdb_154 u298\t-248.358808\tHartree\ngdb_154 gap\t0.3113\teV\ngdb_154 homo\t-0.2436\teV\ngdb_154 lumo\t0.0677\teV\ngdb_155 h298\t-268.242547\tHartree\ngdb_155 u298\t-268.243491\tHartree\ngdb_155 gap\t0.3418\teV\ngdb_155 homo\t-0.2641\teV\ngdb_155 lumo\t0.0777\teV\ngdb_156 h298\t-195.220467\tHartree\ngdb_156 u298\t-195.221411\tHartree\ngdb_156 gap\t0.2661\teV\ngdb_156 homo\t-0.2335\teV\ngdb_156 lumo\t0.0325\teV\ngdb_157 h298\t-247.20982\tHartree\ngdb_157 u298\t-247.210764\tHartree\ngdb_157 gap\t0.272\teV\ngdb_157 homo\t-0.2479\teV\ngdb_157 lumo\t0.0241\teV\ngdb_158 h298\t-231.137155\tHartree\ngdb_158 u298\t-231.138099\tHartree\ngdb_158 gap\t0.2491\teV\ngdb_158 homo\t-0.2303\teV\ngdb_158 lumo\t0.0188\teV\ngdb_159 h298\t-196.426663\tHartree\ngdb_159 u298\t-196.427608\tHartree\ngdb_159 gap\t0.3922\teV\ngdb_159 homo\t-0.3078\teV\ngdb_159 lumo\t0.0844\teV\ngdb_160 h298\t-232.34588\tHartree\ngdb_160 u298\t-232.346824\tHartree\ngdb_160 gap\t0.3304\teV\ngdb_160 homo\t-0.2479\teV\ngdb_160 lumo\t0.0825\teV\ngdb_161 h298\t-268.268071\tHartree\ngdb_161 u298\t-268.269015\tHartree\ngdb_161 gap\t0.3437\teV\ngdb_161 homo\t-0.2572\teV\ngdb_161 lumo\t0.0865\teV\ngdb_162 h298\t-195.174391\tHartree\ngdb_162 u298\t-195.175335\tHartree\ngdb_162 gap\t0.3506\teV\ngdb_162 homo\t-0.2519\teV\ngdb_162 lumo\t0.0987\teV\ngdb_163 h298\t-231.088013\tHartree\ngdb_163 u298\t-231.088957\tHartree\ngdb_163 gap\t0.319\teV\ngdb_163 homo\t-0.2337\teV\ngdb_163 lumo\t0.0853\teV\ngdb_164 h298\t-231.096979\tHartree\ngdb_164 u298\t-231.097923\tHartree\ngdb_164 gap\t0.3468\teV\ngdb_164 homo\t-0.2517\teV\ngdb_164 lumo\t0.0951\teV\ngdb_165 h298\t-226.1397\tHartree\ngdb_165 u298\t-226.140644\tHartree\ngdb_165 gap\t0.2677\teV\ngdb_165 homo\t-0.2438\teV\ngdb_165 lumo\t0.0239\teV\ngdb_166 h298\t-242.175617\tHartree\ngdb_166 u298\t-242.176561\tHartree\ngdb_166 gap\t0.2618\teV\ngdb_166 homo\t-0.2641\teV\ngdb_166 lumo\t-0.0023\teV\ngdb_167 h298\t-242.201134\tHartree\ngdb_167 u298\t-242.202078\tHartree\ngdb_167 gap\t0.2764\teV\ngdb_167 homo\t-0.2705\teV\ngdb_167 lumo\t0.0059\teV\ngdb_168 h298\t-242.191789\tHartree\ngdb_168 u298\t-242.192733\tHartree\ngdb_168 gap\t0.2715\teV\ngdb_168 homo\t-0.2551\teV\ngdb_168 lumo\t0.0164\teV\ngdb_169 h298\t-242.181515\tHartree\ngdb_169 u298\t-242.182459\tHartree\ngdb_169 gap\t0.2687\teV\ngdb_169 homo\t-0.2742\teV\ngdb_169 lumo\t-0.0055\teV\ngdb_170 h298\t-245.989556\tHartree\ngdb_170 u298\t-245.9905\tHartree\ngdb_170 gap\t0.2538\teV\ngdb_170 homo\t-0.2677\teV\ngdb_170 lumo\t-0.0138\teV\ngdb_171 h298\t-262.030627\tHartree\ngdb_171 u298\t-262.031571\tHartree\ngdb_171 gap\t0.2422\teV\ngdb_171 homo\t-0.2862\teV\ngdb_171 lumo\t-0.044\teV\ngdb_172 h298\t-262.05218\tHartree\ngdb_172 u298\t-262.053124\tHartree\ngdb_172 gap\t0.2719\teV\ngdb_172 homo\t-0.3054\teV\ngdb_172 lumo\t-0.0335\teV\ngdb_173 h298\t-262.061126\tHartree\ngdb_173 u298\t-262.06207\tHartree\ngdb_173 gap\t0.2711\teV\ngdb_173 homo\t-0.2889\teV\ngdb_173 lumo\t-0.0178\teV\ngdb_174 h298\t-278.071404\tHartree\ngdb_174 u298\t-278.072348\tHartree\ngdb_174 gap\t0.2667\teV\ngdb_174 homo\t-0.331\teV\ngdb_174 lumo\t-0.0643\teV\ngdb_175 h298\t-262.013344\tHartree\ngdb_175 u298\t-262.014288\tHartree\ngdb_175 gap\t0.2698\teV\ngdb_175 homo\t-0.3213\teV\ngdb_175 lumo\t-0.0515\teV\ngdb_176 h298\t-278.054997\tHartree\ngdb_176 u298\t-278.055942\tHartree\ngdb_176 gap\t0.2563\teV\ngdb_176 homo\t-0.3379\teV\ngdb_176 lumo\t-0.0815\teV\ngdb_177 h298\t-294.077281\tHartree\ngdb_177 u298\t-294.078226\tHartree\ngdb_177 gap\t0.2598\teV\ngdb_177 homo\t-0.3671\teV\ngdb_177 lumo\t-0.1073\teV\ngdb_178 h298\t-285.210182\tHartree\ngdb_178 u298\t-285.211126\tHartree\ngdb_178 gap\t0.2068\teV\ngdb_178 homo\t-0.2383\teV\ngdb_178 lumo\t-0.0315\teV\ngdb_179 h298\t-323.577324\tHartree\ngdb_179 u298\t-323.578268\tHartree\ngdb_179 gap\t0.2567\teV\ngdb_179 homo\t-0.2502\teV\ngdb_179 lumo\t0.0066\teV\ngdb_180 h298\t-287.654001\tHartree\ngdb_180 u298\t-287.654946\tHartree\ngdb_180 gap\t0.2562\teV\ngdb_180 homo\t-0.239\teV\ngdb_180 lumo\t0.0173\teV\ngdb_181 h298\t-286.430956\tHartree\ngdb_181 u298\t-286.4319\tHartree\ngdb_181 gap\t0.2479\teV\ngdb_181 homo\t-0.2405\teV\ngdb_181 lumo\t0.0074\teV\ngdb_182 h298\t-302.465561\tHartree\ngdb_182 u298\t-302.466506\tHartree\ngdb_182 gap\t0.2326\teV\ngdb_182 homo\t-0.23\teV\ngdb_182 lumo\t0.0026\teV\ngdb_183 h298\t-322.344365\tHartree\ngdb_183 u298\t-322.345309\tHartree\ngdb_183 gap\t0.2452\teV\ngdb_183 homo\t-0.2498\teV\ngdb_183 lumo\t-0.0046\teV\ngdb_184 h298\t-437.480011\tHartree\ngdb_184 u298\t-437.480956\tHartree\ngdb_184 gap\t0.6221\teV\ngdb_184 homo\t-0.4286\teV\ngdb_184 lumo\t0.1935\teV\ngdb_185 h298\t-301.36143\tHartree\ngdb_185 u298\t-301.362374\tHartree\ngdb_185 gap\t0.2235\teV\ngdb_185 homo\t-0.1947\teV\ngdb_185 lumo\t0.0288\teV\ngdb_186 h298\t-321.231461\tHartree\ngdb_186 u298\t-321.232405\tHartree\ngdb_186 gap\t0.238\teV\ngdb_186 homo\t-0.2262\teV\ngdb_186 lumo\t0.0118\teV\ngdb_187 h298\t-301.399653\tHartree\ngdb_187 u298\t-301.400597\tHartree\ngdb_187 gap\t0.2357\teV\ngdb_187 homo\t-0.1951\teV\ngdb_187 lumo\t0.0406\teV\ngdb_188 h298\t-321.270692\tHartree\ngdb_188 u298\t-321.271636\tHartree\ngdb_188 gap\t0.2422\teV\ngdb_188 homo\t-0.2215\teV\ngdb_188 lumo\t0.0207\teV\ngdb_189 h298\t-341.140405\tHartree\ngdb_189 u298\t-341.141349\tHartree\ngdb_189 gap\t0.2556\teV\ngdb_189 homo\t-0.253\teV\ngdb_189 lumo\t0.0027\teV\ngdb_190 h298\t-249.390763\tHartree\ngdb_190 u298\t-249.391707\tHartree\ngdb_190 gap\t0.243\teV\ngdb_190 homo\t-0.1934\teV\ngdb_190 lumo\t0.0496\teV\ngdb_191 h298\t-269.261277\tHartree\ngdb_191 u298\t-269.262222\tHartree\ngdb_191 gap\t0.2363\teV\ngdb_191 homo\t-0.2124\teV\ngdb_191 lumo\t0.0239\teV\ngdb_192 h298\t-285.322174\tHartree\ngdb_192 u298\t-285.323118\tHartree\ngdb_192 gap\t0.243\teV\ngdb_192 homo\t-0.2364\teV\ngdb_192 lumo\t0.0066\teV",
+  "admission": "half-ULP rounding-band recomputation of a frozen QM9 computed-property slice; QM9 theory level B3LYP/6-31G(2df,p) declared in spec; not experimental data and not a DFT prediction beyond the frozen printed values; re-executable by pinned command; raw HTTP range, trimmed CSV hashes, and extracted id range frozen in MANIFEST.json",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "computed-table-consistency",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-decimal-rounding-band",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen QM9 slice yields a different verdict line or exit != 0 => FALSIFIED",
+   "a source correction of the cited QM9 printed values, changed theory-level attribution, or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "gdb_145 h298",
+   "-231.139157",
+   "gdb_145 u298",
+   "-231.140101",
+   "gdb_145 gap",
+   "0.2329",
+   "gdb_145 homo",
+   "-0.2486",
+   "gdb_145 lumo",
+   "-0.0157",
+   "gdb_192 h298",
+   "-285.322174",
+   "gdb_192 u298",
+   "-285.323118",
+   "gdb_192 gap",
+   "0.243",
+   "gdb_192 homo",
+   "-0.2364",
+   "gdb_192 lumo",
+   "0.0066"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: QM9 frozen slice gdb_145..gdb_192 anchored at QM9-EXTRACTED.tsv sha256 and sealed",
+   "L1": "harness pinned; deterministic Decimal replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T09:12:00Z",
+   "note": "snapshot fixed at QM9 extracted slice sha256 485d9e17acd86b09cfd1fc9e823bbd66b8b9100f9037957e014859021c860ff9 and trimmed CSV sha256 d018b1252bb213f633088b9d1b8c34cd5818842353b1a3efdfe72e305c331400 (raw HTTP range sha256 a3c81d46730836572ae29ac7de75b00b1ce1499fe0c634a5b3afe44eabc1dfe8); window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "published QM9 decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (RT exact from SI k_B, T=298.15 K and CODATA 2022 E_h; E_h relative uncertainty 1.1e-12 negligible against the 1e-6 Hartree printed rounding band)",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff every registered QM9 printed-decimal identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+   "false_accept": "count of checks declared satisfied while |computed - published| exceeds u_computed + u_published",
+   "false_reject": "count of checks rejected while the residual lies within u_computed + u_published",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within the rounding band"
+  },
+  "cut_registration": {
+   "grid": "96 checks (48 molecules x 2 identities: H298-U298=RT and gap=LUMO-HOMO) of frozen QM9 slice, group qm9-thermo-gap-gdb-145-to-192",
+   "boundary": "finite computed-property slice from HTTP range bytes 0-50000 of qm9.csv (total 29856825 bytes), trimmed to complete rows, selected rows gdb_97..gdb_192 as one continuation slice",
+   "excluded": [
+    "the 130k+ QM9 entries beyond the frozen 50KB prefix range",
+    "QM9 rows gdb_193..gdb_238 present in the 50KB range but outside this selected slice",
+    "experimental comparison data (QM9 is computed at B3LYP/6-31G(2df,p); no experimental uncertainty column exists)",
+    "later QM9 mirrors or corrected releases"
+   ],
+   "justification": "finite rounding-band consistency slice from a frozen QM9 computed-property prefix with raw HTTP range hash, trimmed CSV hash, and id-range selection in MANIFEST.json",
+   "registered_at": "2026-12-19T09:12:00Z"
+  },
+  "pinned_command": "python checker/test_qm9_thermo_gap_gdb_145_to_192.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib decimal only, no network",
+  "input_bytes": "sha256:485d9e17acd86b09cfd1fc9e823bbd66b8b9100f9037957e014859021c860ff9; provenance:sources/qm9-prefix-gdb97-2026-12-19/MANIFEST.json sha256:27a418814b0af27d3469f777beecf54add74e1f9aa1636019ba46699f37d5a0b",
+  "unedited_output": "OK qm9-thermo-gap-gdb-145-to-192 checks=96 measured_ok=96",
+  "expected_output": "OK qm9-thermo-gap-gdb-145-to-192 checks=96 measured_ok=96",
+  "correction_set": {
+   "family": [
+    "base constant RT = k_B*298.15/E_h in Hartree = 0.0009441848676445... from SI exact k_B, T=298.15 K, and CODATA 2022 E_h (frozen in spec base_constants_note)",
+    "frozen QM9 50KB HTTP range (raw sha256 a3c81d46730836572ae29ac7de75b00b1ce1499fe0c634a5b3afe44eabc1dfe8), trimmed 238-row CSV (sha256 d018b1252bb213f633088b9d1b8c34cd5818842353b1a3efdfe72e305c331400), and derived QM9-EXTRACTED.tsv sha256",
+    "identities H298-U298=RT and gap=LUMO-HOMO with half-ULP rounding propagation in data/lit-tables/qm9-prefix-gdb97-2026-12-19.json"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "all identities and the frozen slice selection (MANIFEST.json + QM9-EXTRACTED.tsv sha256 485d9e17acd86b09cfd1fc9e823bbd66b8b9100f9037957e014859021c860ff9) were fixed before the checker was emitted; theory level B3LYP/6-31G(2df,p) declared in spec",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T09:12:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0069",
+   "note": "sealed from frozen QM9 continuation slice gdb_145..gdb_192 via tools/lit_table_ingest.py rounding mode; 96 Decimal half-ULP checks; generated checker"
+  }
+ ]
+}

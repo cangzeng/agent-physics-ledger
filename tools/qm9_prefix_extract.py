@@ -34,6 +34,8 @@ def main():
     ap.add_argument("--etag", default='"84d1e24e955bf96ed6b2986687119ad9-4"')
     ap.add_argument("--last-modified", default="Fri, 10 Jul 2020 07:00:04 GMT")
     ap.add_argument("--retrieved-at", default="2026-12-19T08:47:59Z")
+    ap.add_argument("--start-id", default="")
+    ap.add_argument("--end-id", default="")
     a = ap.parse_args()
     out_dir = os.path.abspath(a.out_dir)
     os.makedirs(out_dir, exist_ok=True)
@@ -50,16 +52,26 @@ def main():
     with open(csv_out, "wb") as f:
         f.write(trimmed)
     text = trimmed.decode("utf-8")
-    rows = list(csv.DictReader(io.StringIO(text)))
-    if not rows:
+    all_rows = list(csv.DictReader(io.StringIO(text)))
+    if not all_rows:
         raise SystemExit("no data rows after trimming")
+    def row_num(mid):
+        return int(mid.split("gdb_")[1]) if mid.startswith("gdb_") else -1
+    sel = all_rows
+    if a.start_id:
+        sel = [r for r in sel if row_num(r["mol_id"]) >= row_num(a.start_id)]
+    if a.end_id:
+        sel = [r for r in sel if row_num(r["mol_id"]) <= row_num(a.end_id)]
+    if not sel:
+        raise SystemExit("selected id range is empty")
     tsv_lines = [
-        "# QM9 frozen prefix slice: derived numeric columns for the first %d complete rows" % len(rows),
+        "# QM9 frozen prefix slice: derived numeric columns for %s..%s" % (
+            sel[0]["mol_id"], sel[-1]["mol_id"]),
         "# raw range sha256=%s  slice csv sha256=%s" % (
             sha256_file(raw_out), sha256_file(csv_out)),
         "quantity\tvalue\tunit",
     ]
-    for row in rows:
+    for row in sel:
         mid = row["mol_id"]
         for field in ("h298", "u298", "gap", "homo", "lumo"):
             val = row[field]
@@ -85,9 +97,11 @@ def main():
         "raw_range_sha256": sha256_file(raw_out),
         "slice_csv_file": "QM9-SLICE.csv",
         "slice_csv_sha256": sha256_file(csv_out),
-        "slice_rows": len(rows),
-        "first_mol_id": rows[0]["mol_id"],
-        "last_mol_id": rows[-1]["mol_id"],
+        "complete_rows_in_range": len(all_rows),
+        "slice_rows": len(sel),
+        "first_mol_id": sel[0]["mol_id"],
+        "last_mol_id": sel[-1]["mol_id"],
+        "extracted_id_range": "%s..%s" % (sel[0]["mol_id"], sel[-1]["mol_id"]),
         "extracted_tsv_file": "QM9-EXTRACTED.tsv",
         "extracted_tsv_sha256": sha256_file(tsv_path),
         "license_note": "QM9 dataset (Ramakrishnan et al. 2014), publicly distributed via DeepChem MoleculeNet S3; attribution retained.",
@@ -95,7 +109,7 @@ def main():
     with open(os.path.join(out_dir, "MANIFEST.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print("ROWS", len(rows), rows[0]["mol_id"], rows[-1]["mol_id"])
+    print("ROWS", len(sel), sel[0]["mol_id"], sel[-1]["mol_id"])
     print("RAW_SHA256", manifest["raw_range_sha256"])
     print("CSV_SHA256", manifest["slice_csv_sha256"])
     print("TSV_SHA256", manifest["extracted_tsv_sha256"])

@@ -1,0 +1,212 @@
+{
+  "retrieved_at": "2026-12-19T09:10:19Z",
+  "pages": [
+    {
+      "slug": "isobutane",
+      "casno": "75285",
+      "cas_display": "75-28-5",
+      "molecule": "Experimental data for CH3CH(CH3)CH3 (Isobutane)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75285&charge=0",
+      "raw_file": "raw/exp2x_75285.html",
+      "raw_sha256": "4487bb31d9727793f5922fa3c2931e7d6eaa4501d2049103a779cda23b11765b",
+      "rotational_constants_cm-1": {
+        "A": "0.25979",
+        "B": "0.25171",
+        "C": "0.14780"
+      },
+      "reference": "1960Lide:1519",
+      "product_of_moments_of_inertia": "495662.8",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "cyclopropane",
+      "casno": "75194",
+      "cas_display": "75-19-4",
+      "molecule": "Experimental data for C3H6 (Cyclopropane)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75194&charge=0",
+      "raw_file": "raw/exp2x_75194.html",
+      "raw_sha256": "bbad8eeb2a462275919e6c12cab2ff0f34894f999b4d82642bce23cb44b1bc87",
+      "rotational_constants_cm-1": {
+        "A": "0.67024",
+        "B": "0.67024",
+        "C": "0.41770"
+      },
+      "reference": "NISThydrocarbon",
+      "product_of_moments_of_inertia": "25530.79",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "ethylene-oxide",
+      "casno": "75218",
+      "cas_display": "75-21-8",
+      "molecule": "Experimental data for C2H4O (Ethylene oxide)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75218&charge=0",
+      "raw_file": "raw/exp2x_75218.html",
+      "raw_sha256": "1be370524b8e43d3aca8dee796ba83db0f720fbc2ccc0c29cc7cbb80b0f3adb0",
+      "rotational_constants_cm-1": {
+        "A": "0.85500",
+        "B": "0.73787",
+        "C": "0.47026"
+      },
+      "reference": "1966Herzberg",
+      "product_of_moments_of_inertia": "16147.43",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "acetic-acid",
+      "casno": "64197",
+      "cas_display": "64-19-7",
+      "molecule": "Experimental data for CH3COOH (Acetic acid)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=64197&charge=0",
+      "raw_file": "raw/exp2x_64197.html",
+      "raw_sha256": "c5204b02875142a97db55961e00b8c016fa4b9521410ead3ed347015eeeb871c",
+      "rotational_constants_cm-1": {
+        "A": "0.37773",
+        "B": "0.31669",
+        "C": "0.17766"
+      },
+      "reference": "2003Ily/Ale:170",
+      "product_of_moments_of_inertia": "225413.2",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "methyl-formate",
+      "casno": "107313",
+      "cas_display": "107-31-3",
+      "molecule": "Experimental data for CH3OCHO (methyl formate)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=107313&charge=0",
+      "raw_file": "raw/exp2x_107313.html",
+      "raw_sha256": "e75604f50613998f8bec234155ec1e3281cc66b00a64468588f61ec29ebaab98",
+      "rotational_constants_cm-1": {
+        "A": "0.66665",
+        "B": "0.23065",
+        "C": "0.17694"
+      },
+      "reference": "1959Cur:1529",
+      "product_of_moments_of_inertia": "176084.5",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "dimethylamine",
+      "casno": "124403",
+      "cas_display": "124-40-3",
+      "molecule": "Experimental data for CH3NHCH3 (Dimethylamine)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=124403&charge=0",
+      "raw_file": "raw/exp2x_124403.html",
+      "raw_sha256": "c6c1e5fd8d9091b7316b5b00b89c80f95957c9f9da4ef20f7e0c3d3280cb58ed",
+      "rotational_constants_cm-1": {
+        "A": "1.14220",
+        "B": "0.31135",
+        "C": "0.27406"
+      },
+      "reference": "1968Wol/Lau:5058",
+      "product_of_moments_of_inertia": "49154.27",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "nitromethane",
+      "casno": "75525",
+      "cas_display": "75-52-5",
+      "molecule": "Experimental data for CH3NO2 (Methane, nitro-)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75525&charge=0",
+      "raw_file": "raw/exp2x_75525.html",
+      "raw_sha256": "bbd77551dcaedda35cb3a6e3df8388b295ce5d5d70bba3e7fa3bc3787df89336",
+      "rotational_constants_cm-1": {
+        "A": "0.44504",
+        "B": "0.35172",
+        "C": "0.19599"
+      },
+      "reference": "1975Roh:301",
+      "product_of_moments_of_inertia": "156152.8",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "dichloromethane",
+      "casno": "75092",
+      "cas_display": "75-09-2",
+      "molecule": "Experimental data for CH2Cl2 (Methylene chloride)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75092&charge=0",
+      "raw_file": "raw/exp2x_75092.html",
+      "raw_sha256": "69ef320805da8b4e37842abf6433da9c26d71bb3ab3cb60ac42de0c46c0509dd",
+      "rotational_constants_cm-1": {
+        "A": "1.06748",
+        "B": "0.11075",
+        "C": "0.10225"
+      },
+      "reference": "1989Tul/Niv:355",
+      "product_of_moments_of_inertia": "396307.8",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "propyne",
+      "casno": "74997",
+      "cas_display": "74-99-7",
+      "molecule": "Experimental data for CH3CCH (propyne)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=74997&charge=0",
+      "raw_file": "raw/exp2x_74997.html",
+      "raw_sha256": "b128c24c744a52df09e2420949311db411ecd425fae17b48b03a57c08c88cb4c",
+      "rotational_constants_cm-1": {
+        "A": "5.21000",
+        "B": "0.28506",
+        "C": "0.28506"
+      },
+      "reference": "1966Herzberg",
+      "product_of_moments_of_inertia": "11315.8",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "ethyl-chloride",
+      "casno": "75003",
+      "cas_display": "75-00-3",
+      "molecule": "Experimental data for CH3CH2Cl (Ethyl chloride)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75003&charge=0",
+      "raw_file": "raw/exp2x_75003.html",
+      "raw_sha256": "6b7fde6a4146e72f8a5ff28a1fa143c27e3245e2d541f45dc611468b644552e4",
+      "rotational_constants_cm-1": {
+        "A": "1.04530",
+        "B": "0.18325",
+        "C": "0.16553"
+      },
+      "reference": "1962Sch/Jac:1245",
+      "product_of_moments_of_inertia": "151091.7",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "ethylamine",
+      "casno": "75047",
+      "cas_display": "75-04-7",
+      "molecule": "Experimental data for CH3CH2NH2 (Ethylamine)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75047&charge=0",
+      "raw_file": "raw/exp2x_75047.html",
+      "raw_sha256": "a1d9694cf3b96b637193cb22c92fe5ed60bb82b25431ad25a29fb3b8dfad4d41",
+      "rotational_constants_cm-1": {
+        "A": "1.05934",
+        "B": "0.29184",
+        "C": "0.26014"
+      },
+      "reference": "1982Fis/Bot:116",
+      "product_of_moments_of_inertia": "59565.42",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "acetonitrile",
+      "casno": "75058",
+      "cas_display": "75-05-8",
+      "molecule": "Experimental data for CH3CN (Acetonitrile)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75058&charge=0",
+      "raw_file": "raw/exp2x_75058.html",
+      "raw_sha256": "d6bbb94fbb826af2503f4a0dbd8df645ceef09d586510edfda47edaf80444868",
+      "rotational_constants_cm-1": {
+        "A": "5.28000",
+        "B": "0.30684",
+        "C": "0.30684"
+      },
+      "reference": "1966Herzberg",
+      "product_of_moments_of_inertia": "9636.649",
+      "product_unit": "amu3Angstrom6"
+    }
+  ],
+  "extracted_file": "EXTRACTED.tsv",
+  "extracted_sha256": "dab45e165ff28bcca70ebd5ad5c5b63e31dd71f160e49f5b178f8b3f72cebf7e",
+  "license_note": "NIST Standard Reference Database 69: CCCBDB; public NIST web data; per-page experimental references retained in this manifest."
+}

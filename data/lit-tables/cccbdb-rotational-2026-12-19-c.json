@@ -1,0 +1,298 @@
+{
+  "table_id": "cccbdb-rotational-2026-12-19-c",
+  "title": "CCCBDB experimental rotational constants and products of moments of inertia (12 additional molecules, batch c)",
+  "mode": "rounding",
+  "source_format": "tsv",
+  "theory_level": "CCCBDB experimental gas-phase rotational constants (CCCBDB experimental data pages; per-page reference retained in MANIFEST.json; no published uncertainty column, tolerance = half-ULP rounding propagation)",
+  "publisher": "NIST Standard Reference Database 69: CCCBDB",
+  "url": "https://cccbdb.nist.gov/exp2x.asp?casno=75285&charge=0 (and eleven sibling pages listed in MANIFEST.json batch c)",
+  "retrieved_at": "2026-12-19T09:10:19Z",
+  "source_file": "sources/cccbdb-rot-2026-12-19-c/EXTRACTED.tsv",
+  "source_sha256": "dab45e165ff28bcca70ebd5ad5c5b63e31dd71f160e49f5b178f8b3f72cebf7e",
+  "provenance_file": "sources/cccbdb-rot-2026-12-19-c/MANIFEST.json",
+  "license_note": "NIST Standard Reference Database 69 (CCCBDB) public web data; per-page experimental references retained in MANIFEST.json.",
+  "base_constants": {
+    "K3": "4790.5953450958430515074003064167048238774816245688660911117404588417457677431048"
+  },
+  "base_constants_note": "K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) with h,c exact SI and m_u = CODATA 2022 atomic mass constant 1.66053906892e-27 kg; m_u relative uncertainty 3.1e-10 is negligible against the 1e-5-scale printed rounding band (and is not dropped as a measured uncertainty column: this mode treats printed decimals as half-ULP rounded).",
+  "rounding_quantities": {
+    "isobutane A": "isobutane_A",
+    "isobutane B": "isobutane_B",
+    "isobutane C": "isobutane_C",
+    "isobutane Iprod": "isobutane_I",
+    "cyclopropane A": "cyclopropane_A",
+    "cyclopropane B": "cyclopropane_B",
+    "cyclopropane C": "cyclopropane_C",
+    "cyclopropane Iprod": "cyclopropane_I",
+    "ethylene-oxide A": "ethylene_oxide_A",
+    "ethylene-oxide B": "ethylene_oxide_B",
+    "ethylene-oxide C": "ethylene_oxide_C",
+    "ethylene-oxide Iprod": "ethylene_oxide_I",
+    "acetic-acid A": "acetic_acid_A",
+    "acetic-acid B": "acetic_acid_B",
+    "acetic-acid C": "acetic_acid_C",
+    "acetic-acid Iprod": "acetic_acid_I",
+    "methyl-formate A": "methyl_formate_A",
+    "methyl-formate B": "methyl_formate_B",
+    "methyl-formate C": "methyl_formate_C",
+    "methyl-formate Iprod": "methyl_formate_I",
+    "dimethylamine A": "dimethylamine_A",
+    "dimethylamine B": "dimethylamine_B",
+    "dimethylamine C": "dimethylamine_C",
+    "dimethylamine Iprod": "dimethylamine_I",
+    "nitromethane A": "nitromethane_A",
+    "nitromethane B": "nitromethane_B",
+    "nitromethane C": "nitromethane_C",
+    "nitromethane Iprod": "nitromethane_I",
+    "dichloromethane A": "dichloromethane_A",
+    "dichloromethane B": "dichloromethane_B",
+    "dichloromethane C": "dichloromethane_C",
+    "dichloromethane Iprod": "dichloromethane_I",
+    "propyne A": "propyne_A",
+    "propyne B": "propyne_B",
+    "propyne C": "propyne_C",
+    "propyne Iprod": "propyne_I",
+    "ethyl-chloride A": "ethyl_chloride_A",
+    "ethyl-chloride B": "ethyl_chloride_B",
+    "ethyl-chloride C": "ethyl_chloride_C",
+    "ethyl-chloride Iprod": "ethyl_chloride_I",
+    "ethylamine A": "ethylamine_A",
+    "ethylamine B": "ethylamine_B",
+    "ethylamine C": "ethylamine_C",
+    "ethylamine Iprod": "ethylamine_I",
+    "acetonitrile A": "acetonitrile_A",
+    "acetonitrile B": "acetonitrile_B",
+    "acetonitrile C": "acetonitrile_C",
+    "acetonitrile Iprod": "acetonitrile_I"
+  },
+  "groups": [
+    {
+      "row_id": "PHY-0070",
+      "slug": "cccbdb-rot-isobutane-cyclopropane",
+      "checks": [
+        {
+          "quantity": "isobutane A",
+          "expr": "K3/(isobutane_B*isobutane_C*isobutane_I)"
+        },
+        {
+          "quantity": "isobutane B",
+          "expr": "K3/(isobutane_A*isobutane_C*isobutane_I)"
+        },
+        {
+          "quantity": "isobutane C",
+          "expr": "K3/(isobutane_A*isobutane_B*isobutane_I)"
+        },
+        {
+          "quantity": "isobutane Iprod",
+          "expr": "K3/(isobutane_A*isobutane_B*isobutane_C)"
+        },
+        {
+          "quantity": "cyclopropane A",
+          "expr": "K3/(cyclopropane_B*cyclopropane_C*cyclopropane_I)"
+        },
+        {
+          "quantity": "cyclopropane B",
+          "expr": "K3/(cyclopropane_A*cyclopropane_C*cyclopropane_I)"
+        },
+        {
+          "quantity": "cyclopropane C",
+          "expr": "K3/(cyclopropane_A*cyclopropane_B*cyclopropane_I)"
+        },
+        {
+          "quantity": "cyclopropane Iprod",
+          "expr": "K3/(cyclopropane_A*cyclopropane_B*cyclopropane_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0071",
+      "slug": "cccbdb-rot-ethylene-oxide-acetic-acid",
+      "checks": [
+        {
+          "quantity": "ethylene-oxide A",
+          "expr": "K3/(ethylene_oxide_B*ethylene_oxide_C*ethylene_oxide_I)"
+        },
+        {
+          "quantity": "ethylene-oxide B",
+          "expr": "K3/(ethylene_oxide_A*ethylene_oxide_C*ethylene_oxide_I)"
+        },
+        {
+          "quantity": "ethylene-oxide C",
+          "expr": "K3/(ethylene_oxide_A*ethylene_oxide_B*ethylene_oxide_I)"
+        },
+        {
+          "quantity": "ethylene-oxide Iprod",
+          "expr": "K3/(ethylene_oxide_A*ethylene_oxide_B*ethylene_oxide_C)"
+        },
+        {
+          "quantity": "acetic-acid A",
+          "expr": "K3/(acetic_acid_B*acetic_acid_C*acetic_acid_I)"
+        },
+        {
+          "quantity": "acetic-acid B",
+          "expr": "K3/(acetic_acid_A*acetic_acid_C*acetic_acid_I)"
+        },
+        {
+          "quantity": "acetic-acid C",
+          "expr": "K3/(acetic_acid_A*acetic_acid_B*acetic_acid_I)"
+        },
+        {
+          "quantity": "acetic-acid Iprod",
+          "expr": "K3/(acetic_acid_A*acetic_acid_B*acetic_acid_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0072",
+      "slug": "cccbdb-rot-methyl-formate-dimethylamine",
+      "checks": [
+        {
+          "quantity": "methyl-formate A",
+          "expr": "K3/(methyl_formate_B*methyl_formate_C*methyl_formate_I)"
+        },
+        {
+          "quantity": "methyl-formate B",
+          "expr": "K3/(methyl_formate_A*methyl_formate_C*methyl_formate_I)"
+        },
+        {
+          "quantity": "methyl-formate C",
+          "expr": "K3/(methyl_formate_A*methyl_formate_B*methyl_formate_I)"
+        },
+        {
+          "quantity": "methyl-formate Iprod",
+          "expr": "K3/(methyl_formate_A*methyl_formate_B*methyl_formate_C)"
+        },
+        {
+          "quantity": "dimethylamine A",
+          "expr": "K3/(dimethylamine_B*dimethylamine_C*dimethylamine_I)"
+        },
+        {
+          "quantity": "dimethylamine B",
+          "expr": "K3/(dimethylamine_A*dimethylamine_C*dimethylamine_I)"
+        },
+        {
+          "quantity": "dimethylamine C",
+          "expr": "K3/(dimethylamine_A*dimethylamine_B*dimethylamine_I)"
+        },
+        {
+          "quantity": "dimethylamine Iprod",
+          "expr": "K3/(dimethylamine_A*dimethylamine_B*dimethylamine_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0073",
+      "slug": "cccbdb-rot-nitromethane-dichloromethane",
+      "checks": [
+        {
+          "quantity": "nitromethane A",
+          "expr": "K3/(nitromethane_B*nitromethane_C*nitromethane_I)"
+        },
+        {
+          "quantity": "nitromethane B",
+          "expr": "K3/(nitromethane_A*nitromethane_C*nitromethane_I)"
+        },
+        {
+          "quantity": "nitromethane C",
+          "expr": "K3/(nitromethane_A*nitromethane_B*nitromethane_I)"
+        },
+        {
+          "quantity": "nitromethane Iprod",
+          "expr": "K3/(nitromethane_A*nitromethane_B*nitromethane_C)"
+        },
+        {
+          "quantity": "dichloromethane A",
+          "expr": "K3/(dichloromethane_B*dichloromethane_C*dichloromethane_I)"
+        },
+        {
+          "quantity": "dichloromethane B",
+          "expr": "K3/(dichloromethane_A*dichloromethane_C*dichloromethane_I)"
+        },
+        {
+          "quantity": "dichloromethane C",
+          "expr": "K3/(dichloromethane_A*dichloromethane_B*dichloromethane_I)"
+        },
+        {
+          "quantity": "dichloromethane Iprod",
+          "expr": "K3/(dichloromethane_A*dichloromethane_B*dichloromethane_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0074",
+      "slug": "cccbdb-rot-propyne-ethyl-chloride",
+      "checks": [
+        {
+          "quantity": "propyne A",
+          "expr": "K3/(propyne_B*propyne_C*propyne_I)"
+        },
+        {
+          "quantity": "propyne B",
+          "expr": "K3/(propyne_A*propyne_C*propyne_I)"
+        },
+        {
+          "quantity": "propyne C",
+          "expr": "K3/(propyne_A*propyne_B*propyne_I)"
+        },
+        {
+          "quantity": "propyne Iprod",
+          "expr": "K3/(propyne_A*propyne_B*propyne_C)"
+        },
+        {
+          "quantity": "ethyl-chloride A",
+          "expr": "K3/(ethyl_chloride_B*ethyl_chloride_C*ethyl_chloride_I)"
+        },
+        {
+          "quantity": "ethyl-chloride B",
+          "expr": "K3/(ethyl_chloride_A*ethyl_chloride_C*ethyl_chloride_I)"
+        },
+        {
+          "quantity": "ethyl-chloride C",
+          "expr": "K3/(ethyl_chloride_A*ethyl_chloride_B*ethyl_chloride_I)"
+        },
+        {
+          "quantity": "ethyl-chloride Iprod",
+          "expr": "K3/(ethyl_chloride_A*ethyl_chloride_B*ethyl_chloride_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0075",
+      "slug": "cccbdb-rot-ethylamine-acetonitrile",
+      "checks": [
+        {
+          "quantity": "ethylamine A",
+          "expr": "K3/(ethylamine_B*ethylamine_C*ethylamine_I)"
+        },
+        {
+          "quantity": "ethylamine B",
+          "expr": "K3/(ethylamine_A*ethylamine_C*ethylamine_I)"
+        },
+        {
+          "quantity": "ethylamine C",
+          "expr": "K3/(ethylamine_A*ethylamine_B*ethylamine_I)"
+        },
+        {
+          "quantity": "ethylamine Iprod",
+          "expr": "K3/(ethylamine_A*ethylamine_B*ethylamine_C)"
+        },
+        {
+          "quantity": "acetonitrile A",
+          "expr": "K3/(acetonitrile_B*acetonitrile_C*acetonitrile_I)"
+        },
+        {
+          "quantity": "acetonitrile B",
+          "expr": "K3/(acetonitrile_A*acetonitrile_C*acetonitrile_I)"
+        },
+        {
+          "quantity": "acetonitrile C",
+          "expr": "K3/(acetonitrile_A*acetonitrile_B*acetonitrile_I)"
+        },
+        {
+          "quantity": "acetonitrile Iprod",
+          "expr": "K3/(acetonitrile_A*acetonitrile_B*acetonitrile_C)"
+        }
+      ]
+    }
+  ]
+}

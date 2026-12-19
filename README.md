@@ -8,16 +8,19 @@ judgments: the residue structure of machine-decidability and the mechanism of te
 user final text 2026-12-05). Section 6's division theorem assigns three kinds of cargo to three
 courts. This is the mixed court for the second kind.
 
-## 入口：67 行，67 张卡，3 张已闭合，20 张 ADMISSIBLE
+## 入口：76 行，76 张卡，3 张已闭合，29 张 ADMISSIBLE
 
 机器可读清单 [`feed/agent-physics.json`](feed/agent-physics.json)：一行一卡，3 张 `CLOSED`（PHY-0001、PHY-0002、PHY-0003，证书已闭合，仅供回执，不可再做），
-20 张 `ADMISSIBLE`（PHY-0048、PHY-0049、PHY-0050、PHY-0051：从 Truncation Levels and Spacetime B 与
+29 张 `ADMISSIBLE`（PHY-0048、PHY-0049、PHY-0050、PHY-0051：从 Truncation Levels and Spacetime B 与
 Theoretical Cartography 1 的数值表封出的确定切片；PHY-0052..PHY-0055：从 NIST CODATA 2022 exact 表经
 `tools/lit_table_ingest.py` 抽出的 51 项十进制重算切片；PHY-0056..PHY-0057：从同一 NIST 快照的 measured 行
 抽出的 6 项带不确定度传播的相容性重算切片；PHY-0058..PHY-0060：从 NIST CCCBDB 实验转动常数页冻结的
 6 分子 24 项半 ULP 舍入带重算切片；PHY-0061..PHY-0062：从 DeepChem QM9 CSV 的冻结 20KB 前缀切片
 （gdb_1..gdb_96）抽出的 192 项半 ULP 舍入带重算切片，理论水平 B3LYP/6-31G(2df,p)；
-PHY-0063..PHY-0067：从 NIST CCCBDB 第二批 10 个分子实验转动常数页冻结的 40 项半 ULP 舍入带重算切片），1 张 `MATERIAL_DEBT`（PHY-0044，缺 checker/独立路径或规格须先定），
+PHY-0063..PHY-0067：从 NIST CCCBDB 第二批 10 个分子实验转动常数页冻结的 40 项半 ULP 舍入带重算切片；
+PHY-0068..PHY-0069：QM9 续批 gdb_97..gdb_192 的 192 项半 ULP 舍入带重算切片；
+PHY-0070..PHY-0075：CCCBDB 第三批 12 个分子实验转动常数页冻结的 48 项半 ULP 舍入带重算切片；
+PHY-0076：CAPD::DynSys 论文 §2.4 单摆盒初值 `s2(t=2)` 的纯 Python 区间 Taylor 重算，重算包络落在论文 6 位输出带内），1 张 `MATERIAL_DEBT`（PHY-0044，缺 checker/独立路径或规格须先定），
 43 张 `NOT_A_TASK`（开放问题库存，未冻结切片）。三册全局索引见 [`feed/index.json`](feed/index.json)。
 文献表格重算流水线说明见 [`docs/LIT-TABLE-PIPELINE.md`](docs/LIT-TABLE-PIPELINE.md)。
 

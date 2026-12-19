@@ -229,3 +229,57 @@ OK cccbdb-rot-propane-propene checks=8 measured_ok=8
 OK cccbdb-rot-dimethyl-ether-acetaldehyde checks=8 measured_ok=8
 OK cccbdb-rot-methylamine-formic-acid checks=8 measured_ok=8
 ```
+
+## Seed 7: QM9 continuation slice gdb_97..gdb_192 (2026-12-19)
+
+- Source: same DeepChem QM9 CSV
+  `https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/qm9.csv`,
+  HTTP 206, requested `Range: bytes=0-50000`, response
+  `Content-Range: bytes 0-50000/29856825`, ETag
+  `"84d1e24e955bf96ed6b2986687119ad9-4"`, retrieved `2026-12-19T09:08:29Z`.
+- Freeze: raw 50,001-byte range sha256
+  `a3c81d46730836572ae29ac7de75b00b1ce1499fe0c634a5b3afe44eabc1dfe8`;
+  trimmed complete-row CSV (238 rows, `gdb_1`..`gdb_238`) sha256
+  `d018b1252bb213f633088b9d1b8c34cd5818842353b1a3efdfe72e305c331400`;
+  extracted continuation slice `gdb_97`..`gdb_192` as
+  `sources/qm9-prefix-gdb97-2026-12-19/QM9-EXTRACTED.tsv` sha256
+  `485d9e17acd86b09cfd1fc9e823bbd66b8b9100f9037957e014859021c860ff9`;
+  hashes and id range in `sources/qm9-prefix-gdb97-2026-12-19/MANIFEST.json`.
+- Extraction tool: `tools/qm9_prefix_extract.py --start-id gdb_97 --end-id gdb_192`.
+- Spec: `data/lit-tables/qm9-prefix-gdb97-2026-12-19.json`.
+- Rows: `PHY-0068` (`gdb_97..gdb_144`) and `PHY-0069`
+  (`gdb_145..gdb_192`), 96 checks each, 192 checks total; max
+  residual/band ratio 0.8151323554 for both groups.
+- Checkers: `checker/test_qm9_thermo_gap_gdb_97_to_144.py`,
+  `checker/test_qm9_thermo_gap_gdb_145_to_192.py`.
+
+Verdict lines:
+
+```text
+OK qm9-thermo-gap-gdb-97-to-144 checks=96 measured_ok=96
+OK qm9-thermo-gap-gdb-145-to-192 checks=96 measured_ok=96
+```
+
+## Seed 8: CCCBDB rotational constants batch c (2026-12-19)
+
+- Source: twelve CCCBDB experimental pages for isobutane (75285),
+  cyclopropane (75194), ethylene oxide (75218), acetic acid (64197),
+  methyl formate (107313), dimethylamine (124403), nitromethane (75525),
+  dichloromethane (75092), propyne (74997), ethyl chloride (75003),
+  ethylamine (75047), acetonitrile (75058); retrieved `2026-12-19T09:10:19Z`;
+  references in `sources/cccbdb-rot-2026-12-19-c/MANIFEST.json`.
+- Freeze: raw HTML under `sources/cccbdb-rot-2026-12-19-c/raw/`;
+  `EXTRACTED.tsv` sha256
+  `dab45e165ff28bcca70ebd5ad5c5b63e31dd71f160e49f5b178f8b3f72cebf7e`;
+  `MANIFEST.json` sha256
+  `0f81d1e01e9a35c08eda6dee6a545624ccbde2f92d66b4501373aba20a1e1bcb`.
+- Spec: `data/lit-tables/cccbdb-rotational-2026-12-19-c.json`.
+- Rows: `PHY-0070`..`PHY-0075` (six pairs, two molecules each), 8 checks each,
+  48 checks total; max residual/band ratios: 0.1837446613, 0.2022560743,
+  0.5012047782, 0.4349805709, 0.4696083986, 0.4451062496.
+- Checkers: `checker/test_cccbdb_rot_isobutane_cyclopropane.py`,
+  `checker/test_cccbdb_rot_ethylene_oxide_acetic_acid.py`,
+  `checker/test_cccbdb_rot_methyl_formate_dimethylamine.py`,
+  `checker/test_cccbdb_rot_nitromethane_dichloromethane.py`,
+  `checker/test_cccbdb_rot_propyne_ethyl_chloride.py`,
+  `checker/test_cccbdb_rot_ethylamine_acetonitrile.py`.

@@ -1,0 +1,121 @@
+{
+ "row_id": "PHY-0075",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "cccbdb-rotational-experimental-2026-12-19-c",
+  "field": "physics",
+  "object_name": "CCCBDB experimental rotational constants (CH3CH2NH2 (Ethylamine), CH3CN (Acetonitrile)) recomputed with product-of-moments identity",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "For each of two molecules (CH3CH2NH2 (Ethylamine), CH3CN (Acetonitrile)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+  "source_anchor": "sources/cccbdb-rot-2026-12-19-c/EXTRACTED.tsv@dab45e165ff28bcca70ebd5ad5c5b63e31dd71f160e49f5b178f8b3f72cebf7e: lines ethylamine A/B/C/Iprod and acetonitrile A/B/C/Iprod (raw page hashes in sources/cccbdb-rot-2026-12-19-c/MANIFEST.json)",
+  "source_quote": "ethylamine A\t1.05934\tcm^-1\nethylamine B\t0.29184\tcm^-1\nethylamine C\t0.26014\tcm^-1\nethylamine Iprod\t59565.42\tamu^3 Angstrom^6\nacetonitrile A\t5.28000\tcm^-1\nacetonitrile B\t0.30684\tcm^-1\nacetonitrile C\t0.30684\tcm^-1\nacetonitrile Iprod\t9636.649\tamu^3 Angstrom^6",
+  "admission": "half-ULP rounding-band recomputation of a frozen CCCBDB experimental table; not a formal identity and not a DFT prediction; re-executable by pinned command; raw HTML pages frozen under sources/cccbdb-rot-2026-12-19-c/raw/ with sha256 in MANIFEST.json",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "measurement-consistency",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-decimal-rounding-band",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+   "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "ethylamine A",
+   "1.05934",
+   "ethylamine B",
+   "0.29184",
+   "ethylamine C",
+   "0.26014",
+   "ethylamine Iprod",
+   "59565.42",
+   "acetonitrile A",
+   "5.28000",
+   "acetonitrile B",
+   "0.30684",
+   "acetonitrile C",
+   "0.30684",
+   "acetonitrile Iprod",
+   "9636.649"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: CCCBDB experimental rotational-constants snapshot batch c (ethylamine, acetonitrile) anchored at source sha256 and sealed",
+   "L1": "harness pinned; deterministic Decimal replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T09:15:00Z",
+   "note": "snapshot fixed at EXTRACTED.tsv sha256 dab45e165ff28bcca70ebd5ad5c5b63e31dd71f160e49f5b178f8b3f72cebf7e and raw HTML manifest sha256 0f81d1e01e9a35c08eda6dee6a545624ccbde2f92d66b4501373aba20a1e1bcb; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+   "false_accept": "count of checks declared satisfied while |computed - published| exceeds u_computed + u_published",
+   "false_reject": "count of checks rejected while the residual lies within u_computed + u_published",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within the rounding band"
+  },
+  "cut_registration": {
+   "grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch c, group cccbdb-rot-ethylamine-acetonitrile",
+   "boundary": "finite experimental rotational-constants slice; twelve molecules total in batch c; selected pair only",
+   "excluded": [
+    "calculated/DFT CCCBDB entries (this table is experimental)",
+    "linear-rotor molecules outside the asymmetric-top pattern (A,B,C,I) used here",
+    "later CCCBDB updates"
+   ],
+   "justification": "finite rounding-band consistency slice from frozen NIST CCCBDB experimental pages with raw HTML sha256 manifest",
+   "registered_at": "2026-12-19T09:15:00Z"
+  },
+  "pinned_command": "python checker/test_cccbdb_rot_ethylamine_acetonitrile.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib decimal only, no network",
+  "input_bytes": "sha256:dab45e165ff28bcca70ebd5ad5c5b63e31dd71f160e49f5b178f8b3f72cebf7e; provenance:sources/cccbdb-rot-2026-12-19-c/MANIFEST.json sha256:0f81d1e01e9a35c08eda6dee6a545624ccbde2f92d66b4501373aba20a1e1bcb",
+  "unedited_output": "OK cccbdb-rot-ethylamine-acetonitrile checks=8 measured_ok=8",
+  "expected_output": "OK cccbdb-rot-ethylamine-acetonitrile checks=8 measured_ok=8",
+  "correction_set": {
+   "family": [
+    "base constant K3 derived from h,c (SI exact) and CODATA 2022 atomic mass constant m_u (frozen in spec base_constants_note)",
+    "twelve frozen CCCBDB experimental pages (raw HTML sha256 in MANIFEST.json batch c) and derived EXTRACTED.tsv sha256",
+    "rotational identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) and half-ULP rounding propagation in data/lit-tables/cccbdb-rotational-2026-12-19-c.json"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "all three coordinates are quoted or fixed in the frozen CCCBDB snapshot (raw HTML sha256 manifest + EXTRACTED.tsv sha256 dab45e165ff28bcca70ebd5ad5c5b63e31dd71f160e49f5b178f8b3f72cebf7e) and the frozen spec before the checker was emitted",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T09:15:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0075",
+   "note": "sealed from frozen CCCBDB experimental rotational-constants snapshot batch c via tools/lit_table_ingest.py rounding mode; 8 Decimal half-ULP checks; generated checker"
+  }
+ ]
+}

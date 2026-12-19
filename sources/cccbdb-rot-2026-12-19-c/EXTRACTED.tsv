@@ -1,0 +1,51 @@
+# CCCBDB experimental rotational constants and products of moments of inertia
+# Frozen derived snapshot; raw HTML pages kept under raw/ and hashed in MANIFEST.json
+quantity	value	unit
+isobutane A	0.25979	cm^-1
+isobutane B	0.25171	cm^-1
+isobutane C	0.14780	cm^-1
+isobutane Iprod	495662.8	amu^3 Angstrom^6
+cyclopropane A	0.67024	cm^-1
+cyclopropane B	0.67024	cm^-1
+cyclopropane C	0.41770	cm^-1
+cyclopropane Iprod	25530.79	amu^3 Angstrom^6
+ethylene-oxide A	0.85500	cm^-1
+ethylene-oxide B	0.73787	cm^-1
+ethylene-oxide C	0.47026	cm^-1
+ethylene-oxide Iprod	16147.43	amu^3 Angstrom^6
+acetic-acid A	0.37773	cm^-1
+acetic-acid B	0.31669	cm^-1
+acetic-acid C	0.17766	cm^-1
+acetic-acid Iprod	225413.2	amu^3 Angstrom^6
+methyl-formate A	0.66665	cm^-1
+methyl-formate B	0.23065	cm^-1
+methyl-formate C	0.17694	cm^-1
+methyl-formate Iprod	176084.5	amu^3 Angstrom^6
+dimethylamine A	1.14220	cm^-1
+dimethylamine B	0.31135	cm^-1
+dimethylamine C	0.27406	cm^-1
+dimethylamine Iprod	49154.27	amu^3 Angstrom^6
+nitromethane A	0.44504	cm^-1
+nitromethane B	0.35172	cm^-1
+nitromethane C	0.19599	cm^-1
+nitromethane Iprod	156152.8	amu^3 Angstrom^6
+dichloromethane A	1.06748	cm^-1
+dichloromethane B	0.11075	cm^-1
+dichloromethane C	0.10225	cm^-1
+dichloromethane Iprod	396307.8	amu^3 Angstrom^6
+propyne A	5.21000	cm^-1
+propyne B	0.28506	cm^-1
+propyne C	0.28506	cm^-1
+propyne Iprod	11315.8	amu^3 Angstrom^6
+ethyl-chloride A	1.04530	cm^-1
+ethyl-chloride B	0.18325	cm^-1
+ethyl-chloride C	0.16553	cm^-1
+ethyl-chloride Iprod	151091.7	amu^3 Angstrom^6
+ethylamine A	1.05934	cm^-1
+ethylamine B	0.29184	cm^-1
+ethylamine C	0.26014	cm^-1
+ethylamine Iprod	59565.42	amu^3 Angstrom^6
+acetonitrile A	5.28000	cm^-1
+acetonitrile B	0.30684	cm^-1
+acetonitrile C	0.30684	cm^-1
+acetonitrile Iprod	9636.649	amu^3 Angstrom^6

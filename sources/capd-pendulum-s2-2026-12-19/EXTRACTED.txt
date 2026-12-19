@@ -1,0 +1,24 @@
+# CAPD::DynSys pendulum box example — extracted anchor
+# Source: arXiv:2010.07097v1, "CAPD::DynSys: a flexible C++ toolbox for rigorous numerical analysis of dynamical systems"
+# Section 2.4, "The role of coordinate systems in integration of ODEs and computation of Poincaré maps"
+# URL: https://arxiv.org/pdf/2010.07097v1
+# PDF sha256: 1b890811b6894c361e417b108bfca863f3360caabc16589a7c5a9c2267d1fb71
+
+System and initial set (paper text):
+Consider the pendulum equation x'' = -sin(x) and the following IVP: x(0) in [2,3] and x'(0) = 5 - x(0), that is a line segment joining points (2,3) and (3,2) in the phase space. The set s1 represents initial conditions as
+x0 + C*r0 = [2.5; 2.5] + [[1, 1], [-1, 1]] * [[-0.5, 0.5], [0, 0]],
+while s2 wraps it to the smallest interval vector, which contains this line segment, that is (x(0), x'(0)) in [2, 3]^2.
+
+Program fragment (paper):
+IMap vf("var:x,dx;fun:dx,-sin(x);");
+IOdeSolver solver(vf, 10);
+ITimeMap tm(solver);
+IVector x0({2.5, 2.5}), r0({{-0.5, 0.5}, {0., 0.}});
+IMatrix C({{1., 1.}, {-1., 1.}});
+COHOTripletonSet s1(x0, C, r0), s2(x0 + C * r0);
+std::cout << "s1(t=2): " << tm(2., s1) << std::endl;
+std::cout << "s2(t=2): " << tm(2., s2) << std::endl;
+
+Output (rounded to 6 digits):
+s1(t=2): {[7.821, 8.33752], [2.36664, 3.07598]}
+s2(t=2): {[4.4177, 11.7408], [-0.930075, 6.3727]}

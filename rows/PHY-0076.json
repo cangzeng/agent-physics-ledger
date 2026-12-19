@@ -1,0 +1,112 @@
+{
+ "row_id": "PHY-0076",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "capd-pendulum-s2-2026-12-19",
+  "field": "physics",
+  "object_name": "CAPD::DynSys pendulum box enclosure s2(t=2) recomputed with interval Taylor arithmetic",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "For the pendulum system x' = v, v' = -sin(x) with initial box (x(0), v(0)) in [2,3] x [2,3] (the smallest interval vector containing the line segment x'(0) = 5 - x(0)), a degree-12 Taylor interval integrator with step 0.01 and directed outward rounding yields x(2) in [4.846172, 10.624846], v(2) in [0.634196, 4.818377]; both recomputed intervals lie inside the published CAPD::DynSys s2(t=2) output rounded to 6 digits, x in [4.4177, 11.7408], v in [-0.930075, 6.3727].",
+  "source_anchor": "sources/capd-pendulum-s2-2026-12-19/EXTRACTED.txt@aba2439281ab4c17fb9bbe8e7dbf40b56be7c85dbe175a12e4265730a51b23b8; arXiv:2010.07097v1 Sec. 2.4; raw PDF sha256 1b890811b6894c361e417b108bfca863f3360caabc16589a7c5a9c2267d1fb71",
+  "source_quote": "Consider the pendulum equation x'' = -sin(x) and the following IVP: x(0) in [2,3] and x'(0) = 5 - x(0), that is a line segment joining points (2,3) and (3,2) in the phase space. ... s2 wraps it to the smallest interval vector, which contains this line segment, that is (x(0), x'(0)) in [2, 3]^2.\ns2(t=2): {[4.4177, 11.7408], [-0.930075, 6.3727]}",
+  "admission": "finite interval-enclosure recomputation of a published CAPD::DynSys benchmark output; pinned command re-executes a pure-Python directed interval Taylor enclosure and checks containment in the published 6-digit bands; not a claim about the unprinted digits or about CAPD's internal algorithms",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "interval-enclosure-recomputation",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-interval-taylor",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the frozen source snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+   "a recomputed interval not contained in the published CAPD s2(t=2) bands, or a changed published output/source hash => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "Consider the pendulum equation x'' = -sin(x)",
+   "x(0) in [2,3] and x'(0) = 5 - x(0)",
+   "s2(t=2): {[4.4177, 11.7408], [-0.930075, 6.3727]}",
+   "-0.930075",
+   "6.3727"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: CAPD::DynSys pendulum s2(t=2) benchmark excerpt anchored at EXTRACTED.txt sha256 and sealed",
+   "L1": "harness pinned; deterministic interval Taylor replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T09:35:00Z",
+   "note": "snapshot fixed at EXTRACTED.txt sha256 aba2439281ab4c17fb9bbe8e7dbf40b56be7c85dbe175a12e4265730a51b23b8 and raw PDF sha256 1b890811b6894c361e417b108bfca863f3360caabc16589a7c5a9c2267d1fb71; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "published CAPD s2(t=2) output rounded to 6 digits: x in [4.4177, 11.7408], v in [-0.930075, 6.3727]; acceptance iff the directed interval Taylor recomputation is contained in those bands, with 1e-12 padding in interval sin/cos and directed nextafter rounding at every float operation",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff the recomputed x and v intervals are both nonempty and contained in the published 6-digit CAPD bands; no pointwise or exact-equality acceptance",
+   "false_accept": "count of checks declared contained while computed interval endpoint falls outside the published band",
+   "false_reject": "count of checks rejected while containment holds",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: containment of an independently computed interval enclosure in the published outward-rounded bands"
+  },
+  "cut_registration": {
+   "grid": "2 containment checks (x(2), v(2)) for one initial box [2,3]x[2,3] and time T=2",
+   "boundary": "single published CAPD benchmark slice; degree-12 Taylor, step h=0.01 (200 steps), interval padding 1e-12",
+   "excluded": [
+    "CAPD's s1 tripleton line-segment output [7.821, 8.33752] x [2.36664, 3.07598] (different set representation)",
+    "unprinted digits beyond the paper's 6-digit rounded output",
+    "Lorenz Poincare map inequality and other CAPD paper examples",
+    "compiling or running the CAPD C++ library itself (not installed here)"
+   ],
+   "justification": "finite, reproducible interval enclosure of one published benchmark output; the cut separates this one box/time slice from the rest of the paper",
+   "registered_at": "2026-12-19T09:35:00Z"
+  },
+  "pinned_command": "python checker/test_capd_pendulum_s2.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib math only, no network",
+  "input_bytes": "sha256:aba2439281ab4c17fb9bbe8e7dbf40b56be7c85dbe175a12e4265730a51b23b8; provenance:sources/capd-pendulum-s2-2026-12-19/MANIFEST.json sha256:ac4a24cbd5b2e495a5356e70a6f531c164a2a327bba04da4d1c596639e81fd2d",
+  "unedited_output": "OK capd-pendulum-s2 checks=2 contained=2 s2_x=[4.846172,10.624846] s2_v=[0.634196,4.818377]",
+  "expected_output": "OK capd-pendulum-s2 checks=2 contained=2 s2_x=[4.846172,10.624846] s2_v=[0.634196,4.818377]",
+  "correction_set": {
+   "family": [
+    "Taylor truncation order N=12 and step h=0.01 (200 steps)",
+    "interval sin/cos padding 1e-12 and float directed rounding via math.nextafter",
+    "published CAPD output rounded to 6 digits (x [4.4177,11.7408], v [-0.930075,6.3727])",
+    "system x'=v, v'=-sin(x), initial box [2,3]^2, T=2"
+   ],
+   "cardinality": 4,
+   "symmetry_breaking_source": "the paper's system, initial set, T=2 and 6-digit output were fixed before the checker was emitted; step/order/padding are frozen inside checker/test_capd_pendulum_s2.py",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T09:35:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0076",
+   "note": "sealed from arXiv:2010.07097v1 Sec. 2.4 pendulum s2 benchmark via pure-Python directed interval Taylor enclosure; 2 containment checks in published 6-digit bands"
+  }
+ ]
+}
