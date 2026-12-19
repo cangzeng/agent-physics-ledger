@@ -40,6 +40,9 @@ truncation-prefix band `0 <= computed - published < one printed-digit unit`
      `theory_level` / measurement basis string (e.g. `CCSD(T)/aug-cc-pVTZ` for a
      quantum-chemistry table — never silently omit the level of theory), and map
      every target/input quantity name to its symbol under `measured_quantities`;
+   - for tables with printed decimals but no uncertainty column, set
+     `mode: "rounding"`, `source_format: "tsv"`, and map all quantities under
+     `rounding_quantities`; half-ULP rounding becomes the declared band;
    - `groups`: one group per card, each with `row_id`, `slug`, and `checks`
      (`quantity`, `expr`).
 3. Run `tools/lit_table_ingest.py --spec ... --emit-checkers`; all checks must
@@ -84,4 +87,48 @@ Verdict lines:
 ```text
 OK nist-measured-alpha-vacuum checks=4 measured_ok=4
 OK nist-measured-atom-recoil checks=2 measured_ok=2
+```
+
+## Rounding mode and CCCBDB seed (experimental rotational constants)
+
+For external tables that print finite decimals without an uncertainty column
+(e.g. CCCBDB experimental pages), `mode: "rounding"` treats each printed literal
+as a half-ULP rounded observation: `u = 0.5 * 10^(last printed decimal place)`.
+Uncertainties propagate by the same Decimal dual-number arithmetic; the verdict
+is `|computed - published| <= u_computed + u_published`. This is not silently
+treating rounded values as exact; the spec must declare `theory_level` /
+measurement basis and `source_format: "tsv"`.
+
+- Frozen snapshot: `sources/cccbdb-rot-2026-12-19/EXTRACTED.tsv`
+  - sha256: `dec0ed2d8d01aa4073e75225f7805bbcb392deba30002dd8f4ab449e59db87a3`
+  - raw HTML pages for six molecules are kept under `sources/cccbdb-rot-2026-12-19/raw/`
+    and their sha256 + URLs + per-page references are in
+    `sources/cccbdb-rot-2026-12-19/MANIFEST.json`;
+  - retrieval timestamp: `2026-12-19T08:42:00Z`
+- Spec: `data/lit-tables/cccbdb-rotational-2026-12-19.json`
+- Base constant: `K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345...`
+  in `(cm^-1)^3 (amu^3 Angstrom^6)`; h and c are SI exact, m_u is CODATA 2022
+  (relative uncertainty 3.1e-10, negligible versus the printed rounding band).
+- Rows: `PHY-0058` (H2O, H2CO), `PHY-0059` (CH3OH, acetone), `PHY-0060`
+  (benzene, methane), 8 checks each, 24 checks total; max residual/band ratio is
+  0.5997 (methanol), all other groups below 0.35.
+- Checkers: `checker/test_cccbdb_rot_water_formaldehyde.py`,
+  `checker/test_cccbdb_rot_methanol_acetone.py`,
+  `checker/test_cccbdb_rot_benzene_methane.py`.
+
+Run:
+
+```text
+python tools/lit_table_ingest.py --spec data/lit-tables/cccbdb-rotational-2026-12-19.json --emit-checkers
+python checker/test_cccbdb_rot_water_formaldehyde.py --pinned-env v01
+python checker/test_cccbdb_rot_methanol_acetone.py --pinned-env v01
+python checker/test_cccbdb_rot_benzene_methane.py --pinned-env v01
+```
+
+Verdict lines:
+
+```text
+OK cccbdb-rot-water-formaldehyde checks=8 measured_ok=8
+OK cccbdb-rot-methanol-acetone checks=8 measured_ok=8
+OK cccbdb-rot-benzene-methane checks=8 measured_ok=8
 ```

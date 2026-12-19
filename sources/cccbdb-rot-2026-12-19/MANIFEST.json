@@ -1,0 +1,110 @@
+{
+  "retrieved_at": "2026-12-19T08:42:00Z",
+  "pages": [
+    {
+      "slug": "water",
+      "casno": "7732185",
+      "cas_display": "773-18-5",
+      "molecule": "Experimental data for H2O (Water)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=7732185&charge=0",
+      "raw_file": "raw/exp2x_7732185.html",
+      "raw_sha256": "b8edf6ee0212dba110bb7251df6ce6d22402db92b30d18015ff3214bfb598ef0",
+      "rotational_constants_cm-1": {
+        "A": "27.87700",
+        "B": "14.51200",
+        "C": "9.28500"
+      },
+      "reference": "1966Herzberg",
+      "product_of_moments_of_inertia": "1.275365",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "formaldehyde",
+      "casno": "50000",
+      "cas_display": "50-00-0",
+      "molecule": "Experimental data for H2CO (Formaldehyde)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=50000&charge=0",
+      "raw_file": "raw/exp2x_50000.html",
+      "raw_sha256": "406a6a0ad55aabe340f88e36a81d0bbfc9eb6e2ec70f5532e3b53f1bf8e7c5fe",
+      "rotational_constants_cm-1": {
+        "A": "9.40530",
+        "B": "1.29530",
+        "C": "1.13420"
+      },
+      "reference": "1966Herzberg",
+      "product_of_moments_of_inertia": "346.7025",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "methanol",
+      "casno": "67561",
+      "cas_display": "67-56-1",
+      "molecule": "Experimental data for CH3OH (Methyl alcohol)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=67561&charge=0",
+      "raw_file": "raw/exp2x_67561.html",
+      "raw_sha256": "757d14292dc9df947194ba68922c47de5e26fbc72330a919f8687037b9aeb638",
+      "rotational_constants_cm-1": {
+        "A": "4.25730",
+        "B": "0.82338",
+        "C": "0.79273"
+      },
+      "reference": "1984Her/Mes:42",
+      "product_of_moments_of_inertia": "1723.984",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "acetone",
+      "casno": "67641",
+      "cas_display": "67-64-1",
+      "molecule": "Experimental data for CH3COCH3 (Acetone)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=67641&charge=0",
+      "raw_file": "raw/exp2x_67641.html",
+      "raw_sha256": "259e96a13ca5b3a48c14dea48d53e8161adaa193c3be2ef6e7a5949b5dc1fd8e",
+      "rotational_constants_cm-1": {
+        "A": "0.33907",
+        "B": "0.28404",
+        "C": "0.16378"
+      },
+      "reference": "1966Herzberg",
+      "product_of_moments_of_inertia": "303710.5",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "benzene",
+      "casno": "71432",
+      "cas_display": "71-43-2",
+      "molecule": "Experimental data for C6H6 (Benzene)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0",
+      "raw_file": "raw/exp2x_71432.html",
+      "raw_sha256": "5b3ed66b2a7af44487c3bddab99ae1dd4677a21dd4263326b070846d56821319",
+      "rotational_constants_cm-1": {
+        "A": "0.18960",
+        "B": "0.18960",
+        "C": "0.09480"
+      },
+      "reference": "1966Herzberg",
+      "product_of_moments_of_inertia": "1405739",
+      "product_unit": "amu3Angstrom6"
+    },
+    {
+      "slug": "methane",
+      "casno": "74828",
+      "cas_display": "74-82-8",
+      "molecule": "Experimental data for CH4 (Methane)",
+      "url": "https://cccbdb.nist.gov/exp2x.asp?casno=74828&charge=0",
+      "raw_file": "raw/exp2x_74828.html",
+      "raw_sha256": "59cb24033d8452c69c573ed9662ae1bbf7da3e6764250ef7c551a8d28a0afc96",
+      "rotational_constants_cm-1": {
+        "A": "5.24120",
+        "B": "5.24120",
+        "C": "5.24120"
+      },
+      "reference": "1966Herzberg",
+      "product_of_moments_of_inertia": "33.27341",
+      "product_unit": "amu3Angstrom6"
+    }
+  ],
+  "extracted_file": "EXTRACTED.tsv",
+  "extracted_sha256": "dec0ed2d8d01aa4073e75225f7805bbcb392deba30002dd8f4ab449e59db87a3",
+  "license_note": "NIST Standard Reference Database 69: CCCBDB; public NIST web data; per-page experimental references retained in this manifest."
+}

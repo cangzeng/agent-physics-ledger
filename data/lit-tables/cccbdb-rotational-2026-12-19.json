@@ -1,0 +1,160 @@
+{
+  "table_id": "cccbdb-rotational-2026-12-19",
+  "title": "CCCBDB experimental rotational constants and products of moments of inertia (6 molecules)",
+  "mode": "rounding",
+  "source_format": "tsv",
+  "theory_level": "CCCBDB experimental gas-phase rotational constants (CCCBDB experimental data pages; per-page reference retained in MANIFEST.json; no published uncertainty column, tolerance = half-ULP rounding propagation)",
+  "publisher": "NIST Standard Reference Database 69: CCCBDB",
+  "url": "https://cccbdb.nist.gov/exp2x.asp?casno=7732185&charge=0 (and five sibling pages listed in MANIFEST.json)",
+  "retrieved_at": "2026-12-19T08:42:00Z",
+  "source_file": "sources/cccbdb-rot-2026-12-19/EXTRACTED.tsv",
+  "source_sha256": "dec0ed2d8d01aa4073e75225f7805bbcb392deba30002dd8f4ab449e59db87a3",
+  "provenance_file": "sources/cccbdb-rot-2026-12-19/MANIFEST.json",
+  "license_note": "NIST Standard Reference Database 69 (CCCBDB) public web data; per-page experimental references retained in MANIFEST.json.",
+  "base_constants": {
+    "K3": "4790.5953450958430515074003064167048238774816245688660911117404588417457677431048"
+  },
+  "base_constants_note": "K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) with h,c exact SI and m_u = CODATA 2022 atomic mass constant 1.66053906892e-27 kg; m_u relative uncertainty 3.1e-10 is negligible against the 1e-5-scale printed rounding band (and is not dropped as a measured uncertainty column: this mode treats printed decimals as half-ULP rounded).",
+  "rounding_quantities": {
+    "water A": "water_A",
+    "water B": "water_B",
+    "water C": "water_C",
+    "water Iprod": "water_I",
+    "formaldehyde A": "formaldehyde_A",
+    "formaldehyde B": "formaldehyde_B",
+    "formaldehyde C": "formaldehyde_C",
+    "formaldehyde Iprod": "formaldehyde_I",
+    "methanol A": "methanol_A",
+    "methanol B": "methanol_B",
+    "methanol C": "methanol_C",
+    "methanol Iprod": "methanol_I",
+    "acetone A": "acetone_A",
+    "acetone B": "acetone_B",
+    "acetone C": "acetone_C",
+    "acetone Iprod": "acetone_I",
+    "benzene A": "benzene_A",
+    "benzene B": "benzene_B",
+    "benzene C": "benzene_C",
+    "benzene Iprod": "benzene_I",
+    "methane A": "methane_A",
+    "methane B": "methane_B",
+    "methane C": "methane_C",
+    "methane Iprod": "methane_I"
+  },
+  "groups": [
+    {
+      "row_id": "PHY-0058",
+      "slug": "cccbdb-rot-water-formaldehyde",
+      "checks": [
+        {
+          "quantity": "water A",
+          "expr": "K3/(water_B*water_C*water_I)"
+        },
+        {
+          "quantity": "water B",
+          "expr": "K3/(water_A*water_C*water_I)"
+        },
+        {
+          "quantity": "water C",
+          "expr": "K3/(water_A*water_B*water_I)"
+        },
+        {
+          "quantity": "water Iprod",
+          "expr": "K3/(water_A*water_B*water_C)"
+        },
+        {
+          "quantity": "formaldehyde A",
+          "expr": "K3/(formaldehyde_B*formaldehyde_C*formaldehyde_I)"
+        },
+        {
+          "quantity": "formaldehyde B",
+          "expr": "K3/(formaldehyde_A*formaldehyde_C*formaldehyde_I)"
+        },
+        {
+          "quantity": "formaldehyde C",
+          "expr": "K3/(formaldehyde_A*formaldehyde_B*formaldehyde_I)"
+        },
+        {
+          "quantity": "formaldehyde Iprod",
+          "expr": "K3/(formaldehyde_A*formaldehyde_B*formaldehyde_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0059",
+      "slug": "cccbdb-rot-methanol-acetone",
+      "checks": [
+        {
+          "quantity": "methanol A",
+          "expr": "K3/(methanol_B*methanol_C*methanol_I)"
+        },
+        {
+          "quantity": "methanol B",
+          "expr": "K3/(methanol_A*methanol_C*methanol_I)"
+        },
+        {
+          "quantity": "methanol C",
+          "expr": "K3/(methanol_A*methanol_B*methanol_I)"
+        },
+        {
+          "quantity": "methanol Iprod",
+          "expr": "K3/(methanol_A*methanol_B*methanol_C)"
+        },
+        {
+          "quantity": "acetone A",
+          "expr": "K3/(acetone_B*acetone_C*acetone_I)"
+        },
+        {
+          "quantity": "acetone B",
+          "expr": "K3/(acetone_A*acetone_C*acetone_I)"
+        },
+        {
+          "quantity": "acetone C",
+          "expr": "K3/(acetone_A*acetone_B*acetone_I)"
+        },
+        {
+          "quantity": "acetone Iprod",
+          "expr": "K3/(acetone_A*acetone_B*acetone_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0060",
+      "slug": "cccbdb-rot-benzene-methane",
+      "checks": [
+        {
+          "quantity": "benzene A",
+          "expr": "K3/(benzene_B*benzene_C*benzene_I)"
+        },
+        {
+          "quantity": "benzene B",
+          "expr": "K3/(benzene_A*benzene_C*benzene_I)"
+        },
+        {
+          "quantity": "benzene C",
+          "expr": "K3/(benzene_A*benzene_B*benzene_I)"
+        },
+        {
+          "quantity": "benzene Iprod",
+          "expr": "K3/(benzene_A*benzene_B*benzene_C)"
+        },
+        {
+          "quantity": "methane A",
+          "expr": "K3/(methane_B*methane_C*methane_I)"
+        },
+        {
+          "quantity": "methane B",
+          "expr": "K3/(methane_A*methane_C*methane_I)"
+        },
+        {
+          "quantity": "methane C",
+          "expr": "K3/(methane_A*methane_B*methane_I)"
+        },
+        {
+          "quantity": "methane Iprod",
+          "expr": "K3/(methane_A*methane_B*methane_C)"
+        }
+      ]
+    }
+  ]
+}

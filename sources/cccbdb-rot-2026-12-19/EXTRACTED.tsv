@@ -1,0 +1,27 @@
+# CCCBDB experimental rotational constants and products of moments of inertia
+# Frozen derived snapshot; raw HTML pages kept under raw/ and hashed in MANIFEST.json
+quantity	value	unit
+water A	27.87700	cm^-1
+water B	14.51200	cm^-1
+water C	9.28500	cm^-1
+water Iprod	1.275365	amu^3 Angstrom^6
+formaldehyde A	9.40530	cm^-1
+formaldehyde B	1.29530	cm^-1
+formaldehyde C	1.13420	cm^-1
+formaldehyde Iprod	346.7025	amu^3 Angstrom^6
+methanol A	4.25730	cm^-1
+methanol B	0.82338	cm^-1
+methanol C	0.79273	cm^-1
+methanol Iprod	1723.984	amu^3 Angstrom^6
+acetone A	0.33907	cm^-1
+acetone B	0.28404	cm^-1
+acetone C	0.16378	cm^-1
+acetone Iprod	303710.5	amu^3 Angstrom^6
+benzene A	0.18960	cm^-1
+benzene B	0.18960	cm^-1
+benzene C	0.09480	cm^-1
+benzene Iprod	1405739	amu^3 Angstrom^6
+methane A	5.24120	cm^-1
+methane B	5.24120	cm^-1
+methane C	5.24120	cm^-1
+methane Iprod	33.27341	amu^3 Angstrom^6
