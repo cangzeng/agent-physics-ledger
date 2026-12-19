@@ -35,9 +35,11 @@ truncation-prefix band `0 <= computed - published < one printed-digit unit`
 1. Save the table as a frozen snapshot under `sources/`; record URL, retrieval
    timestamp, publisher and license note in the table spec; compute sha256.
 2. Write a spec under `data/lit-tables/<id>.json` with:
-   - `base_constants`: the exact inputs (definitional constants or a pinned
-     theoretical level string, e.g. `CCSD(T)/aug-cc-pVTZ` for a quantum-chemistry
-     table — never silently omit the level of theory);
+   - `base_constants`: the exact inputs (definitional constants);
+   - for measurement tables set `mode: "measurement"`, declare a pinned
+     `theory_level` / measurement basis string (e.g. `CCSD(T)/aug-cc-pVTZ` for a
+     quantum-chemistry table — never silently omit the level of theory), and map
+     every target/input quantity name to its symbol under `measured_quantities`;
    - `groups`: one group per card, each with `row_id`, `slug`, and `checks`
      (`quantity`, `expr`).
 3. Run `tools/lit_table_ingest.py --spec ... --emit-checkers`; all checks must
@@ -45,7 +47,41 @@ truncation-prefix band `0 <= computed - published < one printed-digit unit`
 4. Register the row with the generated checker's pinned command and exact
    verdict line, then run `checker/check_physics_v01.py` and `run_proof.py`.
 
-This pipeline currently covers exact relational tables. Measurement tables with
-uncertainty (e.g. CODATA measured constants, DFT energies) are intentionally
-excluded until an uncertainty-aware tolerance mode is added; do not drop the
-uncertainty column to force them into this lane.
+This pipeline covers exact relational tables (`mode: "exact"`, the default) and
+uncertainty-bearing measurement tables (`mode: "measurement"`). In measurement
+mode the frozen spec must declare `theory_level` (or measurement basis) and
+`measured_quantities`; the generator parses NIST's published uncertainty column,
+propagates absolute uncertainties by Decimal dual numbers through each frozen
+expression, and accepts a row iff
+
+```text
+|computed - published| <= u_computed + u_published
+```
+
+where exact defining constants carry `u = 0`. The uncertainty column is never
+dropped to force a row into exact mode.
+
+## Measurement seed: NIST CODATA 2022 measured rows
+
+- Spec: `data/lit-tables/nist-codata-2022-measured.json`
+- Rows: `PHY-0056` (alpha/epsilon0/mu0/c cross-relations, 4 checks) and
+  `PHY-0057` (Bohr radius and Rydberg constant from alpha and electron mass, 2
+  checks), 6 checks total; residual/band ratios are 0.0184 max (PHY-0056) and
+  0.0177 max (PHY-0057).
+- Checkers: `checker/test_nist_measured_alpha_vacuum.py`,
+  `checker/test_nist_measured_atom_recoil.py`.
+
+Run:
+
+```text
+python tools/lit_table_ingest.py --spec data/lit-tables/nist-codata-2022-measured.json --emit-checkers
+python checker/test_nist_measured_alpha_vacuum.py --pinned-env v01
+python checker/test_nist_measured_atom_recoil.py --pinned-env v01
+```
+
+Verdict lines:
+
+```text
+OK nist-measured-alpha-vacuum checks=4 measured_ok=4
+OK nist-measured-atom-recoil checks=2 measured_ok=2
+```

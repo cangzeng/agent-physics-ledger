@@ -1,0 +1,64 @@
+{
+  "table_id": "nist-codata-2022-measured",
+  "title": "Fundamental Physical Constants --- Complete Listing (2022 CODATA adjustment), measured rows with uncertainty propagation",
+  "mode": "measurement",
+  "theory_level": "2022 CODATA adjustment (measured constants with published 1-sigma standard uncertainties; exact SI defining constants held exact)",
+  "publisher": "NIST CODATA",
+  "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+  "retrieved_at": "2026-12-19T08:10:00Z",
+  "source_file": "sources/nist-codata-2022-allascii.txt",
+  "source_sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+  "license_note": "NIST public data table; attribution retained (US Government work, public domain).",
+  "base_constants": {
+    "h": "6.62607015e-34",
+    "e": "1.602176634e-19",
+    "c": "299792458",
+    "pi": "3.14159265358979323846264338327950288419716939937510582097494459230781640628620899"
+  },
+  "measured_quantities": {
+    "fine-structure constant": "alpha",
+    "vacuum electric permittivity": "eps0",
+    "vacuum mag. permeability": "mu0",
+    "electron mass": "me",
+    "Bohr radius": "a0",
+    "Rydberg constant": "Rinf"
+  },
+  "groups": [
+    {
+      "row_id": "PHY-0056",
+      "slug": "nist-measured-alpha-vacuum",
+      "checks": [
+        {
+          "quantity": "vacuum electric permittivity",
+          "expr": "e**2/(2*alpha*h*c)"
+        },
+        {
+          "quantity": "vacuum mag. permeability",
+          "expr": "2*alpha*h/(e**2*c)"
+        },
+        {
+          "quantity": "vacuum electric permittivity",
+          "expr": "1/(mu0*c**2)"
+        },
+        {
+          "quantity": "vacuum mag. permeability",
+          "expr": "1/(eps0*c**2)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0057",
+      "slug": "nist-measured-atom-recoil",
+      "checks": [
+        {
+          "quantity": "Bohr radius",
+          "expr": "h/(2*pi*alpha*me*c)"
+        },
+        {
+          "quantity": "Rydberg constant",
+          "expr": "alpha**2*me*c/(2*h)"
+        }
+      ]
+    }
+  ]
+}

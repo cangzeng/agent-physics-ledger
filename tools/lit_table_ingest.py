@@ -12,10 +12,14 @@ Usage:
 What it does:
   1. verifies sha256 of the frozen source snapshot;
   2. locates every named quantity in the snapshot (fixed-width table parser);
-  3. evaluates each exact arithmetic expression in Decimal at 80 digits;
-  4. compares against the published literal: exact => exact Decimal equality,
-     printed with "..." => the published digits must be a truncation prefix
-     (0 <= computed - published < one printed-digit unit);
+     in measurement mode also parses the published uncertainty column;
+  3. evaluates each arithmetic expression in Decimal at 80 digits;
+  4. exact mode: compares against the published literal: exact => exact
+     Decimal equality, printed with "..." => the published digits must be a
+     truncation prefix (0 <= computed - published < one printed-digit unit);
+     measurement mode: propagates absolute uncertainties through the expression
+     by dual numbers and accepts iff |computed - published| <= u_computed +
+     u_published;
   5. optionally emits one standalone stdlib checker per group under checker/.
 
 A checker emitted here is the sealed-slice harness for the corresponding row.
@@ -79,6 +83,136 @@ def parse_nist_ascii(path):
             if name and val:
                 out[name] = (val, rest, line)
     return out
+
+
+def parse_uncertainty(rest):
+    """Parse the leading uncertainty literal from the NIST 'rest' field."""
+    m = re.match(r"^(\d[\d.]*(?: \d+)*(?: e[+-]?\d+)?)", rest)
+    if not m:
+        raise ValueError("cannot parse uncertainty field: %r" % rest)
+    return Decimal(m.group(1).replace(" ", ""))
+
+
+class Dual:
+    """Value + absolute uncertainty propagated conservatively in Decimal."""
+    __slots__ = ("v", "u")
+
+    def __init__(self, v, u=Decimal(0)):
+        self.v = v if isinstance(v, Decimal) else Decimal(str(v))
+        self.u = u if isinstance(u, Decimal) else Decimal(str(u))
+
+    @staticmethod
+    def _coerce(x):
+        return x if isinstance(x, Dual) else Dual(Decimal(str(x)), Decimal(0))
+
+    def __add__(self, other):
+        o = self._coerce(other)
+        return Dual(self.v + o.v, self.u + o.u)
+
+    __radd__ = __add__
+
+    def __sub__(self, other):
+        o = self._coerce(other)
+        return Dual(self.v - o.v, self.u + o.u)
+
+    def __rsub__(self, other):
+        return self._coerce(other).__sub__(self)
+
+    def __neg__(self):
+        return Dual(-self.v, self.u)
+
+    def __pos__(self):
+        return self
+
+    def __mul__(self, other):
+        o = self._coerce(other)
+        u = abs(self.v) * o.u + abs(o.v) * self.u + self.u * o.u
+        return Dual(self.v * o.v, u)
+
+    __rmul__ = __mul__
+
+    def __truediv__(self, other):
+        o = self._coerce(other)
+        if o.v == 0:
+            raise ZeroDivisionError("Dual division by zero")
+        u = (o.u * abs(self.v) + abs(self.u * o.v)) / (o.v * o.v)
+        return Dual(self.v / o.v, u)
+
+    def __rtruediv__(self, other):
+        return self._coerce(other).__truediv__(self)
+
+    def __pow__(self, other):
+        o = self._coerce(other)
+        if o.u != 0:
+            raise ValueError("uncertain exponent is not supported")
+        exp = o.v
+        if exp == 0:
+            return Dual(Decimal(1), Decimal(0))
+        if self.v == 0:
+            return Dual(Decimal(0), Decimal(0))
+        v = self.v ** exp
+        u = abs(exp) * (abs(self.v) ** (exp - 1)) * self.u
+        return Dual(v, u)
+
+
+def measurement_check_table(spec, root):
+    """Uncertainty-aware recomputation over a frozen measurement table."""
+    snap = os.path.join(root, spec["source_file"])
+    if not os.path.exists(snap):
+        raise SystemExit("snapshot missing: " + snap)
+    got_sha = sha256_file(snap)
+    if got_sha != spec["source_sha256"]:
+        raise SystemExit("snapshot sha256 mismatch: got %s expected %s"
+                         % (got_sha, spec["source_sha256"]))
+    rows = parse_nist_ascii(snap)
+    measured = {}
+    for q, sym in spec["measured_quantities"].items():
+        if q not in rows:
+            raise SystemExit("quantity not found in snapshot: " + q)
+        raw, rest, line = rows[q]
+        if "(exact)" in rest:
+            raise SystemExit("measurement mode requires an uncertainty, got exact: " + q)
+        val, is_prefix, digits, clean = parse_value(raw)
+        if is_prefix:
+            raise SystemExit("measurement mode does not accept '...' truncation literals: " + q)
+        unc = parse_uncertainty(rest)
+        measured[q] = {"symbol": sym, "value": val, "unc": unc,
+                       "raw": raw, "rest": rest}
+    base = {k: Dual(Decimal(str(v)), Decimal(0))
+            for k, v in spec["base_constants"].items()}
+    env0 = dict(base)
+    for q, m in measured.items():
+        env0[m["symbol"]] = Dual(m["value"], m["unc"])
+    reports = []
+    for group in spec["groups"]:
+        results = []
+        measured_ok = 0
+        max_ratio = Decimal(0)
+        for chk in group["checks"]:
+            q = chk["quantity"]
+            if q not in measured:
+                raise SystemExit("target quantity not registered as measured: " + q)
+            m = measured[q]
+            computed = eval_expr(chk["expr"], dict(env0))
+            band = computed.u + m["unc"]
+            residual = abs(computed.v - m["value"])
+            ok = residual <= band
+            ratio = (residual / band) if band != 0 else (Decimal(0) if residual == 0 else Decimal("Infinity"))
+            if ratio > max_ratio:
+                max_ratio = ratio
+            measured_ok += 1 if ok else 0
+            results.append({
+                "quantity": q, "expr": chk["expr"], "nist_literal": m["raw"],
+                "nist_uncertainty": str(m["unc"]), "computed": str(computed.v),
+                "computed_uncertainty": str(computed.u), "band": str(band),
+                "residual": str(residual), "ratio": str(ratio), "ok": ok,
+            })
+        reports.append({
+            "row_id": group["row_id"], "slug": group["slug"],
+            "checks": len(group["checks"]), "measured_ok": measured_ok,
+            "max_ratio": str(max_ratio), "cases": results,
+        })
+    return snap, got_sha, reports, measured
 
 
 def check_table(spec, root):
@@ -202,6 +336,129 @@ if __name__ == "__main__":
            checks="\n".join(checks_literal), expected=expected, slug=slug)
 
 
+def measurement_checker_source(spec, group, report, measured):
+    slug = group["slug"]
+    expected = "OK %s checks=%d measured_ok=%d" % (
+        slug, report["checks"], report["measured_ok"])
+    consts_literal = ",\n".join(
+        "    %r: (%r, %r)" % (m["symbol"], str(m["value"]), str(m["unc"]))
+        for m in measured.values())
+    checks_literal = ",\n".join(
+        "    (%r, %r, %r, %r)" % (
+            c["quantity"], c["expr"], c["nist_literal"], c["nist_uncertainty"])
+        for c in report["cases"])
+    exact_consts = ",\n".join(
+        "    %r: Decimal(%r)" % (k, str(v))
+        for k, v in spec["base_constants"].items())
+    return '''#!/usr/bin/env python3
+"""Generated by tools/lit_table_ingest.py -- do not hand-edit.
+Table: {table_id}  Group: {row_id}  Mode: measurement  Source sha256: {source_sha256}
+Theory level / measurement basis: {theory_level}
+"""
+import argparse
+from decimal import Decimal, getcontext
+
+getcontext().prec = 80
+
+
+class Dual:
+    __slots__ = ("v", "u")
+
+    def __init__(self, v, u=Decimal(0)):
+        self.v = v if isinstance(v, Decimal) else Decimal(str(v))
+        self.u = u if isinstance(u, Decimal) else Decimal(str(u))
+
+    @staticmethod
+    def _coerce(x):
+        return x if isinstance(x, Dual) else Dual(Decimal(str(x)), Decimal(0))
+
+    def __add__(self, o):
+        o = self._coerce(o); return Dual(self.v + o.v, self.u + o.u)
+    __radd__ = __add__
+
+    def __sub__(self, o):
+        o = self._coerce(o); return Dual(self.v - o.v, self.u + o.u)
+    def __rsub__(self, o):
+        return self._coerce(o).__sub__(self)
+    def __neg__(self):
+        return Dual(-self.v, self.u)
+    def __pos__(self):
+        return self
+
+    def __mul__(self, o):
+        o = self._coerce(o)
+        return Dual(self.v * o.v, abs(self.v) * o.u + abs(o.v) * self.u + self.u * o.u)
+    __rmul__ = __mul__
+
+    def __truediv__(self, o):
+        o = self._coerce(o)
+        return Dual(self.v / o.v, (o.u * abs(self.v) + abs(self.u * o.v)) / (o.v * o.v))
+    def __rtruediv__(self, o):
+        return self._coerce(o).__truediv__(self)
+
+    def __pow__(self, o):
+        o = self._coerce(o)
+        exp = o.v
+        if exp == 0:
+            return Dual(Decimal(1), Decimal(0))
+        if self.v == 0:
+            return Dual(Decimal(0), Decimal(0))
+        return Dual(self.v ** exp, abs(exp) * (abs(self.v) ** (exp - 1)) * self.u)
+
+
+EXACT = {{
+{exact_consts}
+}}
+
+MEASURED = {{
+{consts}
+}}
+
+CHECKS = [
+{checks}
+]
+
+EXPECTED = {expected!r}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pinned-env", default="v01")
+    ap.parse_args()
+    env = dict(EXACT)
+    for sym, pair in MEASURED.items():
+        env[sym] = Dual(Decimal(pair[0]), Decimal(pair[1]))
+    ok = 0
+    failures = []
+    for quantity, expr, literal, pub_unc in CHECKS:
+        published = Decimal(literal.replace(" ", ""))
+        pub_u = Decimal(pub_unc)
+        computed = eval(expr, {{"__builtins__": {{}}}}, env)
+        band = computed.u + pub_u
+        residual = abs(computed.v - published)
+        if residual <= band:
+            ok += 1
+        else:
+            failures.append(quantity)
+    if failures:
+        for q in failures:
+            print("FAIL " + q)
+        print("FAIL {slug} failed=%d" % len(failures))
+        return 1
+    print(EXPECTED)
+    return 0
+
+
+if __name__ == "__main__":
+    import sys
+    sys.exit(main())
+'''.format(table_id=spec["table_id"], row_id=group["row_id"],
+           source_sha256=spec["source_sha256"],
+           theory_level=spec.get("theory_level", "declared in spec"),
+           exact_consts=exact_consts, consts=consts_literal,
+           checks=checks_literal, expected=expected, slug=slug)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--spec", required=True)
@@ -210,6 +467,36 @@ def main():
     a = ap.parse_args()
     root = os.path.abspath(a.root)
     spec = json.load(open(a.spec, encoding="utf-8"))
+    mode = spec.get("mode", "exact")
+    if mode == "measurement":
+        if not spec.get("theory_level"):
+            raise SystemExit("measurement mode requires a theory_level / measurement basis string")
+        snap, got_sha, reports, measured = measurement_check_table(spec, root)
+        all_ok = True
+        for rep in reports:
+            status = "OK" if rep["measured_ok"] == rep["checks"] else "FAIL"
+            if status == "FAIL":
+                all_ok = False
+            print("%s %s checks=%d measured_ok=%d max_band_ratio=%s" % (
+                status, rep["slug"], rep["checks"], rep["measured_ok"],
+                rep["max_ratio"][:12]))
+            for case in rep["cases"]:
+                print("  %-4s %-58s %s %s ratio=%s" % (
+                    "PASS" if case["ok"] else "FAIL", case["quantity"],
+                    case["nist_literal"], case["nist_uncertainty"],
+                    case["ratio"][:12]))
+        print("SOURCE %s sha256=%s" % (spec["source_file"], got_sha))
+        if not all_ok:
+            return 1
+        if a.emit_checkers:
+            outdir = os.path.join(root, "checker")
+            os.makedirs(outdir, exist_ok=True)
+            for group, rep in zip(spec["groups"], reports):
+                fn = os.path.join(outdir, "test_%s.py" % group["slug"].replace("-", "_"))
+                with open(fn, "w", encoding="utf-8", newline="\n") as f:
+                    f.write(measurement_checker_source(spec, group, rep, measured))
+                print("WROTE", fn)
+        return 0
     snap, got_sha, reports = check_table(spec, root)
     all_ok = True
     for rep in reports:

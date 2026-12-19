@@ -1,0 +1,111 @@
+{
+ "row_id": "PHY-0056",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "nist-codata-2022-measured-table",
+  "field": "physics",
+  "object_name": "NIST CODATA 2022 measured alpha-vacuum consistency (epsilon0, mu0, c, alpha cross-relations)",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "Four uncertainty-aware recomputations of the 2022 CODATA measured relations: epsilon0 = e^2/(2 alpha h c), mu0 = 2 alpha h/(e^2 c), epsilon0 = 1/(mu0 c^2), mu0 = 1/(epsilon0 c^2); accepted iff the residual lies within the sum of computed and published 1-sigma uncertainties.",
+  "source_anchor": "sources/nist-codata-2022-allascii.txt@77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67:\"fine-structure constant                                     7.297 352 5643 e-3       0.000 000 0011 e-3       \"",
+  "source_quote": "fine-structure constant                                     7.297 352 5643 e-3       0.000 000 0011 e-3       \nvacuum electric permittivity                                8.854 187 8188 e-12      0.000 000 0014 e-12      F m^-1\nvacuum mag. permeability                                    1.256 637 061 27 e-6     0.000 000 000 20 e-6     N A^-2",
+  "admission": "measurement-consistency recomputation of a frozen NIST CODATA 2022 table with declared 1-sigma standard uncertainties; not a formal identity; re-executable by pinned command",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "measurement-consistency",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-decimal-dual-uncertainty",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+   "a later CODATA adjustment or source correction of the cited table values, or a residual outside the summed uncertainty band => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "fine-structure constant",
+   "7.297 352 5643 e-3",
+   "vacuum electric permittivity",
+   "8.854 187 8188 e-12",
+   "vacuum mag. permeability",
+   "1.256 637 061 27 e-6"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: NIST CODATA 2022 exact rows anchored at source sha256 and sealed",
+   "L1": "harness pinned; deterministic Decimal replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T08:35:00Z",
+   "note": "snapshot fixed at NIST ascii sha256; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "published 1-sigma standard uncertainties; computed value accepted iff |computed - published| <= u_computed + u_published, where u_computed is conservative absolute uncertainty propagated by Decimal dual numbers through the frozen expression (exact SI constants carry u=0; published uncertainties summed on +,-,*,/; |p|*relative for powers)",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff every registered measured NIST row is reproduced within the declared uncertainty band; no truncation-prefix acceptance in this lane",
+   "false_accept": "count of measured rows declared satisfied while |computed - published| exceeds u_computed + u_published",
+   "false_reject": "count of measured rows rejected while the residual lies within u_computed + u_published",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within the uncertainty band"
+  },
+  "cut_registration": {
+   "grid": "4 measured-row checks of NIST CODATA 2022, group nist-measured-alpha-vacuum",
+   "boundary": "finite measured-row slice; rows with explicit NIST uncertainty only; exact rows and '...' truncation literals excluded",
+   "excluded": [
+    "NIST (exact) rows",
+    "rows printed with '...' truncation in value",
+    "later CODATA adjustments"
+   ],
+   "justification": "finite uncertainty-aware consistency slice from a frozen NIST snapshot; fully enumerable in Decimal dual arithmetic",
+   "registered_at": "2026-12-19T08:35:00Z"
+  },
+  "pinned_command": "python checker/test_nist_measured_alpha_vacuum.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib decimal only, no network",
+  "input_bytes": "sha256:77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+  "unedited_output": "OK nist-measured-alpha-vacuum checks=4 measured_ok=4",
+  "expected_output": "OK nist-measured-alpha-vacuum checks=4 measured_ok=4",
+  "correction_set": {
+   "family": [
+    "base defining constants h,e,c,pi (NIST exact; u=0)",
+    "measured NIST quantities and published uncertainties parsed from the frozen snapshot",
+    "formula expressions and dual-number uncertainty propagation in data/lit-tables/nist-codata-2022-measured.json"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "all three coordinates are quoted or fixed in the frozen NIST ascii snapshot sha256 77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67 and the frozen spec before the checker was emitted",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T08:35:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0056",
+   "note": "sealed from NIST CODATA 2022 measured table via uncertainty-aware tools/lit_table_ingest.py; 4 Decimal dual-number expressions; generated checker"
+  }
+ ]
+}
