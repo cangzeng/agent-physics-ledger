@@ -1,0 +1,252 @@
+{
+  "table_id": "cccbdb-rotational-2026-12-19-b",
+  "title": "CCCBDB experimental rotational constants and products of moments of inertia (10 additional molecules)",
+  "mode": "rounding",
+  "source_format": "tsv",
+  "theory_level": "CCCBDB experimental gas-phase rotational constants (CCCBDB experimental data pages; per-page reference retained in MANIFEST.json; no published uncertainty column, tolerance = half-ULP rounding propagation)",
+  "publisher": "NIST Standard Reference Database 69: CCCBDB",
+  "url": "https://cccbdb.nist.gov/exp2x.asp?casno=64175&charge=0 (and nine sibling pages listed in MANIFEST.json batch b)",
+  "retrieved_at": "2026-12-19T08:52:47Z",
+  "source_file": "sources/cccbdb-rot-2026-12-19-b/EXTRACTED.tsv",
+  "source_sha256": "1df9c43f8133e70f2ddbaec28e7e8def5b47777de5cab1e0a0e630554c73bdc9",
+  "provenance_file": "sources/cccbdb-rot-2026-12-19-b/MANIFEST.json",
+  "license_note": "NIST Standard Reference Database 69 (CCCBDB) public web data; per-page experimental references retained in MANIFEST.json.",
+  "base_constants": {
+    "K3": "4790.5953450958430515074003064167048238774816245688660911117404588417457677431048"
+  },
+  "base_constants_note": "K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) with h,c exact SI and m_u = CODATA 2022 atomic mass constant 1.66053906892e-27 kg; m_u relative uncertainty 3.1e-10 is negligible against the 1e-5-scale printed rounding band (and is not dropped as a measured uncertainty column: this mode treats printed decimals as half-ULP rounded).",
+  "rounding_quantities": {
+    "ethanol A": "ethanol_A",
+    "ethanol B": "ethanol_B",
+    "ethanol C": "ethanol_C",
+    "ethanol Iprod": "ethanol_I",
+    "ammonia A": "ammonia_A",
+    "ammonia B": "ammonia_B",
+    "ammonia C": "ammonia_C",
+    "ammonia Iprod": "ammonia_I",
+    "ethane A": "ethane_A",
+    "ethane B": "ethane_B",
+    "ethane C": "ethane_C",
+    "ethane Iprod": "ethane_I",
+    "ethylene A": "ethylene_A",
+    "ethylene B": "ethylene_B",
+    "ethylene C": "ethylene_C",
+    "ethylene Iprod": "ethylene_I",
+    "propane A": "propane_A",
+    "propane B": "propane_B",
+    "propane C": "propane_C",
+    "propane Iprod": "propane_I",
+    "propene A": "propene_A",
+    "propene B": "propene_B",
+    "propene C": "propene_C",
+    "propene Iprod": "propene_I",
+    "dimethyl-ether A": "dimethyl_ether_A",
+    "dimethyl-ether B": "dimethyl_ether_B",
+    "dimethyl-ether C": "dimethyl_ether_C",
+    "dimethyl-ether Iprod": "dimethyl_ether_I",
+    "acetaldehyde A": "acetaldehyde_A",
+    "acetaldehyde B": "acetaldehyde_B",
+    "acetaldehyde C": "acetaldehyde_C",
+    "acetaldehyde Iprod": "acetaldehyde_I",
+    "methylamine A": "methylamine_A",
+    "methylamine B": "methylamine_B",
+    "methylamine C": "methylamine_C",
+    "methylamine Iprod": "methylamine_I",
+    "formic-acid A": "formic_acid_A",
+    "formic-acid B": "formic_acid_B",
+    "formic-acid C": "formic_acid_C",
+    "formic-acid Iprod": "formic_acid_I"
+  },
+  "groups": [
+    {
+      "row_id": "PHY-0063",
+      "slug": "cccbdb-rot-ethanol-ammonia",
+      "checks": [
+        {
+          "quantity": "ethanol A",
+          "expr": "K3/(ethanol_B*ethanol_C*ethanol_I)"
+        },
+        {
+          "quantity": "ethanol B",
+          "expr": "K3/(ethanol_A*ethanol_C*ethanol_I)"
+        },
+        {
+          "quantity": "ethanol C",
+          "expr": "K3/(ethanol_A*ethanol_B*ethanol_I)"
+        },
+        {
+          "quantity": "ethanol Iprod",
+          "expr": "K3/(ethanol_A*ethanol_B*ethanol_C)"
+        },
+        {
+          "quantity": "ammonia A",
+          "expr": "K3/(ammonia_B*ammonia_C*ammonia_I)"
+        },
+        {
+          "quantity": "ammonia B",
+          "expr": "K3/(ammonia_A*ammonia_C*ammonia_I)"
+        },
+        {
+          "quantity": "ammonia C",
+          "expr": "K3/(ammonia_A*ammonia_B*ammonia_I)"
+        },
+        {
+          "quantity": "ammonia Iprod",
+          "expr": "K3/(ammonia_A*ammonia_B*ammonia_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0064",
+      "slug": "cccbdb-rot-ethane-ethylene",
+      "checks": [
+        {
+          "quantity": "ethane A",
+          "expr": "K3/(ethane_B*ethane_C*ethane_I)"
+        },
+        {
+          "quantity": "ethane B",
+          "expr": "K3/(ethane_A*ethane_C*ethane_I)"
+        },
+        {
+          "quantity": "ethane C",
+          "expr": "K3/(ethane_A*ethane_B*ethane_I)"
+        },
+        {
+          "quantity": "ethane Iprod",
+          "expr": "K3/(ethane_A*ethane_B*ethane_C)"
+        },
+        {
+          "quantity": "ethylene A",
+          "expr": "K3/(ethylene_B*ethylene_C*ethylene_I)"
+        },
+        {
+          "quantity": "ethylene B",
+          "expr": "K3/(ethylene_A*ethylene_C*ethylene_I)"
+        },
+        {
+          "quantity": "ethylene C",
+          "expr": "K3/(ethylene_A*ethylene_B*ethylene_I)"
+        },
+        {
+          "quantity": "ethylene Iprod",
+          "expr": "K3/(ethylene_A*ethylene_B*ethylene_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0065",
+      "slug": "cccbdb-rot-propane-propene",
+      "checks": [
+        {
+          "quantity": "propane A",
+          "expr": "K3/(propane_B*propane_C*propane_I)"
+        },
+        {
+          "quantity": "propane B",
+          "expr": "K3/(propane_A*propane_C*propane_I)"
+        },
+        {
+          "quantity": "propane C",
+          "expr": "K3/(propane_A*propane_B*propane_I)"
+        },
+        {
+          "quantity": "propane Iprod",
+          "expr": "K3/(propane_A*propane_B*propane_C)"
+        },
+        {
+          "quantity": "propene A",
+          "expr": "K3/(propene_B*propene_C*propene_I)"
+        },
+        {
+          "quantity": "propene B",
+          "expr": "K3/(propene_A*propene_C*propene_I)"
+        },
+        {
+          "quantity": "propene C",
+          "expr": "K3/(propene_A*propene_B*propene_I)"
+        },
+        {
+          "quantity": "propene Iprod",
+          "expr": "K3/(propene_A*propene_B*propene_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0066",
+      "slug": "cccbdb-rot-dimethyl-ether-acetaldehyde",
+      "checks": [
+        {
+          "quantity": "dimethyl-ether A",
+          "expr": "K3/(dimethyl_ether_B*dimethyl_ether_C*dimethyl_ether_I)"
+        },
+        {
+          "quantity": "dimethyl-ether B",
+          "expr": "K3/(dimethyl_ether_A*dimethyl_ether_C*dimethyl_ether_I)"
+        },
+        {
+          "quantity": "dimethyl-ether C",
+          "expr": "K3/(dimethyl_ether_A*dimethyl_ether_B*dimethyl_ether_I)"
+        },
+        {
+          "quantity": "dimethyl-ether Iprod",
+          "expr": "K3/(dimethyl_ether_A*dimethyl_ether_B*dimethyl_ether_C)"
+        },
+        {
+          "quantity": "acetaldehyde A",
+          "expr": "K3/(acetaldehyde_B*acetaldehyde_C*acetaldehyde_I)"
+        },
+        {
+          "quantity": "acetaldehyde B",
+          "expr": "K3/(acetaldehyde_A*acetaldehyde_C*acetaldehyde_I)"
+        },
+        {
+          "quantity": "acetaldehyde C",
+          "expr": "K3/(acetaldehyde_A*acetaldehyde_B*acetaldehyde_I)"
+        },
+        {
+          "quantity": "acetaldehyde Iprod",
+          "expr": "K3/(acetaldehyde_A*acetaldehyde_B*acetaldehyde_C)"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0067",
+      "slug": "cccbdb-rot-methylamine-formic-acid",
+      "checks": [
+        {
+          "quantity": "methylamine A",
+          "expr": "K3/(methylamine_B*methylamine_C*methylamine_I)"
+        },
+        {
+          "quantity": "methylamine B",
+          "expr": "K3/(methylamine_A*methylamine_C*methylamine_I)"
+        },
+        {
+          "quantity": "methylamine C",
+          "expr": "K3/(methylamine_A*methylamine_B*methylamine_I)"
+        },
+        {
+          "quantity": "methylamine Iprod",
+          "expr": "K3/(methylamine_A*methylamine_B*methylamine_C)"
+        },
+        {
+          "quantity": "formic-acid A",
+          "expr": "K3/(formic_acid_B*formic_acid_C*formic_acid_I)"
+        },
+        {
+          "quantity": "formic-acid B",
+          "expr": "K3/(formic_acid_A*formic_acid_C*formic_acid_I)"
+        },
+        {
+          "quantity": "formic-acid C",
+          "expr": "K3/(formic_acid_A*formic_acid_B*formic_acid_I)"
+        },
+        {
+          "quantity": "formic-acid Iprod",
+          "expr": "K3/(formic_acid_A*formic_acid_B*formic_acid_C)"
+        }
+      ]
+    }
+  ]
+}

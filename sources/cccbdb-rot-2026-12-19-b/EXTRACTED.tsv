@@ -1,0 +1,43 @@
+# CCCBDB experimental rotational constants and products of moments of inertia
+# Frozen derived snapshot; raw HTML pages kept under raw/ and hashed in MANIFEST.json
+quantity	value	unit
+ethanol A	1.16386	cm^-1
+ethanol B	0.31190	cm^-1
+ethanol C	0.27136	cm^-1
+ethanol Iprod	48631.71	amu^3 Angstrom^6
+ammonia A	9.44430	cm^-1
+ammonia B	9.44430	cm^-1
+ammonia C	6.19600	cm^-1
+ammonia Iprod	8.668394	amu^3 Angstrom^6
+ethane A	2.51967	cm^-1
+ethane B	0.68341	cm^-1
+ethane C	0.68341	cm^-1
+ethane Iprod	4070.847	amu^3 Angstrom^6
+ethylene A	4.82800	cm^-1
+ethylene B	1.00120	cm^-1
+ethylene C	0.82820	cm^-1
+ethylene Iprod	1196.648	amu^3 Angstrom^6
+propane A	0.97425	cm^-1
+propane B	0.28173	cm^-1
+propane C	0.24881	cm^-1
+propane Iprod	70149.45	amu^3 Angstrom^6
+propene A	1.53700	cm^-1
+propene B	0.31039	cm^-1
+propene C	0.27132	cm^-1
+propene Iprod	37010.61	amu^3 Angstrom^6
+dimethyl-ether A	1.29384	cm^-1
+dimethyl-ether B	0.33545	cm^-1
+dimethyl-ether C	0.29644	cm^-1
+dimethyl-ether Iprod	37234.41	amu^3 Angstrom^6
+acetaldehyde A	1.88770	cm^-1
+acetaldehyde B	0.33901	cm^-1
+acetaldehyde C	0.30354	cm^-1
+acetaldehyde Iprod	24661.99	amu^3 Angstrom^6
+methylamine A	3.44000	cm^-1
+methylamine B	0.75460	cm^-1
+methylamine C	0.72370	cm^-1
+methylamine Iprod	2550.092	amu^3 Angstrom^6
+formic-acid A	2.58548	cm^-1
+formic-acid B	0.40211	cm^-1
+formic-acid C	0.34745	cm^-1
+formic-acid Iprod	13262.12	amu^3 Angstrom^6

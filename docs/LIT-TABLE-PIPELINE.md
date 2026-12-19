@@ -180,3 +180,52 @@ OK qm9-thermo-gap-gdb-49-to-96 checks=96 measured_ok=96
 
 Poison test (first check expression changed to `gdb_1_u298 + RT * 2`, temporary
 spec outside the repo) exits 1, confirming the checker rejects a wrong RT factor.
+
+## Seed 6: CCCBDB rotational constants batch b (2026-12-19)
+
+- Source: ten CCCBDB experimental pages
+  `https://cccbdb.nist.gov/exp2x.asp?casno=<casno>&charge=0` for
+  ethanol (64175), ammonia (7664417), ethane (74840), ethylene (74851),
+  propane (74986), propene (115071), dimethyl ether (115106),
+  acetaldehyde (75070), methylamine (74895), formic acid (64186);
+  retrieved `2026-12-19T08:52:47Z`; per-page references in
+  `sources/cccbdb-rot-2026-12-19-b/MANIFEST.json`.
+- Freeze: raw HTML pages under `sources/cccbdb-rot-2026-12-19-b/raw/`,
+  derived `EXTRACTED.tsv` sha256
+  `1df9c43f8133e70f2ddbaec28e7e8def5b47777de5cab1e0a0e630554c73bdc9`,
+  `MANIFEST.json` sha256
+  `359c0da9e0d8c103089661f08351994a4144ce80364a4eb4d98f06a3db59dcc4`.
+- Extraction tool: `tools/cccbdb_rot_extract.py --cases-json <cases.json>`
+  (default cases remain the original six-molecule snapshot).
+- Spec: `data/lit-tables/cccbdb-rotational-2026-12-19-b.json`.
+- Rows: `PHY-0063` (ethanol, ammonia), `PHY-0064` (ethane, ethylene),
+  `PHY-0065` (propane, propene), `PHY-0066` (dimethyl ether, acetaldehyde),
+  `PHY-0067` (methylamine, formic acid), 8 checks each, 40 checks total;
+  max residual/band ratios: 0.4740693381, 0.2222399566, 0.3275297971,
+  0.0104784318, 0.1452042156 respectively.
+- Checkers: `checker/test_cccbdb_rot_ethanol_ammonia.py`,
+  `checker/test_cccbdb_rot_ethane_ethylene.py`,
+  `checker/test_cccbdb_rot_propane_propene.py`,
+  `checker/test_cccbdb_rot_dimethyl_ether_acetaldehyde.py`,
+  `checker/test_cccbdb_rot_methylamine_formic_acid.py`.
+
+Run:
+
+```text
+python tools/lit_table_ingest.py --spec data/lit-tables/cccbdb-rotational-2026-12-19-b.json --emit-checkers
+python checker/test_cccbdb_rot_ethanol_ammonia.py --pinned-env v01
+python checker/test_cccbdb_rot_ethane_ethylene.py --pinned-env v01
+python checker/test_cccbdb_rot_propane_propene.py --pinned-env v01
+python checker/test_cccbdb_rot_dimethyl_ether_acetaldehyde.py --pinned-env v01
+python checker/test_cccbdb_rot_methylamine_formic_acid.py --pinned-env v01
+```
+
+Verdict lines:
+
+```text
+OK cccbdb-rot-ethanol-ammonia checks=8 measured_ok=8
+OK cccbdb-rot-ethane-ethylene checks=8 measured_ok=8
+OK cccbdb-rot-propane-propene checks=8 measured_ok=8
+OK cccbdb-rot-dimethyl-ether-acetaldehyde checks=8 measured_ok=8
+OK cccbdb-rot-methylamine-formic-acid checks=8 measured_ok=8
+```

@@ -93,17 +93,22 @@ def main():
     ap.add_argument("--raw-dir", required=True)
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--retrieved-at", default="2026-12-19T08:42:00Z")
+    ap.add_argument("--cases-json", default="",
+                    help="optional JSON file with a list of [casno, cas_display, slug] triples")
     a = ap.parse_args()
     raw_dir = os.path.abspath(a.raw_dir)
     out_dir = os.path.abspath(a.out_dir)
     os.makedirs(out_dir, exist_ok=True)
+    cases = CASES
+    if a.cases_json:
+        cases = [tuple(x) for x in json.load(open(a.cases_json, encoding="utf-8"))]
     manifest = {"retrieved_at": a.retrieved_at, "pages": []}
     tsv_lines = [
         "# CCCBDB experimental rotational constants and products of moments of inertia",
         "# Frozen derived snapshot; raw HTML pages kept under raw/ and hashed in MANIFEST.json",
         "quantity\tvalue\tunit",
     ]
-    for casno, cas_display, slug in CASES:
+    for casno, cas_display, slug in cases:
         fn = "exp2x_%s.html" % casno
         path = os.path.join(raw_dir, fn)
         if not os.path.exists(path):

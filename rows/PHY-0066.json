@@ -1,0 +1,121 @@
+{
+ "row_id": "PHY-0066",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "cccbdb-rotational-experimental-2026-12-19-b",
+  "field": "physics",
+  "object_name": "CCCBDB experimental rotational constants (CH3OCH3 (Dimethyl ether), CH3CHO (Acetaldehyde)) recomputed with product-of-moments identity",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "For each of two molecules (CH3OCH3 (Dimethyl ether), CH3CHO (Acetaldehyde)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+  "source_anchor": "sources/cccbdb-rot-2026-12-19-b/EXTRACTED.tsv@1df9c43f8133e70f2ddbaec28e7e8def5b47777de5cab1e0a0e630554c73bdc9: first lines dimethyl-ether A/B/C/Iprod and acetaldehyde A/B/C/Iprod (raw page hashes in sources/cccbdb-rot-2026-12-19-b/MANIFEST.json)",
+  "source_quote": "dimethyl-ether A\t1.29384\tcm^-1\ndimethyl-ether B\t0.33545\tcm^-1\ndimethyl-ether C\t0.29644\tcm^-1\ndimethyl-ether Iprod\t37234.41\tamu^3 Angstrom^6\nacetaldehyde A\t1.88770\tcm^-1\nacetaldehyde B\t0.33901\tcm^-1\nacetaldehyde C\t0.30354\tcm^-1\nacetaldehyde Iprod\t24661.99\tamu^3 Angstrom^6",
+  "admission": "half-ULP rounding-band recomputation of a frozen CCCBDB experimental table; not a formal identity and not a DFT prediction; re-executable by pinned command; raw HTML pages frozen under sources/cccbdb-rot-2026-12-19-b/raw/ with sha256 in MANIFEST.json",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "measurement-consistency",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-decimal-rounding-band",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+   "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "dimethyl-ether A",
+   "1.29384",
+   "dimethyl-ether B",
+   "0.33545",
+   "dimethyl-ether C",
+   "0.29644",
+   "dimethyl-ether Iprod",
+   "37234.41",
+   "acetaldehyde A",
+   "1.88770",
+   "acetaldehyde B",
+   "0.33901",
+   "acetaldehyde C",
+   "0.30354",
+   "acetaldehyde Iprod",
+   "24661.99"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: CCCBDB experimental rotational-constants snapshot batch b (dimethyl-ether, acetaldehyde) anchored at source sha256 and sealed",
+   "L1": "harness pinned; deterministic Decimal replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T09:02:00Z",
+   "note": "snapshot fixed at EXTRACTED.tsv sha256 1df9c43f8133e70f2ddbaec28e7e8def5b47777de5cab1e0a0e630554c73bdc9 and raw HTML manifest sha256 359c0da9e0d8c103089661f08351994a4144ce80364a4eb4d98f06a3db59dcc4; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+   "false_accept": "count of checks declared satisfied while |computed - published| exceeds u_computed + u_published",
+   "false_reject": "count of checks rejected while the residual lies within u_computed + u_published",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within the rounding band"
+  },
+  "cut_registration": {
+   "grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch b, group cccbdb-rot-dimethyl-ether-acetaldehyde",
+   "boundary": "finite experimental rotational-constants slice; ten molecules total in batch b; selected pair only",
+   "excluded": [
+    "calculated/DFT CCCBDB entries (this table is experimental)",
+    "linear-rotor molecules outside the asymmetric-top pattern (A,B,C,I) used here",
+    "later CCCBDB updates"
+   ],
+   "justification": "finite rounding-band consistency slice from frozen NIST CCCBDB experimental pages with raw HTML sha256 manifest",
+   "registered_at": "2026-12-19T09:02:00Z"
+  },
+  "pinned_command": "python checker/test_cccbdb_rot_dimethyl_ether_acetaldehyde.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib decimal only, no network",
+  "input_bytes": "sha256:1df9c43f8133e70f2ddbaec28e7e8def5b47777de5cab1e0a0e630554c73bdc9; provenance:sources/cccbdb-rot-2026-12-19-b/MANIFEST.json sha256:359c0da9e0d8c103089661f08351994a4144ce80364a4eb4d98f06a3db59dcc4",
+  "unedited_output": "OK cccbdb-rot-dimethyl-ether-acetaldehyde checks=8 measured_ok=8",
+  "expected_output": "OK cccbdb-rot-dimethyl-ether-acetaldehyde checks=8 measured_ok=8",
+  "correction_set": {
+   "family": [
+    "base constant K3 derived from h,c (SI exact) and CODATA 2022 atomic mass constant m_u (frozen in spec base_constants_note)",
+    "ten frozen CCCBDB experimental pages (raw HTML sha256 in MANIFEST.json batch b) and derived EXTRACTED.tsv sha256",
+    "rotational identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) and half-ULP rounding propagation in data/lit-tables/cccbdb-rotational-2026-12-19-b.json"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "all three coordinates are quoted or fixed in the frozen CCCBDB snapshot (raw HTML sha256 manifest + EXTRACTED.tsv sha256 1df9c43f8133e70f2ddbaec28e7e8def5b47777de5cab1e0a0e630554c73bdc9) and the frozen spec before the checker was emitted",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T09:02:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0066",
+   "note": "sealed from frozen CCCBDB experimental rotational-constants snapshot batch b via tools/lit_table_ingest.py rounding mode; 8 Decimal half-ULP checks; generated checker"
+  }
+ ]
+}
