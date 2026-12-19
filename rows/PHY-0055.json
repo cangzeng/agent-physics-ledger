@@ -1,0 +1,116 @@
+{
+ "row_id": "PHY-0055",
+ "object_registration": {
+  "lane": "sealed-slice",
+  "series": "nist-codata-2022-exact-table",
+  "field": "physics",
+  "object_name": "NIST CODATA 2022 exact frequency/wavelength conversion table (Hz, m^-1, J, K, kg and kB/Planck in alternate units)",
+  "formal_object_status": "numeric-assertion-slice",
+  "statement_en": "Twelve exact frequency/wavelength conversion relations recomputed in Decimal from h,e,c,kB: hertz-J/K/kg/m^-1, inverse-meter-Hz/J/K/kg, Boltzmann constant in eV/K, Hz/K, m^-1/K, and Planck constant in eV/Hz; compared digit-for-digit against NIST CODATA 2022.",
+  "source_anchor": "sources/nist-codata-2022-allascii.txt@77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67:\"hertz-joule relationship                                    6.626 070 15 e-34        (exact)                  J\"",
+  "source_quote": "hertz-joule relationship                                    6.626 070 15 e-34        (exact)                  J\nhertz-kelvin relationship                                   4.799 243 073... e-11    (exact)                  K\nhertz-kilogram relationship                                 7.372 497 323... e-51    (exact)                  kg\nhertz-inverse meter relationship                            3.335 640 951... e-9     (exact)                  m^-1",
+  "admission": "exact relational recomputation of a frozen NIST CODATA 2022 table; formal-fragment claim, not empirical measurement; re-executable by pinned command",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "formal-fragment",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "python-exact-decimal",
+   "n_supplied": 1,
+   "status": "declared"
+  },
+  "refutation_shape": [
+   "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+   "a later CODATA adjustment or source correction of the cited table values => new certificate path, never a silent edit"
+  ],
+  "anchor_literal_substrings": [
+   "hertz-joule relationship",
+   "6.626 070 15 e-34",
+   "hertz-kelvin relationship",
+   "4.799 243 073... e-11",
+   "hertz-kilogram relationship",
+   "7.372 497 323... e-51",
+   "hertz-inverse meter relationship",
+   "3.335 640 951... e-9",
+   "inverse meter-hertz relationship",
+   "299 792 458",
+   "inverse meter-joule relationship",
+   "1.986 445 857... e-25"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: NIST CODATA 2022 exact rows anchored at source sha256 and sealed",
+   "L1": "harness pinned; deterministic Decimal replay registered",
+   "L2": "open for independent first closure",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+   "registered_at": "2026-12-19T08:20:00Z",
+   "note": "snapshot fixed at NIST ascii sha256; window fixes the replay prefix"
+  },
+  "tolerance_band": {
+   "value": "exact equality for NIST (exact) literals; for literals printed with '...' the computed Decimal must satisfy 0 <= computed - published < one printed-digit unit (truncation-prefix match at 80-digit Decimal precision)",
+   "stipulated_by": "registrar"
+  },
+  "direction_stipulations": {
+   "rule": "agreement iff every registered NIST table row is reproduced under the declared Decimal expression in the same direction and digit prefix",
+   "false_accept": "count of rows declared satisfied while the Decimal recomputation violates the band",
+   "false_reject": "count of rows rejected while the Decimal recomputation satisfies the band",
+   "stipulated_by": "registrar",
+   "note": "direction fixed outside the bound: agreement iff all registered readings match within band"
+  },
+  "cut_registration": {
+   "grid": "12 exact rows of NIST CODATA 2022 complete listing, group nist-exact-frequency-wavelength",
+   "boundary": "finite table; selected exact rows only; non-exact (measured) rows excluded",
+   "excluded": [
+    "CODATA rows carrying a measurement uncertainty (non-exact)",
+    "later CODATA adjustments"
+   ],
+   "justification": "finite exact-relational table from a frozen NIST snapshot; fully enumerable in Decimal",
+   "registered_at": "2026-12-19T08:20:00Z"
+  },
+  "pinned_command": "python checker/test_nist_exact_frequency_wavelength.py --pinned-env v01",
+  "environment": "python >= 3.8, stdlib decimal only, no network",
+  "input_bytes": "sha256:77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+  "unedited_output": "OK nist-exact-frequency-wavelength checks=12 exact_ok=2 prefix_ok=10",
+  "expected_output": "OK nist-exact-frequency-wavelength checks=12 exact_ok=2 prefix_ok=10",
+  "correction_set": {
+   "family": [
+    "base defining constants h,e,c,kB,NA,T0,nu_Cs (NIST exact)",
+    "formula expressions in data/lit-tables/nist-codata-2022-exact.json (registered)",
+    "truncation-prefix tolerance rule for '...' literals (protocol_slots)"
+   ],
+   "cardinality": 3,
+   "symmetry_breaking_source": "all three coordinates are quoted or fixed in the frozen NIST ascii snapshot sha256 77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67 and the frozen spec before the checker was emitted",
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-19"
+  }
+ },
+ "budget": {
+  "t": 0,
+  "L": 0,
+  "k": 1,
+  "E": 0
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-19T08:20:00Z",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0055",
+   "note": "sealed from NIST CODATA 2022 exact table via tools/lit_table_ingest.py; 12 exact Decimal expressions; generated checker"
+  }
+ ]
+}

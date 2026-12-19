@@ -1,0 +1,250 @@
+{
+  "table_id": "nist-codata-2022-exact",
+  "title": "Fundamental Physical Constants --- Complete Listing (2022 CODATA adjustment), exact rows",
+  "publisher": "NIST CODATA",
+  "url": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+  "retrieved_at": "2026-12-19T08:10:00Z",
+  "source_file": "sources/nist-codata-2022-allascii.txt",
+  "source_sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+  "license_note": "NIST public data table; attribution retained (US Government work, public domain).",
+  "base_constants": {
+    "h": "6.62607015e-34",
+    "e": "1.602176634e-19",
+    "c": "299792458",
+    "kB": "1.380649e-23",
+    "NA": "6.02214076e23",
+    "T0": "273.15",
+    "nu_Cs": "9192631770",
+    "pi": "3.14159265358979323846264338327950288419716939937510582097494459230781640628620899"
+  },
+  "groups": [
+    {
+      "row_id": "PHY-0052",
+      "slug": "nist-exact-quantum-electrical",
+      "checks": [
+        {
+          "quantity": "atomic unit of action",
+          "expr": "h/(2*pi)"
+        },
+        {
+          "quantity": "atomic unit of charge",
+          "expr": "e"
+        },
+        {
+          "quantity": "electron volt",
+          "expr": "e"
+        },
+        {
+          "quantity": "electron volt-joule relationship",
+          "expr": "e"
+        },
+        {
+          "quantity": "conductance quantum",
+          "expr": "2*e**2/h"
+        },
+        {
+          "quantity": "inverse of conductance quantum",
+          "expr": "h/(2*e**2)"
+        },
+        {
+          "quantity": "Josephson constant",
+          "expr": "2*e/h"
+        },
+        {
+          "quantity": "mag. flux quantum",
+          "expr": "h/(2*e)"
+        },
+        {
+          "quantity": "hyperfine transition frequency of Cs-133",
+          "expr": "nu_Cs"
+        },
+        {
+          "quantity": "electron volt-hertz relationship",
+          "expr": "e/h"
+        },
+        {
+          "quantity": "electron volt-kelvin relationship",
+          "expr": "e/kB"
+        },
+        {
+          "quantity": "electron volt-kilogram relationship",
+          "expr": "e/c**2"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0053",
+      "slug": "nist-exact-radiation-thermal",
+      "checks": [
+        {
+          "quantity": "first radiation constant",
+          "expr": "2*pi*h*c**2"
+        },
+        {
+          "quantity": "first radiation constant for spectral radiance",
+          "expr": "2*h*c**2"
+        },
+        {
+          "quantity": "second radiation constant",
+          "expr": "h*c/kB"
+        },
+        {
+          "quantity": "Stefan-Boltzmann constant",
+          "expr": "2*pi**5*kB**4/(15*h**3*c**2)"
+        },
+        {
+          "quantity": "molar gas constant",
+          "expr": "NA*kB"
+        },
+        {
+          "quantity": "Faraday constant",
+          "expr": "NA*e"
+        },
+        {
+          "quantity": "molar Planck constant",
+          "expr": "NA*h"
+        },
+        {
+          "quantity": "Loschmidt constant (273.15 K, 100 kPa)",
+          "expr": "100000/(kB*T0)"
+        },
+        {
+          "quantity": "Loschmidt constant (273.15 K, 101.325 kPa)",
+          "expr": "101325/(kB*T0)"
+        },
+        {
+          "quantity": "molar volume of ideal gas (273.15 K, 100 kPa)",
+          "expr": "NA*kB*T0/100000"
+        },
+        {
+          "quantity": "molar volume of ideal gas (273.15 K, 101.325 kPa)",
+          "expr": "NA*kB*T0/101325"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0054",
+      "slug": "nist-exact-energy-unit-conversions",
+      "checks": [
+        {
+          "quantity": "electron volt-hertz relationship",
+          "expr": "e/h"
+        },
+        {
+          "quantity": "electron volt-kelvin relationship",
+          "expr": "e/kB"
+        },
+        {
+          "quantity": "electron volt-kilogram relationship",
+          "expr": "e/c**2"
+        },
+        {
+          "quantity": "joule-electron volt relationship",
+          "expr": "1/e"
+        },
+        {
+          "quantity": "joule-hertz relationship",
+          "expr": "1/h"
+        },
+        {
+          "quantity": "joule-inverse meter relationship",
+          "expr": "1/(h*c)"
+        },
+        {
+          "quantity": "joule-kelvin relationship",
+          "expr": "1/kB"
+        },
+        {
+          "quantity": "joule-kilogram relationship",
+          "expr": "1/c**2"
+        },
+        {
+          "quantity": "kilogram-joule relationship",
+          "expr": "c**2"
+        },
+        {
+          "quantity": "kilogram-hertz relationship",
+          "expr": "c**2/h"
+        },
+        {
+          "quantity": "kilogram-inverse meter relationship",
+          "expr": "c/h"
+        },
+        {
+          "quantity": "kilogram-kelvin relationship",
+          "expr": "c**2/kB"
+        },
+        {
+          "quantity": "kelvin-joule relationship",
+          "expr": "kB"
+        },
+        {
+          "quantity": "kelvin-hertz relationship",
+          "expr": "kB/h"
+        },
+        {
+          "quantity": "kelvin-inverse meter relationship",
+          "expr": "kB/(h*c)"
+        },
+        {
+          "quantity": "kelvin-kilogram relationship",
+          "expr": "kB/c**2"
+        }
+      ]
+    },
+    {
+      "row_id": "PHY-0055",
+      "slug": "nist-exact-frequency-wavelength",
+      "checks": [
+        {
+          "quantity": "hertz-joule relationship",
+          "expr": "h"
+        },
+        {
+          "quantity": "hertz-kelvin relationship",
+          "expr": "h/kB"
+        },
+        {
+          "quantity": "hertz-kilogram relationship",
+          "expr": "h/c**2"
+        },
+        {
+          "quantity": "hertz-inverse meter relationship",
+          "expr": "1/c"
+        },
+        {
+          "quantity": "inverse meter-hertz relationship",
+          "expr": "c"
+        },
+        {
+          "quantity": "inverse meter-joule relationship",
+          "expr": "h*c"
+        },
+        {
+          "quantity": "inverse meter-kelvin relationship",
+          "expr": "h*c/kB"
+        },
+        {
+          "quantity": "inverse meter-kilogram relationship",
+          "expr": "h/c"
+        },
+        {
+          "quantity": "Boltzmann constant in eV/K",
+          "expr": "kB/e"
+        },
+        {
+          "quantity": "Boltzmann constant in Hz/K",
+          "expr": "kB/h"
+        },
+        {
+          "quantity": "Boltzmann constant in inverse meter per kelvin",
+          "expr": "kB/(h*c)"
+        },
+        {
+          "quantity": "Planck constant in eV/Hz",
+          "expr": "h/e"
+        }
+      ]
+    }
+  ]
+}
