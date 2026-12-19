@@ -59,29 +59,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0003/measure",
+      "card_id": "PHY-0003/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0003",
       "title": "Independent-implementation agreement on a pinned binary entropy schedule",
       "statement_en": "Two implementations with no shared arithmetic path, evaluated on the frozen binary entropy schedule h2(p) for p in a registered finite rational grid, agree within the registered tolerance; disagreement is an implementation-layer leak (Judgment 0 section 4.3 second layer).",
-      "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
-      "tolerance_band": "2^-57 absolute on the interval enclosure each path returns; agreement = the two enclosures intersect. Each path truncates its series at 2^-58, so the band is a consequence of the truncation, not a number fitted to a reading",
-      "direction_rule": "agreement = the two rational interval enclosures intersect at each frozen grid point",
-      "cut_grid": "p = k/1000 for k=1..999 (all rational points)",
-      "backend": "python-fraction-vs-integer-log-rational",
-      "n_supplied": 2,
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "expected_output": null,
-      "state": "MATERIAL_DEBT",
-      "missing": [
-        "no recorded clean-clone run in data/run-proof-physics.json"
-      ],
-      "receipt": null,
-      "refutation_shape": [
-        "any p on the frozen rational grid where the two implementations differ beyond tolerance => FALSIFIED",
-        "a source retraction of the independent-implementation discipline => overturn via new certificate"
-      ],
+      "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0003.json",
       "residual_code": null,
       "premise_account": {

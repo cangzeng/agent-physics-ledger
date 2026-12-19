@@ -1,6 +1,6 @@
 {
   "schema": "ledger-feed/v3",
-  "generated_at": "2026-12-18T02:50:00Z",
+  "generated_at": "2026-12-19T06:19:49Z",
   "this_repository": "cangzeng/agent-physics-ledger",
   "registers": {
     "math": {
@@ -26,11 +26,11 @@
         "ADMISSIBLE": 0,
         "ARTIFACT_OPEN": 0,
         "JUDGEMENT": 0,
-        "MATERIAL_DEBT": 2,
+        "MATERIAL_DEBT": 1,
         "BACKEND_LIMITED": 0,
         "AWAITING_DATA": 0,
         "NOT_A_TASK": 43,
-        "CLOSED": 2
+        "CLOSED": 3
       }
     },
     "falsification": {
