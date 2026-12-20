@@ -33,16 +33,36 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "filed: corpus numeric assertion anchored and sealed",
    "L1": "harness pinned; deterministic replay registered",
-   "L2": "open for independent first closure",
+   "L2": "closed: pinned command independently re-executed; OK trunc-b-mc1 cases=5 nstar=3,5,9,17,33 excess_ok=5; exit 0",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-exact-integer",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_trunc_b_mc1.py --pinned-env v01",
+    "pinned_environment": "python >= 3.8, stdlib only, no network",
+    "exit_code": 0,
+    "stdout_sha256": "9efa61720720abb4600cfb1edf6f932f5c2becdfa9fd75a8594c47824445c731",
+    "verdict_line": "OK trunc-b-mc1 cases=5 nstar=3,5,9,17,33 excess_ok=5",
+    "checker_sha256": "8125ce56012bd437f746e1fa78fceca125d1500ceac302d51b07c9eb3c472d5d",
+    "receipt": "docs/RECEIPT-PHY-0048-EXTERNAL-2026-12-20-david8881818.md",
+    "reproduced_at": "2026-12-20T01:02:16Z",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Independent external reproduction on clean 2026-12-20 main snapshot; pinned harness unmodified; all five exact-integer capacity cases match the registered n* and excess table."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -102,6 +122,27 @@
    "actor": "registrar",
    "row_id": "PHY-0048",
    "note": "sealed from Truncation B Appendix A machine check one; exact integer harness; four-field slice registered"
+  },
+  {
+   "timestamp": "2026-12-20T01:02:16Z",
+   "event": "certificate_closure",
+   "actor": "david8881818",
+   "accepted": true,
+   "note": "PHY-0048 Sigma closure: pinned command exit 0; verdict line OK trunc-b-mc1 cases=5 nstar=3,5,9,17,33 excess_ok=5; stdout sha256 9efa61720720abb4600cfb1edf6f932f5c2becdfa9fd75a8594c47824445c731. correction_set registered (cardinality 3).",
+   "certificate_type": "Sigma",
+   "verdict_line": "OK trunc-b-mc1 cases=5 nstar=3,5,9,17,33 excess_ok=5",
+   "stdout_sha256": "9efa61720720abb4600cfb1edf6f932f5c2becdfa9fd75a8594c47824445c731",
+   "receipt": "docs/RECEIPT-PHY-0048-EXTERNAL-2026-12-20-david8881818.md"
+  },
+  {
+   "timestamp": "2026-12-20T01:02:16Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "External closure of PHY-0048 by david8881818 (not in registry/related-actors.json); deterministic exact-integer harness on five frozen capacities, exit 0, all n* and excess values match.",
+   "source": "docs/RECEIPT-PHY-0048-EXTERNAL-2026-12-20-david8881818.md"
   }
  ]
 }
