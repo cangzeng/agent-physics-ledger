@@ -1,0 +1,108 @@
+{
+ "row_id": "PHY-0093",
+ "object_registration": {
+  "lane": "open-problem",
+  "series": "deepmind-oqp-50-2026-12-21",
+  "field": "physics",
+  "object_name": "DX-P50-17: OQP-23: SIC-POVM 存在性（dim 68）",
+  "formal_object_status": "mined-open-item",
+  "statement_en": "theorem hasSICPOVM_68 : HasSICPOVM 68",
+  "source_anchor": "github.com/google-deepmind/formal-conjectures@280e5a84ca27025aa43f8cc96d3ff972b7f4a3d6:FormalConjectures/OpenQuantumProblems/23.lean#L339-L340",
+  "source_quote": "theorem hasSICPOVM_68 : HasSICPOVM 68 := by sorry",
+  "item": "FormalConjectures/OpenQuantumProblems/23.lean",
+  "license": "Apache-2.0",
+  "provenance": "Problem statements sourced from google-deepmind/formal-conjectures@280e5a84ca27025aa43f8cc96d3ff972b7f4a3d6, Apache-2.0",
+  "upstream_status_at_pinned_commit": "open",
+  "upstream_formal_proof": false,
+  "admission": "open-problem inventory; not a sealable fragment; closure lane not entered",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "open-problem-inventory",
+  "settlement_certificate_class": "Pi",
+  "d_deficit": 0,
+  "backend_declaration": {
+   "backend": "none (open-problem inventory)",
+   "n_supplied": 0,
+   "status": "not-applicable"
+  },
+  "refutation_shape": [
+   "a Lean proof of the registered statement at the pinned declaration = closure",
+   "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+  ],
+  "failure_branch_pays": "proof, counterexample, or precise source retraction; failed compile pays zero",
+  "anchor_literal_substrings": [
+   "theorem hasSICPOVM_68 : HasSICPOVM 68 := by sorry"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: open-problem/benchmark inventory from FormalConjectures/OpenQuantumProblems/23.lean#L339-L340 at pinned snapshot 280e5a84",
+   "L1": "not reached (inventory/benchmark; literal Lean statement quoted)",
+   "L2": "not reached; no local recomputation",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+   "registered_at": "2026-12-21T18:00:00+08:00",
+   "note": "inventory review window; no empirical data frozen"
+  },
+  "tolerance_band": {
+   "value": "不涉及（形式化开放/已解基准；无实验容差）",
+   "stipulated_by": "registrar",
+   "reason": "open-problem/benchmark inventory: no empirical numeric claim is being tested"
+  },
+  "direction_stipulations": {
+   "rule": "尚未确定；本行只登记源声明，不判 agreement",
+   "false_accept": "不涉及（无观测候选）",
+   "false_reject": "不涉及（无观测候选）",
+   "stipulated_by": "registrar",
+   "note": "direction must be stipulated outside the bound once a quantitative candidate exists"
+  },
+  "cut_registration": {
+   "grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+   "boundary": "不涉及",
+   "excluded": [
+    "no empirical slice is sealed in this inventory/benchmark row"
+   ],
+   "justification": "registered as open-problem/benchmark inventory; cut reasonableness argued outside the protocol",
+   "registered_at": "2026-12-21T18:00:00+08:00"
+  },
+  "pinned_command": "不涉及（开放问题库存；无已冻结命令）",
+  "environment": "不涉及",
+  "input_bytes": "不涉及",
+  "unedited_output": "不涉及（未产生输出）",
+  "correction_set": {
+   "family": [
+    "upstream_statement_at_pinned_commit"
+   ],
+   "cardinality": 1,
+   "symmetry_breaking_source": null,
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-21T18:00:00+08:00"
+  }
+ },
+ "budget": {
+  "t": "long suspension",
+  "L": "0",
+  "k": "0",
+  "E": "none (inventory)"
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-21T18:00:00+08:00",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0093",
+   "note": "DeepMind OpenQuantumProblems 50-item intake. Open item classified as physics open-problem inventory. Four protocol fields explicitly not-applicable; closure lane not entered."
+  }
+ ]
+}

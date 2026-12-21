@@ -1,0 +1,114 @@
+{
+ "row_id": "PHY-0087",
+ "object_registration": {
+  "lane": "solved-benchmark",
+  "series": "deepmind-oqp-50-2026-12-21",
+  "field": "physics",
+  "object_name": "DX-P50-11: OQP-18: 两比特态 bi-negativity（已解基准）",
+  "formal_object_status": "mined-solved-item",
+  "statement_en": "theorem qubit_binegativity : ∀ σ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ, IsDensityMatrix σ → (partialTranspose (cfc (fun x : ℝ => |x|) (partialTranspose σ))).PosSemidef",
+  "source_anchor": "github.com/google-deepmind/formal-conjectures@280e5a84ca27025aa43f8cc96d3ff972b7f4a3d6:FormalConjectures/OpenQuantumProblems/18.lean#L81-L84",
+  "source_quote": "theorem qubit_binegativity :",
+  "item": "FormalConjectures/OpenQuantumProblems/18.lean",
+  "license": "Apache-2.0",
+  "provenance": "Problem statements sourced from google-deepmind/formal-conjectures@280e5a84ca27025aa43f8cc96d3ff972b7f4a3d6, Apache-2.0",
+  "upstream_status_at_pinned_commit": "solved",
+  "upstream_formal_proof": false,
+  "admission": "upstream-solved benchmark; awaits local Lean recomputation receipt; closure lane not entered",
+  "registered_actor": "registrar",
+  "registration_actor": "registrar"
+ },
+ "proposition_registration": {
+  "claim_class": "external-solved-benchmark",
+  "settlement_certificate_class": "Sigma",
+  "d_deficit": 1,
+  "backend_declaration": {
+   "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+   "n_required": 1,
+   "n_supplied": 0,
+   "d_deficit": 1,
+   "status": "pending-local-replay"
+  },
+  "refutation_shape": [
+   "a Lean proof of the registered statement at the pinned declaration = closure",
+   "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+  ],
+  "failure_branch_pays": "proof, counterexample, or precise source retraction; failed compile pays zero",
+  "anchor_literal_substrings": [
+   "theorem qubit_binegativity :"
+  ]
+ },
+ "certificate_status": {
+  "state": "SUSPENDED",
+  "marker_scope": "certificate-only",
+  "closure_actor": null,
+  "alignment": {
+   "L0": "filed: open-problem/benchmark inventory from FormalConjectures/OpenQuantumProblems/18.lean#L81-L84 at pinned snapshot 280e5a84",
+   "L1": "not reached (inventory/benchmark; literal Lean statement quoted)",
+   "L2": "not reached; no local recomputation",
+   "L3": "not reached"
+  },
+  "certificates": []
+ },
+ "protocol_slots": {
+  "frozen_window": {
+   "interval": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+   "registered_at": "2026-12-21T18:00:00+08:00",
+   "note": "inventory review window; no empirical data frozen"
+  },
+  "tolerance_band": {
+   "value": "不涉及（形式化开放/已解基准；无实验容差）",
+   "stipulated_by": "registrar",
+   "reason": "open-problem/benchmark inventory: no empirical numeric claim is being tested"
+  },
+  "direction_stipulations": {
+   "rule": "尚未确定；本行只登记源声明，不判 agreement",
+   "false_accept": "不涉及（无观测候选）",
+   "false_reject": "不涉及（无观测候选）",
+   "stipulated_by": "registrar",
+   "note": "direction must be stipulated outside the bound once a quantitative candidate exists"
+  },
+  "cut_registration": {
+   "grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+   "boundary": "不涉及",
+   "excluded": [
+    "no empirical slice is sealed in this inventory/benchmark row"
+   ],
+   "justification": "registered as open-problem/benchmark inventory; cut reasonableness argued outside the protocol",
+   "registered_at": "2026-12-21T18:00:00+08:00"
+  },
+  "pinned_command": "不涉及（待本地 Lean 复算；尚未钉命令）",
+  "environment": "不涉及",
+  "input_bytes": "不涉及",
+  "unedited_output": "不涉及（未产生输出）",
+  "correction_set": {
+   "family": [
+    "upstream_statement_at_pinned_commit"
+   ],
+   "cardinality": 1,
+   "symmetry_breaking_source": null,
+   "status": "registered",
+   "reason": null,
+   "noted_at": "2026-12-21T18:00:00+08:00"
+  },
+  "material_debt": [
+   "local Lean 4 compile receipt absent",
+   "upstream reports research solved without a formal_proof link"
+  ]
+ },
+ "budget": {
+  "t": "long suspension",
+  "L": "0",
+  "k": "0",
+  "E": "upstream Lean proof link; local replay pending"
+ },
+ "history": [
+  {
+   "timestamp": "2026-12-21T18:00:00+08:00",
+   "event": "registered",
+   "actor": "registrar",
+   "row_id": "PHY-0087",
+   "note": "DeepMind OpenQuantumProblems 50-item intake. Upstream-solved benchmark statement classified as physics formalization benchmark. Four protocol fields explicitly not-applicable; closure lane not entered."
+  }
+ ]
+}

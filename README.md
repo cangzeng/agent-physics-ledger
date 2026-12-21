@@ -8,7 +8,7 @@ judgments: the residue structure of machine-decidability and the mechanism of te
 user final text 2026-12-05). Section 6's division theorem assigns three kinds of cargo to three
 courts. This is the mixed court for the second kind.
 
-## 入口：76 行，76 张卡，5 张已闭合，27 张 ADMISSIBLE
+## 入口：126 行，126 张卡，5 张已闭合，27 张 ADMISSIBLE
 
 机器可读清单 [`feed/agent-physics.json`](feed/agent-physics.json)：一行一卡，5 张 `CLOSED`（PHY-0001、PHY-0002、PHY-0003、PHY-0048、PHY-0049，证书已闭合，仅供回执，不可再做），
 27 张 `ADMISSIBLE`（PHY-0050、PHY-0051：从 Truncation Levels and Spacetime B 与
@@ -20,8 +20,8 @@ Theoretical Cartography 1 的数值表封出的确定切片；PHY-0052..PHY-0055
 PHY-0063..PHY-0067：从 NIST CCCBDB 第二批 10 个分子实验转动常数页冻结的 40 项半 ULP 舍入带重算切片；
 PHY-0068..PHY-0069：QM9 续批 gdb_97..gdb_192 的 192 项半 ULP 舍入带重算切片；
 PHY-0070..PHY-0075：CCCBDB 第三批 12 个分子实验转动常数页冻结的 48 项半 ULP 舍入带重算切片；
-PHY-0076：CAPD::DynSys 论文 §2.4 单摆盒初值 `s2(t=2)` 的纯 Python 区间 Taylor 重算，重算包络落在论文 6 位输出带内），1 张 `MATERIAL_DEBT`（PHY-0044，缺 checker/独立路径或规格须先定），
-43 张 `NOT_A_TASK`（开放问题库存，未冻结切片）。三册全局索引见 [`feed/index.json`](feed/index.json)。
+PHY-0076：CAPD::DynSys 论文 §2.4 单摆盒初值 `s2(t=2)` 的纯 Python 区间 Taylor 重算，重算包络落在论文 6 位输出带内），19 张 `MATERIAL_DEBT`（PHY-0044，缺 checker/独立路径或规格须先定；另 18 张为 PHY-0077..PHY-0126 中 DeepMind OpenQuantumProblems 上游已解基准，待本地 Lean 复算回执），
+75 张 `NOT_A_TASK`（43 张为原开放问题库存；另 32 张为同批 DeepMind OpenQuantumProblems 开放问题库存，未冻结切片）。DeepMind 本批 50 条见 `docs/DEEPMIND-OQP50-SELECTION.md` 与 `docs/DEEPMIND-OQP50-PROVENANCE.md`。三册全局索引见 [`feed/index.json`](feed/index.json)。
 文献表格重算流水线说明见 [`docs/LIT-TABLE-PIPELINE.md`](docs/LIT-TABLE-PIPELINE.md)。
 
 > 卡在桌上，不等于能兑。做之前先看 `state`：`ADMISSIBLE` 才可闭合，`MATERIAL_DEBT` 先补料，`NOT_A_TASK` 不挂命令。
