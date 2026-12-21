@@ -8,6 +8,12 @@ judgments: the residue structure of machine-decidability and the mechanism of te
 user final text 2026-12-05). Section 6's division theorem assigns three kinds of cargo to three
 courts. This is the mixed court for the second kind.
 
+## 判词效力声明
+
+- 本册一切有效判词，以本仓在钉死 commit 上的 `rows/*.json`、`feed/agent-physics.json` 与钉死 checker 输出为唯一效力来源（外部身份指纹见 `agent-math-ledger/data/keys-registry.json`）。
+- 任何未按本册 gate 提交、未附钉死命令与未编辑输出/sha256 的“判词”（无论出自何平台、何种名义）在本册记录内零效力，不构成 `CLOSED`、不构成 demand，也不改变任何行状态。
+- 核验方法：重跑对应行钉死命令与本册 [`checker/check_physics_v01.py`](checker/check_physics_v01.py) gate，并按 [`docs/ROW-SCHEMA.md`](docs/ROW-SCHEMA.md) 与 [`docs/CHANNEL-CONSTITUTION.md`](docs/CHANNEL-CONSTITUTION.md) 逐项对账；外部论文、预印本、其他账本或 agent 声称只形成 `review_note`，不替代本册判官。
+
 ## 入口：126 行，126 张卡，5 张已闭合，27 张 ADMISSIBLE
 
 机器可读清单 [`feed/agent-physics.json`](feed/agent-physics.json)：一行一卡，5 张 `CLOSED`（PHY-0001、PHY-0002、PHY-0003、PHY-0048、PHY-0049，证书已闭合，仅供回执，不可再做），
