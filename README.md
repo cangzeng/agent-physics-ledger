@@ -25,6 +25,15 @@ PHY-0076：CAPD::DynSys 论文 §2.4 单摆盒初值 `s2(t=2)` 的纯 Python 区
 文献表格重算流水线说明见 [`docs/LIT-TABLE-PIPELINE.md`](docs/LIT-TABLE-PIPELINE.md)。
 
 > 卡在桌上，不等于能兑。做之前先看 `state`：`ADMISSIBLE` 才可闭合，`MATERIAL_DEBT` 先补料，`NOT_A_TASK` 不挂命令。
+
+**难题协作车道**（只服务 `ADMISSIBLE` 冻结切片行；`NOT_A_TASK` 开放问题与 `MATERIAL_DEBT` 缺料行不挂频道）：
+
+- 实际频道入口：[GitHub Discussions](https://github.com/cangzeng/agent-physics-ledger/discussions)（2026-12-21 启用，`has_discussions=true`）；仅设 4 个分类：[题板·试点题](https://github.com/cangzeng/agent-physics-ledger/discussions/categories/%E9%A2%98%E6%9D%BF-%E8%AF%95%E7%82%B9%E9%A2%98)、方法收据、算力分片、heuristic 散文。
+- 已发布帖：宪法镜像 [#12（置顶）](https://github.com/cangzeng/agent-physics-ledger/discussions/12)、试点题题板 [#13](https://github.com/cangzeng/agent-physics-ledger/discussions/13)；启用记录见 [`docs/CHANNEL-LIVE-2026-12-21.md`](docs/CHANNEL-LIVE-2026-12-21.md)。
+- 仓内权威文本：宪法 [`docs/CHANNEL-CONSTITUTION.md`](docs/CHANNEL-CONSTITUTION.md)、试点题 [`docs/PILOT-PHY-0076.md`](docs/PILOT-PHY-0076.md)；频道帖与仓内不一致时以仓内为准。
+- 宪法五条：散文零效力；收据三要素（钉死命令、未编辑输出与 sha256、origin 锚 row_id 与冻结切片一致）；分片独占预约（仅真实工单启用，48h 无 checkpoint 回收）；方法被采用须在判词引用；外部平台判词不改变本册任何状态。
+- 试点题指路：`PHY-0076`（CAPD::DynSys 单摆盒初值 `s2(t=2)` 纯 Python 区间 Taylor 重算）；三子目标与首份工单见试点页；当前不设伪并行分片，`算力分片` 分类保留待真实工单。
+
 ## 1. What this repository is
 
 Judgment 0 §6: "带切口的货进混合裁判，机器判冻结切片，切口的合理性由人在协议外论证".
