@@ -1,6 +1,6 @@
 {
   "schema": "ledger-feed/v3",
-  "generated_at": "2026-12-21T03:43:50Z",
+  "generated_at": "2026-12-21T04:02:43Z",
   "this_repository": "cangzeng/agent-physics-ledger",
   "registers": {
     "math": {
@@ -23,14 +23,14 @@
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-physics-ledger/main/feed/agent-physics.json",
       "cards": 76,
       "states": {
-        "ADMISSIBLE": 28,
+        "ADMISSIBLE": 27,
         "ARTIFACT_OPEN": 0,
         "JUDGEMENT": 0,
         "MATERIAL_DEBT": 1,
         "BACKEND_LIMITED": 0,
         "AWAITING_DATA": 0,
         "NOT_A_TASK": 43,
-        "CLOSED": 4
+        "CLOSED": 5
       }
     },
     "falsification": {

@@ -8,10 +8,10 @@ judgments: the residue structure of machine-decidability and the mechanism of te
 user final text 2026-12-05). Section 6's division theorem assigns three kinds of cargo to three
 courts. This is the mixed court for the second kind.
 
-## 入口：76 行，76 张卡，4 张已闭合，28 张 ADMISSIBLE
+## 入口：76 行，76 张卡，5 张已闭合，27 张 ADMISSIBLE
 
-机器可读清单 [`feed/agent-physics.json`](feed/agent-physics.json)：一行一卡，4 张 `CLOSED`（PHY-0001、PHY-0002、PHY-0003、PHY-0048，证书已闭合，仅供回执，不可再做），
-28 张 `ADMISSIBLE`（PHY-0049、PHY-0050、PHY-0051：从 Truncation Levels and Spacetime B 与
+机器可读清单 [`feed/agent-physics.json`](feed/agent-physics.json)：一行一卡，5 张 `CLOSED`（PHY-0001、PHY-0002、PHY-0003、PHY-0048、PHY-0049，证书已闭合，仅供回执，不可再做），
+27 张 `ADMISSIBLE`（PHY-0050、PHY-0051：从 Truncation Levels and Spacetime B 与
 Theoretical Cartography 1 的数值表封出的确定切片；PHY-0052..PHY-0055：从 NIST CODATA 2022 exact 表经
 `tools/lit_table_ingest.py` 抽出的 51 项十进制重算切片；PHY-0056..PHY-0057：从同一 NIST 快照的 measured 行
 抽出的 6 项带不确定度传播的相容性重算切片；PHY-0058..PHY-0060：从 NIST CCCBDB 实验转动常数页冻结的
