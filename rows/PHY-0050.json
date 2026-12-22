@@ -33,16 +33,36 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "filed: corpus numeric assertion anchored and sealed",
    "L1": "harness pinned; deterministic replay registered",
-   "L2": "open for independent first closure",
+   "L2": "closed: pinned command independently re-executed; OK tc1-weights nodes=12 edges=11 cone_pass=11 naive_pass=10 cone_min=e4:+0.1133 naive_reject=e10:-0.4463; exit 0; all 12 node weights under both schemes and 11 residuals match registered 4-decimal table within 5.5e-5; cone 11/11 pass, naive 10/11 with e10 rejected",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-float-4dp",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_tc1_weights.py --pinned-env v01",
+    "pinned_environment": "python >= 3.8, stdlib only (math.log), no network",
+    "exit_code": 0,
+    "stdout_sha256": "5fe81b752262688aef09021c4fe68bc6938e321125913dcbbd4feb008521e6a2",
+    "verdict_line": "OK tc1-weights nodes=12 edges=11 cone_pass=11 naive_pass=10 cone_min=e4:+0.1133 naive_reject=e10:-0.4463",
+    "checker_sha256": "a4b9b4d44ed445008424e49549b3868301e7d0ad557fde9e9fa87abe305f38bf",
+    "receipt": "docs/RECEIPT-PHY-0050-EXTERNAL-2026-12-22-david8881818.md",
+    "reproduced_at": "2026-12-22T02:04:01Z",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Independent external reproduction on clean 2026-12-22 main snapshot; pinned harness unmodified; cone weights pass all 11 hyperedges (min residual +0.1133 at e4), naive incidence weights pass 10 and reject e10 (-0.4463); correction_set remains registered."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -102,6 +122,27 @@
    "actor": "registrar",
    "row_id": "PHY-0050",
    "note": "sealed from Theoretical Cartography 1 Appendix A Tables 1-2; exact table harness; four-field slice registered"
+  },
+  {
+   "timestamp": "2026-12-22T02:04:01Z",
+   "event": "certificate_closure",
+   "actor": "david8881818",
+   "accepted": true,
+   "note": "PHY-0050 Sigma closure: pinned command exit 0; verdict line OK tc1-weights nodes=12 edges=11 cone_pass=11 naive_pass=10 cone_min=e4:+0.1133 naive_reject=e10:-0.4463; stdout sha256 5fe81b752262688aef09021c4fe68bc6938e321125913dcbbd4feb008521e6a2. correction_set registered (cardinality 3).",
+   "certificate_type": "Sigma",
+   "verdict_line": "OK tc1-weights nodes=12 edges=11 cone_pass=11 naive_pass=10 cone_min=e4:+0.1133 naive_reject=e10:-0.4463",
+   "stdout_sha256": "5fe81b752262688aef09021c4fe68bc6938e321125913dcbbd4feb008521e6a2",
+   "receipt": "docs/RECEIPT-PHY-0050-EXTERNAL-2026-12-22-david8881818.md"
+  },
+  {
+   "timestamp": "2026-12-22T02:04:01Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "External closure of PHY-0050 by david8881818 (not in registry/related-actors.json); deterministic Cartography 1 weight/residual harness on frozen 12-node 11-hyperedge example, exit 0, all table cells match within 5.5e-5.",
+   "source": "docs/RECEIPT-PHY-0050-EXTERNAL-2026-12-22-david8881818.md"
   }
  ]
 }
