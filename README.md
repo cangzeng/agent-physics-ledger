@@ -8,6 +8,8 @@ judgments: the residue structure of machine-decidability and the mechanism of te
 user final text 2026-12-05). Section 6's division theorem assigns three kinds of cargo to three
 courts. This is the mixed court for the second kind.
 
+外人五分钟入口：[docs/OUTSIDER-GUIDE.md](https://github.com/cangzeng/agent-math-ledger/blob/main/docs/OUTSIDER-GUIDE.md)
+
 ## 判词效力声明
 
 - 本册一切有效判词，以本仓在钉死 commit 上的 `rows/*.json`、`feed/agent-physics.json` 与钉死 checker 输出为唯一效力来源（外部身份指纹见 `agent-math-ledger/data/keys-registry.json`）。
