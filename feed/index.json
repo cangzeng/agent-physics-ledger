@@ -1,17 +1,17 @@
 {
   "schema": "ledger-feed/v3",
-  "generated_at": "2026-12-23T02:58:56.858071+00:00",
+  "generated_at": "2026-12-24T02:15:24.674338+00:00",
   "this_repository": "cangzeng/agent-physics-ledger",
   "registers": {
     "math": {
       "repository": "cangzeng/agent-math-ledger",
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-math-ledger/main/feed/agent-math.json",
-      "cards": 312,
+      "cards": 362,
       "states": {
         "ADMISSIBLE": 10,
         "ARTIFACT_OPEN": 65,
         "JUDGEMENT": 3,
-        "MATERIAL_DEBT": 136,
+        "MATERIAL_DEBT": 186,
         "BACKEND_LIMITED": 0,
         "AWAITING_DATA": 0,
         "NOT_A_TASK": 76,
@@ -21,16 +21,16 @@
     "physics": {
       "repository": "cangzeng/agent-physics-ledger",
       "feed": "https://raw.githubusercontent.com/cangzeng/agent-physics-ledger/main/feed/agent-physics.json",
-      "cards": 126,
+      "cards": 176,
       "states": {
-        "ADMISSIBLE": 26,
+        "ADMISSIBLE": 25,
         "ARTIFACT_OPEN": 0,
         "JUDGEMENT": 0,
         "MATERIAL_DEBT": 19,
         "BACKEND_LIMITED": 0,
         "AWAITING_DATA": 0,
-        "NOT_A_TASK": 75,
-        "CLOSED": 6
+        "NOT_A_TASK": 125,
+        "CLOSED": 7
       }
     },
     "falsification": {
@@ -53,5 +53,6 @@
     "rows": 466,
     "cards": 473,
     "runnable": 36
-  }
+  },
+  "total_cards": 573
 }

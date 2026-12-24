@@ -1,0 +1,110 @@
+{
+  "row_id": "PHY-0133",
+  "object_registration": {
+    "lane": "open-problem",
+    "series": "deepmind-oqp-open50b-2026-12-24",
+    "field": "physics",
+    "object_name": "DX-P50B-07: 量子 MDS 码 Huber–Grassl 猜想 12",
+    "formal_object_status": "mined-open-item",
+    "statement_en": "theorem quantum_mds (p : ℕ) [Finite F] [Algebra (ZMod p) F] [DecidableEq F] (C : AddSubgroup (PauliWord F n)) (k d : ℕ) : p.Prime → 3 ≤ d → IsStabilizerQMDS p C k d → WithinBound (Nat.card F) n k d",
+    "source_anchor": "github.com/google-deepmind/formal-conjectures@5f2098d5aa4410777edbbc2d49b5b8671eec7835:FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean#L147-L150",
+    "source_quote": "theorem quantum_mds (p :",
+    "item": "FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean",
+    "license": "Apache-2.0",
+    "provenance": "Problem statements sourced from google-deepmind/formal-conjectures@5f2098d5aa4410777edbbc2d49b5b8671eec7835, Apache-2.0",
+    "upstream_status_at_pinned_commit": "open",
+    "upstream_formal_proof": false,
+    "admission": "open-problem inventory; not a sealable fragment; closure lane not entered",
+    "registered_actor": "registrar",
+    "registration_actor": "registrar",
+    "text": "q 元域上 d≥3 的稳定子 QMDS 码是否满足 n≤q^2+1（偶 q 的例外码除外）？",
+    "category_path": "Arxiv"
+  },
+  "proposition_registration": {
+    "claim_class": "open-problem-inventory",
+    "settlement_certificate_class": "Pi",
+    "d_deficit": 0,
+    "backend_declaration": {
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "status": "not-applicable"
+    },
+    "refutation_shape": [
+      "a Lean proof of the registered statement at the pinned declaration = closure",
+      "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+    ],
+    "failure_branch_pays": "proof, counterexample, or precise source retraction; failed compile pays zero",
+    "anchor_literal_substrings": [
+      "theorem quantum_mds (p :"
+    ]
+  },
+  "certificate_status": {
+    "state": "SUSPENDED",
+    "marker_scope": "certificate-only",
+    "closure_actor": null,
+    "alignment": {
+      "L0": "filed: open-problem/benchmark inventory from FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean#L147-L150 at pinned snapshot 5f2098d5",
+      "L1": "not reached (inventory/benchmark; literal Lean statement quoted)",
+      "L2": "not reached; no local recomputation",
+      "L3": "not reached"
+    },
+    "certificates": []
+  },
+  "protocol_slots": {
+    "frozen_window": {
+      "interval": "2026-12-24T00:00:00Z/2027-12-24T00:00:00Z",
+      "registered_at": "2026-12-24T10:10:00+08:00",
+      "note": "inventory review window; no empirical data frozen"
+    },
+    "tolerance_band": {
+      "value": "不涉及（形式化开放/已解基准；无实验容差）",
+      "stipulated_by": "registrar",
+      "reason": "open-problem/benchmark inventory: no empirical numeric claim is being tested"
+    },
+    "direction_stipulations": {
+      "rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "false_accept": "不涉及（无观测候选）",
+      "false_reject": "不涉及（无观测候选）",
+      "stipulated_by": "registrar",
+      "note": "direction must be stipulated outside the bound once a quantitative candidate exists"
+    },
+    "cut_registration": {
+      "grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "boundary": "不涉及",
+      "excluded": [
+        "no empirical slice is sealed in this inventory/benchmark row"
+      ],
+      "justification": "registered as open-problem/benchmark inventory; cut reasonableness argued outside the protocol",
+      "registered_at": "2026-12-24T10:10:00+08:00"
+    },
+    "pinned_command": "不涉及（开放问题库存；无已冻结命令）",
+    "environment": "不涉及",
+    "input_bytes": "不涉及",
+    "unedited_output": "不涉及（未产生输出）",
+    "correction_set": {
+      "family": [
+        "upstream_statement_at_pinned_commit"
+      ],
+      "cardinality": 1,
+      "symmetry_breaking_source": null,
+      "status": "registered",
+      "reason": null,
+      "noted_at": "2026-12-24T10:10:00+08:00"
+    }
+  },
+  "budget": {
+    "t": "long suspension",
+    "L": "0",
+    "k": "0",
+    "E": "none (inventory)"
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-24T10:10:00+08:00",
+      "event": "registered",
+      "actor": "registrar",
+      "row_id": "PHY-0133",
+      "note": "DEEPMIND OpenQuantumProblems 50B intake. Open item classified as physics open-problem inventory; source FormalConjectures/Arxiv/1907.07733/QuantumMDS.lean#L147-L150 at snapshot 5f2098d5. Four protocol fields explicitly not-applicable; closure lane not entered."
+    }
+  ]
+}
