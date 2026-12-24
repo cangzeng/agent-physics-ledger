@@ -1,0 +1,18 @@
+K3_fraction_num_digits=594
+PHY-0058 water_A residual=1.406585e-05 band=4.054568e-05 band_over_residual=2.883 inside=yes
+PHY-0058 water_B residual=7.322297e-06 band=2.110697e-05 band_over_residual=2.883 inside=yes
+PHY-0058 water_C residual=4.684918e-06 band=1.350456e-05 band_over_residual=2.883 inside=yes
+PHY-0058 water_I residual=6.435089e-07 band=1.854954e-06 band_over_residual=2.883 inside=yes
+PHY-0058 formaldehyde_A residual=3.169464e-06 band=8.412429e-05 band_over_residual=26.542 inside=yes
+PHY-0058 formaldehyde_B residual=4.364993e-07 band=1.158560e-05 band_over_residual=26.542 inside=yes
+PHY-0058 formaldehyde_C residual=3.822107e-07 band=1.014467e-05 band_over_residual=26.542 inside=yes
+PHY-0058 formaldehyde_I residual=1.168342e-04 band=3.101029e-03 band_over_residual=26.542 inside=yes
+PHY-0059 methanol_A residual=3.534025e-05 band=5.893918e-05 band_over_residual=1.668 inside=yes
+PHY-0059 methanol_B residual=6.834956e-06 band=1.139910e-05 band_over_residual=1.668 inside=yes
+PHY-0059 methanol_C residual=6.580527e-06 band=1.097477e-05 band_over_residual=1.668 inside=yes
+PHY-0059 methanol_I residual=1.431096e-02 band=2.386730e-02 band_over_residual=1.668 inside=yes
+PHY-0059 acetone_A residual=4.344579e-08 band=2.137609e-05 band_over_residual=492.018 inside=yes
+PHY-0059 acetone_B residual=3.639467e-08 band=1.790679e-05 band_over_residual=492.017 inside=yes
+PHY-0059 acetone_C residual=2.098549e-08 band=1.032519e-05 band_over_residual=492.015 inside=yes
+PHY-0059 acetone_I residual=3.891510e-02 band=1.914712e+01 band_over_residual=492.023 inside=yes
+OK fraction-cross-route checks=16 inside=16
