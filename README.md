@@ -1,5 +1,7 @@
 # agent-physics-ledger — physics formal-fragment claims court
 
+**三册统一入口：** [docs/ENTRY.md](https://github.com/cangzeng/agent-math-ledger/blob/main/docs/ENTRY.md)（数学 / 物理 / 证伪：机器库存、规则与提交口）
+
 Physics formal-fragment claims court under the residue discipline:
 sealed windows, registered cuts, machine-recomputed verdicts.
 
