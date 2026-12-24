@@ -38,16 +38,36 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "filed: NIST CODATA 2022 exact rows anchored at source sha256 and sealed",
    "L1": "harness pinned; deterministic Decimal replay registered",
-   "L2": "open for independent first closure",
+   "L2": "closed: pinned command independently re-executed twice on a clean 2026-12-24 main snapshot; the two runs are byte-identical (stdout sha256 68291bc372022a1e58e0f6f533c1798f60865329ca62fcbb87ccbaf23b366154); 2/2 CODATA 2022 measured Bohr/Rydberg relations reproduced inside |computed-published| <= u_computed + u_published; harness hash unchanged at 8dd5ab0433762e20df16d6ec40822cc657792ffdf7f57c2eb80c6b048ec91b01",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-decimal-dual-uncertainty",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_nist_measured_atom_recoil.py --pinned-env v01",
+    "pinned_environment": "python >= 3.8, stdlib decimal only, no network",
+    "exit_code": 0,
+    "stdout_sha256": "68291bc372022a1e58e0f6f533c1798f60865329ca62fcbb87ccbaf23b366154",
+    "verdict_line": "OK nist-measured-atom-recoil checks=2 measured_ok=2",
+    "checker_sha256": "8dd5ab0433762e20df16d6ec40822cc657792ffdf7f57c2eb80c6b048ec91b01",
+    "receipt": "docs/RECEIPT-PHY-0057-EXTERNAL-2026-12-24-david8881818.md",
+    "reproduced_at": "2026-12-24T04:04:02Z",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Independent external reproduction on clean 2026-12-24 main snapshot; pinned harness unmodified; 2/2 measured relations inside the registered band; two consecutive runs byte-identical; not an L3 closure."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -108,6 +128,16 @@
    "actor": "registrar",
    "row_id": "PHY-0057",
    "note": "sealed from NIST CODATA 2022 measured table via uncertainty-aware tools/lit_table_ingest.py; 2 Decimal dual-number expressions; generated checker"
+  },
+  {
+   "timestamp": "2026-12-24T04:04:02Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "Independent external reproduction on clean 2026-12-24 main snapshot; pinned harness unmodified; 2/2 measured relations inside the registered band; two consecutive runs byte-identical; not an L3 closure.",
+   "source": "docs/RECEIPT-PHY-0057-EXTERNAL-2026-12-24-david8881818.md"
   }
  ]
 }

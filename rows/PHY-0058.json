@@ -46,16 +46,36 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "filed: NIST CODATA 2022 exact rows anchored at source sha256 and sealed",
    "L1": "harness pinned; deterministic Decimal replay registered",
-   "L2": "open for independent first closure",
+   "L2": "closed: pinned command independently re-executed twice on a clean 2026-12-24 main snapshot; byte-identical runs; 8/8 CCCBDB product-of-moments identities inside the half-ULP band; a second exact-Fraction route recomputes K3 from h, c, m_u and Machin pi and reproduces 8/8, tightest band/residual 2.883 (water), 26.542 (formaldehyde)",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-decimal-rounding-band",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_cccbdb_rot_water_formaldehyde.py --pinned-env v01",
+    "pinned_environment": "python >= 3.8, stdlib decimal only, no network",
+    "exit_code": 0,
+    "stdout_sha256": "b77bbee2d5a96ce3be0b25cddf8c551878d26e2ee6b104f2157acf0fa0cf3a3d",
+    "verdict_line": "OK cccbdb-rot-water-formaldehyde checks=8 measured_ok=8",
+    "checker_sha256": "d1ebc21b04bbdd59beca87286f8b0236b9cf94f58e899f48d182cb960d4cf1a3",
+    "receipt": "docs/RECEIPT-PHY-0058-EXTERNAL-2026-12-24-david8881818.md",
+    "reproduced_at": "2026-12-24T04:04:02Z",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Independent external reproduction; pinned harness unmodified; 8/8 inside band; exact-Fraction cross route (docs/verify-phy-0058-0059-fraction-2026-12-24.py) recomputes K3 independently and agrees on all eight verdicts."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -116,6 +136,16 @@
    "actor": "registrar",
    "row_id": "PHY-0058",
    "note": "sealed from frozen CCCBDB experimental rotational-constants snapshot via tools/lit_table_ingest.py rounding mode; 8 Decimal half-ULP checks; generated checker"
+  },
+  {
+   "timestamp": "2026-12-24T04:04:02Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "Independent external reproduction; pinned harness unmodified; 8/8 inside band; exact-Fraction cross route (docs/verify-phy-0058-0059-fraction-2026-12-24.py) recomputes K3 independently and agrees on all eight verdicts.",
+   "source": "docs/RECEIPT-PHY-0058-EXTERNAL-2026-12-24-david8881818.md"
   }
  ]
 }
