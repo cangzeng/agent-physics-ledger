@@ -44,16 +44,36 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "filed: QM9 frozen prefix slice gdb_1..gdb_48 anchored at QM9-EXTRACTED.tsv sha256 and sealed",
    "L1": "harness pinned; deterministic Decimal replay registered",
-   "L2": "open for independent first closure",
+   "L2": "closed: pinned command independently re-executed twice on a clean 2026-12-25 main snapshot; the two runs are byte-identical (stdout sha256 e362a025f43aec3010bcc528ffd84941eeee0fcdb6cca47ff6b97118863198bc); 96/96 QM9 gdb_1..gdb_48 thermochemistry and HOMO-LUMO gap entries inside the registered band; harness hash unchanged at 8a8bcea9be395118f375b63be7c449137fcf5cbe7d46d12e019cceded91d23ed",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-decimal-rounding-band",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_qm9_thermo_gap_gdb_1_to_48.py --pinned-env v01",
+    "pinned_environment": "python 3.14.2 (CPython), stdlib only, no network",
+    "exit_code": 0,
+    "stdout_sha256": "e362a025f43aec3010bcc528ffd84941eeee0fcdb6cca47ff6b97118863198bc",
+    "verdict_line": "OK qm9-thermo-gap-gdb-1-to-48 checks=96 measured_ok=96",
+    "checker_sha256": "8a8bcea9be395118f375b63be7c449137fcf5cbe7d46d12e019cceded91d23ed",
+    "receipt": "docs/RECEIPT-PHY-0061-EXTERNAL-2026-12-25-david8881818.md",
+    "reproduced_at": "2026-12-25T06:43:42Z",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Independent external reproduction on clean 2026-12-25 main snapshot; pinned harness unmodified; 96/96 entries inside band; two consecutive runs byte-identical; no second numeric route claimed for the QM9 table."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -115,6 +135,16 @@
    "actor": "registrar",
    "row_id": "PHY-0061",
    "note": "sealed from frozen QM9 prefix slice (gdb_1..gdb_48) via tools/lit_table_ingest.py rounding mode; 96 Decimal half-ULP checks; generated checker"
+  },
+  {
+   "timestamp": "2026-12-25T06:43:42Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "External reproduction of the QM9 gdb_1..gdb_48 slice (96 checks, all inside band); harness unmodified; certificate-only.",
+   "source": "docs/RECEIPT-PHY-0061-EXTERNAL-2026-12-25-david8881818.md"
   }
  ]
 }
