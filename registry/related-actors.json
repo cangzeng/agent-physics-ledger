@@ -1,8 +1,11 @@
 {
   "declared_at": "2026-12-15",
   "declared_by": "registrar",
-  "note": "Actors listed here are not independent of the registrar. They are scored as the registrar: their supply lands as material, it never counts as external demand, and it never counts as independent reproduction. The list is a file so the test is a set membership, not a recollection.",
-  "actors": {
+  "last_revised_at": "2026-12-27",
+  "revoked_by": "cangzeng",
+  "note": "Actors listed here are not independent of the registrar. They are scored as the registrar: their supply lands as material, it never counts as external demand, and it never counts as independent reproduction. The list is a file so the test is a set membership, not a recollection. No actor is currently declared; the 2026-12-27 revoked entry is retained below for audit history only.",
+  "actors": {},
+  "revoked": {
     "ziqingsuper": {
       "relation": "registrar-alternate",
       "basis": "declared by the registrar on 2026-12-15 as the registrar's own second account",
@@ -11,7 +14,10 @@
         "PR #1 is self-supply: material accepted, no external-demand credit",
         "it cannot serve as the independent reproduction that would close PHY-0003",
         "any future row opened by this actor is scored in the registrar lane"
-      ]
+      ],
+      "revoked_at": "2026-12-27",
+      "revoked_by": "cangzeng",
+      "revocation_note": "Declaration withdrawn by the registrar; ziqingsuper is no longer scored as the registrar in this ledger."
     }
   }
 }
