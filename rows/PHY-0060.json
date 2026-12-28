@@ -46,16 +46,36 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "filed: NIST CODATA 2022 exact rows anchored at source sha256 and sealed",
    "L1": "harness pinned; deterministic Decimal replay registered",
-   "L2": "open for independent first closure",
+   "L2": "closed: pinned command independently re-executed; OK cccbdb-rot-benzene-methane checks=8 measured_ok=8; exit 0; 8/8 registered CCCBDB rotational identities (2 molecules x 4 identities) recomputed in 80-digit Decimal inside the half-ULP rounding band; K3 = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6)",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-exact-decimal",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_cccbdb_rot_benzene_methane.py --pinned-env v01",
+    "pinned_environment": "python >= 3.8, stdlib decimal only, no network",
+    "exit_code": 0,
+    "stdout_sha256": "ea53b39809677bf315c61a6335072f7006c38e4853b68b1ec6052811bfc1fb02",
+    "verdict_line": "OK cccbdb-rot-benzene-methane checks=8 measured_ok=8",
+    "checker_sha256": "130f2e76a892c5c69edc9a67865a198901fb1bcf169cd599719ab60418d929df",
+    "receipt": "docs/RECEIPT-PHY-0060-EXTERNAL-2026-12-28-david8881818.md",
+    "reproduced_at": "2026-12-28T04:28:08Z",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Independent external reproduction on clean 2026-12-28 main snapshot; pinned harness unmodified; all 8 registered CCCBDB rotational-identity checks match within the half-ULP rounding band; correction_set remains registered."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -116,6 +136,27 @@
    "actor": "registrar",
    "row_id": "PHY-0060",
    "note": "sealed from frozen CCCBDB experimental rotational-constants snapshot via tools/lit_table_ingest.py rounding mode; 8 Decimal half-ULP checks; generated checker"
+  },
+  {
+   "timestamp": "2026-12-28T04:28:08Z",
+   "event": "certificate_closure",
+   "actor": "david8881818",
+   "accepted": true,
+   "note": "PHY-0060 Sigma closure: pinned command exit 0; verdict line OK cccbdb-rot-benzene-methane checks=8 measured_ok=8; stdout sha256 ea53b39809677bf315c61a6335072f7006c38e4853b68b1ec6052811bfc1fb02 (LF-normalised; raw CRLF sha256 2fa4b10046ce15fe3e0c8d490dce3c30e66f07db1a9302c06910cb19884792de). correction_set registered (cardinality 3).",
+   "certificate_type": "Sigma",
+   "verdict_line": "OK cccbdb-rot-benzene-methane checks=8 measured_ok=8",
+   "stdout_sha256": "ea53b39809677bf315c61a6335072f7006c38e4853b68b1ec6052811bfc1fb02",
+   "receipt": "docs/RECEIPT-PHY-0060-EXTERNAL-2026-12-28-david8881818.md"
+  },
+  {
+   "timestamp": "2026-12-28T04:28:08Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "External closure of PHY-0060 by david8881818 (not in registry/related-actors.json); deterministic CCCBDB rotational-constant Decimal harness on frozen snapshot, exit 0, all 8 checks inside the half-ULP band.",
+   "source": "docs/RECEIPT-PHY-0060-EXTERNAL-2026-12-28-david8881818.md"
   }
  ]
 }
