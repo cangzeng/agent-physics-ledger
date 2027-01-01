@@ -46,16 +46,36 @@
   ]
  },
  "certificate_status": {
-  "state": "SUSPENDED",
+  "state": "VERIFIED",
   "marker_scope": "certificate-only",
-  "closure_actor": null,
+  "closure_actor": "david8881818",
   "alignment": {
    "L0": "filed: CCCBDB experimental rotational-constants snapshot batch b (ethane, ethylene) anchored at source sha256 and sealed",
    "L1": "harness pinned; deterministic Decimal replay registered",
-   "L2": "open for independent first closure",
+   "L2": "closed: pinned command independently re-executed; OK cccbdb-rot-ethane-ethylene checks=8 measured_ok=8; exit 0; 8/8 registered CCCBDB rotational identities (2 molecules x 4 identities) recomputed in 80-digit Decimal inside the half-ULP rounding band; K3 = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6)",
    "L3": "not reached"
   },
-  "certificates": []
+  "certificates": [
+   {
+    "type": "Sigma",
+    "class": "Sigma",
+    "auto_verifiable_tier": 0,
+    "backend": "python-exact-decimal",
+    "n_required": 0,
+    "n_supplied": 1,
+    "pinned_command": "python checker/test_cccbdb_rot_ethane_ethylene.py --pinned-env v01",
+    "pinned_environment": "python >= 3.8, stdlib decimal only, no network",
+    "exit_code": 0,
+    "stdout_sha256": "736aa126aa604f19a6dfde684ba3c53dba0008fc4d890b504bd9d00562a2a207",
+    "verdict_line": "OK cccbdb-rot-ethane-ethylene checks=8 measured_ok=8",
+    "checker_sha256": "184df16f30d508b74629db1bb5f3d6e6b0054970686eb784ca15e991c7a3944a",
+    "receipt": "docs/RECEIPT-PHY-0064-EXTERNAL-2027-01-01-david8881818.md",
+    "reproduced_at": "2027-01-01T04:17:02Z",
+    "issuer": "david8881818",
+    "closure_actor": "david8881818",
+    "note": "Independent external reproduction on clean 2027-01-01 main snapshot; pinned harness unmodified; all 8 registered CCCBDB rotational-identity checks match within the half-ULP rounding band; correction_set remains registered."
+   }
+  ]
  },
  "protocol_slots": {
   "frozen_window": {
@@ -116,6 +136,27 @@
    "actor": "registrar",
    "row_id": "PHY-0064",
    "note": "sealed from frozen CCCBDB experimental rotational-constants snapshot batch b via tools/lit_table_ingest.py rounding mode; 8 Decimal half-ULP checks; generated checker"
+  },
+  {
+   "timestamp": "2027-01-01T04:17:02Z",
+   "event": "certificate_closure",
+   "actor": "david8881818",
+   "accepted": true,
+   "note": "PHY-0064 Sigma closure: pinned command exit 0; verdict line OK cccbdb-rot-ethane-ethylene checks=8 measured_ok=8; stdout sha256 736aa126aa604f19a6dfde684ba3c53dba0008fc4d890b504bd9d00562a2a207 (LF-normalised; raw CRLF sha256 100eb3c12c00041146330f4a26258c408ba470bf1e91e2f8dd22128ece9d155d). correction_set registered.",
+   "certificate_type": "Sigma",
+   "verdict_line": "OK cccbdb-rot-ethane-ethylene checks=8 measured_ok=8",
+   "stdout_sha256": "736aa126aa604f19a6dfde684ba3c53dba0008fc4d890b504bd9d00562a2a207",
+   "receipt": "docs/RECEIPT-PHY-0064-EXTERNAL-2027-01-01-david8881818.md"
+  },
+  {
+   "timestamp": "2027-01-01T04:17:02Z",
+   "event": "state_transition",
+   "actor": "david8881818",
+   "from": "SUSPENDED",
+   "to": "VERIFIED",
+   "closure_actor": "david8881818",
+   "note": "External closure of PHY-0064 by david8881818 (not in registry/related-actors.json); deterministic CCCBDB rotational-constant Decimal harness on frozen snapshot, exit 0, all 8 checks inside the half-ULP band.",
+   "source": "docs/RECEIPT-PHY-0064-EXTERNAL-2027-01-01-david8881818.md"
   }
  ]
 }
